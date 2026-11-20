@@ -1,0 +1,627 @@
+{
+  "version": 1,
+  "totalMs": 48906,
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "startMs": 250,
+      "endMs": 3500,
+      "words": [
+        {
+          "text": "일찍",
+          "startMs": 250,
+          "endMs": 541
+        },
+        {
+          "text": "일어나기",
+          "startMs": 614,
+          "endMs": 977
+        },
+        {
+          "text": "힘들어",
+          "startMs": 1086,
+          "endMs": 1705
+        },
+        {
+          "text": "영어로",
+          "startMs": 1777,
+          "endMs": 2286
+        },
+        {
+          "text": "바로",
+          "startMs": 2359,
+          "endMs": 2577
+        },
+        {
+          "text": "말할",
+          "startMs": 2650,
+          "endMs": 2868
+        },
+        {
+          "text": "수",
+          "startMs": 2941,
+          "endMs": 3014
+        },
+        {
+          "text": "있나요?",
+          "startMs": 3086,
+          "endMs": 3500
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 3980,
+      "endMs": 5890,
+      "words": [
+        {
+          "text": "오늘의",
+          "startMs": 3980,
+          "endMs": 4271
+        },
+        {
+          "text": "패턴은",
+          "startMs": 4416,
+          "endMs": 4925
+        },
+        {
+          "text": "바로",
+          "startMs": 5071,
+          "endMs": 5216
+        },
+        {
+          "text": "이거예요.",
+          "startMs": 5289,
+          "endMs": 5890
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 6190,
+      "endMs": 7450,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 6190,
+          "endMs": 6450
+        },
+        {
+          "text": "hard",
+          "startMs": 6610,
+          "endMs": 6930
+        },
+        {
+          "text": "to.",
+          "startMs": 7130,
+          "endMs": 7450
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 7750,
+      "endMs": 21030,
+      "words": [
+        {
+          "text": "힘들거나",
+          "startMs": 7750,
+          "endMs": 8550
+        },
+        {
+          "text": "어려운",
+          "startMs": 8623,
+          "endMs": 8914
+        },
+        {
+          "text": "일을",
+          "startMs": 8950,
+          "endMs": 9059
+        },
+        {
+          "text": "말할",
+          "startMs": 9132,
+          "endMs": 9423
+        },
+        {
+          "text": "때",
+          "startMs": 9495,
+          "endMs": 9568
+        },
+        {
+          "text": "쓰는",
+          "startMs": 9641,
+          "endMs": 9786
+        },
+        {
+          "text": "표현이에요.",
+          "startMs": 9859,
+          "endMs": 10950
+        },
+        {
+          "text": "예를",
+          "startMs": 11023,
+          "endMs": 11168
+        },
+        {
+          "text": "들면,",
+          "startMs": 11241,
+          "endMs": 11968
+        },
+        {
+          "text": "공부,",
+          "startMs": 12114,
+          "endMs": 12768
+        },
+        {
+          "text": "운동,",
+          "startMs": 12841,
+          "endMs": 13641
+        },
+        {
+          "text": "거절처럼",
+          "startMs": 13714,
+          "endMs": 14877
+        },
+        {
+          "text": "쉽지",
+          "startMs": 14986,
+          "endMs": 15168
+        },
+        {
+          "text": "않은",
+          "startMs": 15241,
+          "endMs": 15459
+        },
+        {
+          "text": "행동을",
+          "startMs": 15532,
+          "endMs": 15823
+        },
+        {
+          "text": "말할",
+          "startMs": 15895,
+          "endMs": 16114
+        },
+        {
+          "text": "때",
+          "startMs": 16186,
+          "endMs": 16405
+        },
+        {
+          "text": "자연스럽게",
+          "startMs": 16477,
+          "endMs": 16986
+        },
+        {
+          "text": "써요.",
+          "startMs": 17059,
+          "endMs": 17859
+        },
+        {
+          "text": "일상에서",
+          "startMs": 18005,
+          "endMs": 18368
+        },
+        {
+          "text": "자주",
+          "startMs": 18441,
+          "endMs": 18659
+        },
+        {
+          "text": "쓰니",
+          "startMs": 18732,
+          "endMs": 19168
+        },
+        {
+          "text": "꼭",
+          "startMs": 19277,
+          "endMs": 19386
+        },
+        {
+          "text": "익혀",
+          "startMs": 19459,
+          "endMs": 19605
+        },
+        {
+          "text": "두면",
+          "startMs": 19677,
+          "endMs": 20041
+        },
+        {
+          "text": "정말",
+          "startMs": 20150,
+          "endMs": 20405
+        },
+        {
+          "text": "유용해요.",
+          "startMs": 20477,
+          "endMs": 21030
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 21510,
+      "endMs": 23400,
+      "words": [
+        {
+          "text": "예문",
+          "startMs": 21510,
+          "endMs": 21874
+        },
+        {
+          "text": "세",
+          "startMs": 21946,
+          "endMs": 22019
+        },
+        {
+          "text": "개,",
+          "startMs": 22092,
+          "endMs": 22601
+        },
+        {
+          "text": "바로",
+          "startMs": 22674,
+          "endMs": 22819
+        },
+        {
+          "text": "갈게요!",
+          "startMs": 22892,
+          "endMs": 23400
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 23700,
+      "endMs": 25570,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 23700,
+          "endMs": 23940
+        },
+        {
+          "text": "hard",
+          "startMs": 24100,
+          "endMs": 24340
+        },
+        {
+          "text": "to",
+          "startMs": 24420,
+          "endMs": 24500
+        },
+        {
+          "text": "wake",
+          "startMs": 24580,
+          "endMs": 24660
+        },
+        {
+          "text": "up",
+          "startMs": 24740,
+          "endMs": 24900
+        },
+        {
+          "text": "early.",
+          "startMs": 24980,
+          "endMs": 25570
+        }
+      ]
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 25870,
+      "endMs": 27350,
+      "words": [
+        {
+          "text": "일찍",
+          "startMs": 25870,
+          "endMs": 26234
+        },
+        {
+          "text": "일어나기",
+          "startMs": 26270,
+          "endMs": 26670
+        },
+        {
+          "text": "힘들어",
+          "startMs": 26779,
+          "endMs": 27350
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 27650,
+      "endMs": 29290,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 27650,
+          "endMs": 27970
+        },
+        {
+          "text": "hard",
+          "startMs": 28130,
+          "endMs": 28290
+        },
+        {
+          "text": "to",
+          "startMs": 28370,
+          "endMs": 28450
+        },
+        {
+          "text": "say",
+          "startMs": 28530,
+          "endMs": 28610
+        },
+        {
+          "text": "no.",
+          "startMs": 28770,
+          "endMs": 29290
+        }
+      ]
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 29590,
+      "endMs": 30930,
+      "words": [
+        {
+          "text": "거절하기가",
+          "startMs": 29590,
+          "endMs": 30245
+        },
+        {
+          "text": "어려워",
+          "startMs": 30317,
+          "endMs": 30930
+        }
+      ]
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 31230,
+      "endMs": 32980,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 31230,
+          "endMs": 31490
+        },
+        {
+          "text": "hard",
+          "startMs": 31570,
+          "endMs": 31810
+        },
+        {
+          "text": "to",
+          "startMs": 31890,
+          "endMs": 31970
+        },
+        {
+          "text": "find",
+          "startMs": 32130,
+          "endMs": 32290
+        },
+        {
+          "text": "time.",
+          "startMs": 32570,
+          "endMs": 32980
+        }
+      ]
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 33280,
+      "endMs": 34580,
+      "words": [
+        {
+          "text": "시간",
+          "startMs": 33280,
+          "endMs": 33571
+        },
+        {
+          "text": "내기",
+          "startMs": 33644,
+          "endMs": 33862
+        },
+        {
+          "text": "힘들어",
+          "startMs": 33971,
+          "endMs": 34580
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 35060,
+      "endMs": 36350,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 35060,
+          "endMs": 35496
+        },
+        {
+          "text": "따라",
+          "startMs": 35569,
+          "endMs": 35751
+        },
+        {
+          "text": "해",
+          "startMs": 35787,
+          "endMs": 35860
+        },
+        {
+          "text": "보세요!",
+          "startMs": 35933,
+          "endMs": 36350
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 36650,
+      "endMs": 38530,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 36650,
+          "endMs": 36890
+        },
+        {
+          "text": "hard",
+          "startMs": 37050,
+          "endMs": 37290
+        },
+        {
+          "text": "to",
+          "startMs": 37370,
+          "endMs": 37450
+        },
+        {
+          "text": "wake",
+          "startMs": 37570,
+          "endMs": 37690
+        },
+        {
+          "text": "up",
+          "startMs": 37770,
+          "endMs": 37850
+        },
+        {
+          "text": "early.",
+          "startMs": 37930,
+          "endMs": 38530
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 40786
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 41266,
+      "endMs": 47706,
+      "words": [
+        {
+          "text": "힘들거나",
+          "startMs": 41266,
+          "endMs": 41921
+        },
+        {
+          "text": "어려운",
+          "startMs": 41993,
+          "endMs": 42357
+        },
+        {
+          "text": "일,",
+          "startMs": 42430,
+          "endMs": 42866
+        },
+        {
+          "text": "영어로",
+          "startMs": 43011,
+          "endMs": 43448
+        },
+        {
+          "text": "자연스럽게",
+          "startMs": 43521,
+          "endMs": 44102
+        },
+        {
+          "text": "말해",
+          "startMs": 44175,
+          "endMs": 44321
+        },
+        {
+          "text": "보세요.",
+          "startMs": 44393,
+          "endMs": 45193
+        },
+        {
+          "text": "더",
+          "startMs": 45266,
+          "endMs": 45411
+        },
+        {
+          "text": "자세한",
+          "startMs": 45484,
+          "endMs": 45775
+        },
+        {
+          "text": "설명은",
+          "startMs": 45848,
+          "endMs": 46430
+        },
+        {
+          "text": "위고업잉글리시에서!",
+          "startMs": 46502,
+          "endMs": 47706
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "startMs": 0,
+      "endMs": 3740
+    },
+    {
+      "id": "s2",
+      "startMs": 3740,
+      "endMs": 21270
+    },
+    {
+      "id": "s3",
+      "startMs": 21270,
+      "endMs": 34820
+    },
+    {
+      "id": "s4",
+      "startMs": 34820,
+      "endMs": 41026
+    },
+    {
+      "id": "s5",
+      "startMs": 41026,
+      "endMs": 48906
+    }
+  ],
+  "measured": true,
+  "audioFile": "narration.wav",
+  "loudnessLufs": -16.15,
+  "provider": "elevenlabs/eleven_v4"
+}

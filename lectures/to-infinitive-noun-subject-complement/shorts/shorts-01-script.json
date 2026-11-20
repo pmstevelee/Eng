@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "slug": "to-infinitive-noun-subject-complement-shorts-01",
+  "title": "to부정사의 명사적 용법(주어·보어) 숏폼 1 — My plan is to ~.",
+  "grammarPoint": {
+    "code": "G07-01-01",
+    "title": "명사적 용법(주어·보어)"
+  },
+  "targetMinutes": 1,
+  "createdAt": "2026-11-11T22:49:27.914Z",
+  "format": "shorts",
+  "tempo": {
+    "koSpeedScale": 1.1,
+    "enSpeed": 1,
+    "gapScale": 0.6,
+    "leadInMs": 250,
+    "tailMs": 1200,
+    "repeatPause": {
+      "factor": 1.2,
+      "extraSec": 0
+    }
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "type": "hook",
+      "data": {
+        "question": "'집에서 푹 쉴 계획이야' 영어로 바로 말할 수 있나요?",
+        "sub": "3초 안에 떠올려 보세요"
+      },
+      "chapter": "훅"
+    },
+    {
+      "id": "s2",
+      "type": "pattern",
+      "data": {
+        "pattern": "My plan is to ~.",
+        "ko": "내 계획은 ~하는 거야 / ~할 계획이야",
+        "slot": "동사원형"
+      },
+      "chapter": "패턴"
+    },
+    {
+      "id": "s3",
+      "type": "examples",
+      "data": {
+        "examples": [
+          {
+            "en": "My plan is to stay home and relax.",
+            "ko": "집에서 푹 쉴 계획이야"
+          },
+          {
+            "en": "My plan is to finish this by Friday.",
+            "ko": "금요일까지 이걸 끝낼 계획이야"
+          },
+          {
+            "en": "My plan is to leave early tomorrow.",
+            "ko": "내일 일찍 출발할 계획이야"
+          }
+        ]
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s4",
+      "type": "repeat",
+      "data": {
+        "sentence": "My plan is to stay home and relax.",
+        "ko": "집에서 푹 쉴 계획이야",
+        "stress": [
+          "plan",
+          "home",
+          "relax"
+        ],
+        "links": [
+          {
+            "text": "plan is",
+            "hint": "플래니즈"
+          }
+        ]
+      },
+      "chapter": "따라하기"
+    },
+    {
+      "id": "s5",
+      "type": "cta",
+      "data": {
+        "lectureTitle": "to부정사의 명사적 용법(주어·보어)",
+        "message": "더 자세한 설명은 위고업잉글리시에서!"
+      },
+      "chapter": "위고업잉글리시 안내"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "'집에서 푹 쉴 계획이야' 영어로 바로 말할 수 있나요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "오늘의 패턴은 이거예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "My plan is to ….",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "내가 하려는 계획을 말할 때 쓰는 표현이에요. 뒤에 하고 싶은 일을 동사원형으로 붙이면 돼요.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "예문 세 개, 바로 가볼게요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "My plan is to stay home and relax.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "집에서 푹 쉴 계획이야",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "My plan is to finish this by Friday.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "금요일까지 이걸 끝낼 계획이야",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "My plan is to leave early tomorrow.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "내일 일찍 출발할 계획이야",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이제 따라 해 보세요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "My plan is to stay home and relax.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "나만의 계획도 이 패턴으로 말해 보세요. 더 자세한 설명은 위고업잉글리시에서!",
+      "emotion": "칭찬"
+    }
+  ]
+}

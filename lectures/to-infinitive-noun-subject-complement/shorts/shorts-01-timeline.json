@@ -1,0 +1,627 @@
+{
+  "version": 1,
+  "totalMs": 47096,
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "startMs": 250,
+      "endMs": 4120,
+      "words": [
+        {
+          "text": "집에서",
+          "startMs": 250,
+          "endMs": 759
+        },
+        {
+          "text": "푹",
+          "startMs": 905,
+          "endMs": 1050
+        },
+        {
+          "text": "쉴",
+          "startMs": 1159,
+          "endMs": 1268
+        },
+        {
+          "text": "계획이야",
+          "startMs": 1341,
+          "endMs": 1923
+        },
+        {
+          "text": "영어로",
+          "startMs": 2432,
+          "endMs": 2941
+        },
+        {
+          "text": "바로",
+          "startMs": 3014,
+          "endMs": 3232
+        },
+        {
+          "text": "말할",
+          "startMs": 3305,
+          "endMs": 3523
+        },
+        {
+          "text": "수",
+          "startMs": 3559,
+          "endMs": 3595
+        },
+        {
+          "text": "있나요?",
+          "startMs": 3668,
+          "endMs": 4120
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 4600,
+      "endMs": 6250,
+      "words": [
+        {
+          "text": "오늘의",
+          "startMs": 4600,
+          "endMs": 4964
+        },
+        {
+          "text": "패턴은",
+          "startMs": 5036,
+          "endMs": 5545
+        },
+        {
+          "text": "이거예요.",
+          "startMs": 5618,
+          "endMs": 6250
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 6550,
+      "endMs": 8060,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 6550,
+          "endMs": 6810
+        },
+        {
+          "text": "plan",
+          "startMs": 7010,
+          "endMs": 7210
+        },
+        {
+          "text": "is",
+          "startMs": 7290,
+          "endMs": 7530
+        },
+        {
+          "text": "to.",
+          "startMs": 7730,
+          "endMs": 8060
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 8360,
+      "endMs": 14470,
+      "words": [
+        {
+          "text": "내가",
+          "startMs": 8360,
+          "endMs": 8651
+        },
+        {
+          "text": "하려는",
+          "startMs": 8724,
+          "endMs": 9087
+        },
+        {
+          "text": "계획을",
+          "startMs": 9160,
+          "endMs": 9524
+        },
+        {
+          "text": "말할",
+          "startMs": 9596,
+          "endMs": 9815
+        },
+        {
+          "text": "때",
+          "startMs": 9887,
+          "endMs": 10033
+        },
+        {
+          "text": "쓰는",
+          "startMs": 10105,
+          "endMs": 10251
+        },
+        {
+          "text": "표현이에요.",
+          "startMs": 10324,
+          "endMs": 11415
+        },
+        {
+          "text": "뒤에",
+          "startMs": 11487,
+          "endMs": 11851
+        },
+        {
+          "text": "하고",
+          "startMs": 11924,
+          "endMs": 12142
+        },
+        {
+          "text": "싶은",
+          "startMs": 12251,
+          "endMs": 12433
+        },
+        {
+          "text": "일을",
+          "startMs": 12505,
+          "endMs": 12869
+        },
+        {
+          "text": "동사원형으로",
+          "startMs": 13015,
+          "endMs": 13742
+        },
+        {
+          "text": "붙이면",
+          "startMs": 13815,
+          "endMs": 14105
+        },
+        {
+          "text": "돼요.",
+          "startMs": 14178,
+          "endMs": 14470
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 14950,
+      "endMs": 16900,
+      "words": [
+        {
+          "text": "예문",
+          "startMs": 14950,
+          "endMs": 15314
+        },
+        {
+          "text": "세",
+          "startMs": 15386,
+          "endMs": 15459
+        },
+        {
+          "text": "개,",
+          "startMs": 15532,
+          "endMs": 16041
+        },
+        {
+          "text": "바로",
+          "startMs": 16114,
+          "endMs": 16259
+        },
+        {
+          "text": "가볼게요!",
+          "startMs": 16332,
+          "endMs": 16900
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 17200,
+      "endMs": 19940,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 17200,
+          "endMs": 17420
+        },
+        {
+          "text": "plan",
+          "startMs": 17620,
+          "endMs": 17820
+        },
+        {
+          "text": "is",
+          "startMs": 17900,
+          "endMs": 17980
+        },
+        {
+          "text": "to",
+          "startMs": 18060,
+          "endMs": 18140
+        },
+        {
+          "text": "stay",
+          "startMs": 18220,
+          "endMs": 18460
+        },
+        {
+          "text": "home",
+          "startMs": 18540,
+          "endMs": 18940
+        },
+        {
+          "text": "and",
+          "startMs": 19020,
+          "endMs": 19100
+        },
+        {
+          "text": "relax.",
+          "startMs": 19260,
+          "endMs": 19940
+        }
+      ]
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 20240,
+      "endMs": 22000,
+      "words": [
+        {
+          "text": "집에서",
+          "startMs": 20240,
+          "endMs": 20749
+        },
+        {
+          "text": "푹",
+          "startMs": 20931,
+          "endMs": 21113
+        },
+        {
+          "text": "쉴",
+          "startMs": 21222,
+          "endMs": 21331
+        },
+        {
+          "text": "계획이야",
+          "startMs": 21476,
+          "endMs": 22000
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 22300,
+      "endMs": 24810,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 22300,
+          "endMs": 22520
+        },
+        {
+          "text": "plan",
+          "startMs": 22720,
+          "endMs": 22920
+        },
+        {
+          "text": "is",
+          "startMs": 23000,
+          "endMs": 23160
+        },
+        {
+          "text": "to",
+          "startMs": 23200,
+          "endMs": 23240
+        },
+        {
+          "text": "finish",
+          "startMs": 23400,
+          "endMs": 23640
+        },
+        {
+          "text": "this",
+          "startMs": 23720,
+          "endMs": 23880
+        },
+        {
+          "text": "by",
+          "startMs": 23960,
+          "endMs": 24120
+        },
+        {
+          "text": "Friday.",
+          "startMs": 24200,
+          "endMs": 24810
+        }
+      ]
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 25110,
+      "endMs": 27230,
+      "words": [
+        {
+          "text": "금요일까지",
+          "startMs": 25110,
+          "endMs": 25973
+        },
+        {
+          "text": "이걸",
+          "startMs": 26045,
+          "endMs": 26336
+        },
+        {
+          "text": "끝낼",
+          "startMs": 26409,
+          "endMs": 26627
+        },
+        {
+          "text": "계획이야",
+          "startMs": 26773,
+          "endMs": 27230
+        }
+      ]
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 27530,
+      "endMs": 29930,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 27530,
+          "endMs": 27750
+        },
+        {
+          "text": "plan",
+          "startMs": 27950,
+          "endMs": 28150
+        },
+        {
+          "text": "is",
+          "startMs": 28310,
+          "endMs": 28390
+        },
+        {
+          "text": "to",
+          "startMs": 28470,
+          "endMs": 28550
+        },
+        {
+          "text": "leave",
+          "startMs": 28630,
+          "endMs": 28790
+        },
+        {
+          "text": "early",
+          "startMs": 28950,
+          "endMs": 29190
+        },
+        {
+          "text": "tomorrow.",
+          "startMs": 29270,
+          "endMs": 29930
+        }
+      ]
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 30230,
+      "endMs": 32070,
+      "words": [
+        {
+          "text": "내일",
+          "startMs": 30230,
+          "endMs": 30594
+        },
+        {
+          "text": "일찍",
+          "startMs": 30812,
+          "endMs": 30957
+        },
+        {
+          "text": "출발할",
+          "startMs": 31030,
+          "endMs": 31394
+        },
+        {
+          "text": "계획이야",
+          "startMs": 31466,
+          "endMs": 32070
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 32550,
+      "endMs": 33800,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 32550,
+          "endMs": 32986
+        },
+        {
+          "text": "따라",
+          "startMs": 33059,
+          "endMs": 33205
+        },
+        {
+          "text": "해",
+          "startMs": 33241,
+          "endMs": 33277
+        },
+        {
+          "text": "보세요!",
+          "startMs": 33350,
+          "endMs": 33800
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 34100,
+      "endMs": 36930,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 34100,
+          "endMs": 34330
+        },
+        {
+          "text": "plan",
+          "startMs": 34530,
+          "endMs": 34730
+        },
+        {
+          "text": "is",
+          "startMs": 34810,
+          "endMs": 34970
+        },
+        {
+          "text": "to",
+          "startMs": 35010,
+          "endMs": 35050
+        },
+        {
+          "text": "stay",
+          "startMs": 35210,
+          "endMs": 35370
+        },
+        {
+          "text": "home",
+          "startMs": 35530,
+          "endMs": 35930
+        },
+        {
+          "text": "and",
+          "startMs": 36010,
+          "endMs": 36090
+        },
+        {
+          "text": "relax.",
+          "startMs": 36210,
+          "endMs": 36930
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 40326
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 40806,
+      "endMs": 45896,
+      "words": [
+        {
+          "text": "나만의",
+          "startMs": 40806,
+          "endMs": 41232
+        },
+        {
+          "text": "계획도",
+          "startMs": 41414,
+          "endMs": 41814
+        },
+        {
+          "text": "이",
+          "startMs": 41887,
+          "endMs": 42032
+        },
+        {
+          "text": "패턴으로",
+          "startMs": 42105,
+          "endMs": 42469
+        },
+        {
+          "text": "말해",
+          "startMs": 42541,
+          "endMs": 42687
+        },
+        {
+          "text": "보세요.",
+          "startMs": 42760,
+          "endMs": 43560
+        },
+        {
+          "text": "더",
+          "startMs": 43632,
+          "endMs": 43705
+        },
+        {
+          "text": "자세한",
+          "startMs": 43851,
+          "endMs": 44069
+        },
+        {
+          "text": "설명은",
+          "startMs": 44141,
+          "endMs": 44651
+        },
+        {
+          "text": "위고업잉글리시에서!",
+          "startMs": 44723,
+          "endMs": 45896
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "startMs": 0,
+      "endMs": 4360
+    },
+    {
+      "id": "s2",
+      "startMs": 4360,
+      "endMs": 14710
+    },
+    {
+      "id": "s3",
+      "startMs": 14710,
+      "endMs": 32310
+    },
+    {
+      "id": "s4",
+      "startMs": 32310,
+      "endMs": 40566
+    },
+    {
+      "id": "s5",
+      "startMs": 40566,
+      "endMs": 47096
+    }
+  ],
+  "measured": true,
+  "audioFile": "narration.wav",
+  "loudnessLufs": -16.2,
+  "provider": "elevenlabs/eleven_v4"
+}
