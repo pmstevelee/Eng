@@ -1,0 +1,216 @@
+{
+  "version": 1,
+  "slug": "subject-verb-agreement-shorts-03",
+  "title": "주어와 동사의 수 일치 숏폼 3 — How much is ~?",
+  "grammarPoint": {
+    "code": "G12-01-01",
+    "title": "주어와 동사의 수 일치"
+  },
+  "targetMinutes": 1,
+  "createdAt": "2026-11-20T02:50:07.154Z",
+  "format": "shorts",
+  "tempo": {
+    "koSpeedScale": 1.1,
+    "enSpeed": 1,
+    "gapScale": 0.6,
+    "leadInMs": 250,
+    "tailMs": 1200,
+    "repeatPause": {
+      "factor": 1.2,
+      "extraSec": 0
+    }
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "type": "hook",
+      "data": {
+        "question": "'~ 얼마예요?' 영어로 바로 말할 수 있나요?",
+        "sub": "3초 안에 떠올려 보세요"
+      },
+      "chapter": "훅"
+    },
+    {
+      "id": "s2",
+      "type": "pattern",
+      "data": {
+        "pattern": "How much is ~?",
+        "ko": "~ 얼마예요?",
+        "slot": "단수 명사(this ~)"
+      },
+      "chapter": "패턴"
+    },
+    {
+      "id": "s3",
+      "type": "examples",
+      "data": {
+        "examples": [
+          {
+            "en": "How much is this jacket?",
+            "ko": "이 재킷 얼마예요?"
+          },
+          {
+            "en": "How much is this cap?",
+            "ko": "이 모자 얼마예요?"
+          },
+          {
+            "en": "How much are these pants?",
+            "ko": "이 바지 얼마예요?"
+          }
+        ]
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s4",
+      "type": "repeat",
+      "data": {
+        "sentence": "How much is this jacket?",
+        "ko": "이 재킷 얼마예요?",
+        "stress": [
+          "much",
+          "this",
+          "jacket"
+        ],
+        "links": [
+          {
+            "text": "much is",
+            "hint": "머치즈"
+          }
+        ]
+      },
+      "chapter": "따라하기"
+    },
+    {
+      "id": "s5",
+      "type": "cta",
+      "data": {
+        "lectureTitle": "주어와 동사의 수 일치",
+        "message": "더 자세한 설명은 위고업잉글리시에서!"
+      },
+      "chapter": "위고업잉글리시 안내"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "'~ 얼마예요?' 영어로 바로 말할 수 있나요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "이번엔 가격 묻는 패턴이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "How much is …?",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "가게에서 물건 하나의 가격을 물을 때 써요.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s2-3b",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "여러 개이거나, 신발·바지처럼 짝으로 된 건 복수라서 동사가 바뀌어요.",
+      "emotion": "강조"
+    },
+    {
+      "id": "s2-3c",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "How much are these shoes?",
+      "emotion": "강조"
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "예문 세 개, 바로 갈게요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "How much is this jacket?",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "이 재킷 얼마예요?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "How much is this cap?",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "이 모자 얼마예요?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "How much are these pants?",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "이 바지 얼마예요?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이제 따라 해 보세요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "How much is this jacket?",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "쇼핑할 때 가격 물어보기, 이제 자신 있죠? 꼭 소리 내어 써 보세요. 더 자세한 설명은 위고업잉글리시에서!",
+      "emotion": "칭찬"
+    }
+  ]
+}

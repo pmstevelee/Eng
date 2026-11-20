@@ -1,0 +1,670 @@
+{
+  "version": 1,
+  "totalMs": 48767,
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "startMs": 250,
+      "endMs": 3640,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 250,
+          "endMs": 395
+        },
+        {
+          "text": "근처에",
+          "startMs": 468,
+          "endMs": 832
+        },
+        {
+          "text": "있어요?",
+          "startMs": 905,
+          "endMs": 1777
+        },
+        {
+          "text": "영어로",
+          "startMs": 1923,
+          "endMs": 2359
+        },
+        {
+          "text": "바로",
+          "startMs": 2432,
+          "endMs": 2650
+        },
+        {
+          "text": "말할",
+          "startMs": 2723,
+          "endMs": 2941
+        },
+        {
+          "text": "수",
+          "startMs": 3014,
+          "endMs": 3086
+        },
+        {
+          "text": "있나요?",
+          "startMs": 3159,
+          "endMs": 3640
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 4120,
+      "endMs": 7350,
+      "words": [
+        {
+          "text": "오늘은",
+          "startMs": 4120,
+          "endMs": 4847
+        },
+        {
+          "text": "이",
+          "startMs": 4920,
+          "endMs": 4993
+        },
+        {
+          "text": "근처에",
+          "startMs": 5138,
+          "endMs": 5429
+        },
+        {
+          "text": "있어요?",
+          "startMs": 5502,
+          "endMs": 6375
+        },
+        {
+          "text": "패턴",
+          "startMs": 6447,
+          "endMs": 6738
+        },
+        {
+          "text": "배워요.",
+          "startMs": 6811,
+          "endMs": 7350
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 7650,
+      "endMs": 9680,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 7650,
+          "endMs": 7840
+        },
+        {
+          "text": "there",
+          "startMs": 7960,
+          "endMs": 8080
+        },
+        {
+          "text": "a,",
+          "startMs": 8240,
+          "endMs": 8640
+        },
+        {
+          "text": "around",
+          "startMs": 8960,
+          "endMs": 9280
+        },
+        {
+          "text": "here?",
+          "startMs": 9360,
+          "endMs": 9680
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 9980,
+      "endMs": 12910,
+      "words": [
+        {
+          "text": "근처에",
+          "startMs": 9980,
+          "endMs": 10635
+        },
+        {
+          "text": "무언가",
+          "startMs": 10707,
+          "endMs": 11071
+        },
+        {
+          "text": "하나",
+          "startMs": 11144,
+          "endMs": 11325
+        },
+        {
+          "text": "있는지",
+          "startMs": 11362,
+          "endMs": 11944
+        },
+        {
+          "text": "물을",
+          "startMs": 12089,
+          "endMs": 12307
+        },
+        {
+          "text": "때",
+          "startMs": 12380,
+          "endMs": 12453
+        },
+        {
+          "text": "써요.",
+          "startMs": 12525,
+          "endMs": 12910
+        }
+      ]
+    },
+    {
+      "id": "s2-3b",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 13090,
+      "endMs": 16950,
+      "words": [
+        {
+          "text": "찾는",
+          "startMs": 13090,
+          "endMs": 13454
+        },
+        {
+          "text": "게",
+          "startMs": 13526,
+          "endMs": 13672
+        },
+        {
+          "text": "여러",
+          "startMs": 13745,
+          "endMs": 14035
+        },
+        {
+          "text": "개면",
+          "startMs": 14108,
+          "endMs": 14617
+        },
+        {
+          "text": "비동사가",
+          "startMs": 14690,
+          "endMs": 15272
+        },
+        {
+          "text": "바뀌어요.",
+          "startMs": 15490,
+          "endMs": 16217
+        },
+        {
+          "text": "이렇게요.",
+          "startMs": 16290,
+          "endMs": 16950
+        }
+      ]
+    },
+    {
+      "id": "s2-3c",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 17250,
+      "endMs": 19340,
+      "words": [
+        {
+          "text": "Are",
+          "startMs": 17250,
+          "endMs": 17390
+        },
+        {
+          "text": "there",
+          "startMs": 17470,
+          "endMs": 17550
+        },
+        {
+          "text": "any",
+          "startMs": 17630,
+          "endMs": 17710
+        },
+        {
+          "text": "good",
+          "startMs": 17870,
+          "endMs": 18030
+        },
+        {
+          "text": "restaurants",
+          "startMs": 18110,
+          "endMs": 18590
+        },
+        {
+          "text": "around",
+          "startMs": 18670,
+          "endMs": 18910
+        },
+        {
+          "text": "here?",
+          "startMs": 18990,
+          "endMs": 19340
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 19820,
+      "endMs": 22140,
+      "words": [
+        {
+          "text": "예문",
+          "startMs": 19820,
+          "endMs": 20184
+        },
+        {
+          "text": "세",
+          "startMs": 20329,
+          "endMs": 20402
+        },
+        {
+          "text": "개,",
+          "startMs": 20475,
+          "endMs": 20984
+        },
+        {
+          "text": "바로",
+          "startMs": 21056,
+          "endMs": 21347
+        },
+        {
+          "text": "들어갑니다!",
+          "startMs": 21420,
+          "endMs": 22140
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 22440,
+      "endMs": 24160,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 22440,
+          "endMs": 22580
+        },
+        {
+          "text": "there",
+          "startMs": 22660,
+          "endMs": 22740
+        },
+        {
+          "text": "a",
+          "startMs": 22820,
+          "endMs": 22900
+        },
+        {
+          "text": "bathroom",
+          "startMs": 22980,
+          "endMs": 23380
+        },
+        {
+          "text": "around",
+          "startMs": 23460,
+          "endMs": 23700
+        },
+        {
+          "text": "here?",
+          "startMs": 23780,
+          "endMs": 24160
+        }
+      ]
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 24460,
+      "endMs": 26360,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 24460,
+          "endMs": 24605
+        },
+        {
+          "text": "근처에",
+          "startMs": 24678,
+          "endMs": 25260
+        },
+        {
+          "text": "화장실",
+          "startMs": 25405,
+          "endMs": 25769
+        },
+        {
+          "text": "있어요?",
+          "startMs": 25878,
+          "endMs": 26360
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 26660,
+      "endMs": 28810,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 26660,
+          "endMs": 26800
+        },
+        {
+          "text": "there",
+          "startMs": 26880,
+          "endMs": 27040
+        },
+        {
+          "text": "a",
+          "startMs": 27093,
+          "endMs": 27147
+        },
+        {
+          "text": "convenience",
+          "startMs": 27200,
+          "endMs": 27760
+        },
+        {
+          "text": "store",
+          "startMs": 27920,
+          "endMs": 28080
+        },
+        {
+          "text": "around",
+          "startMs": 28240,
+          "endMs": 28400
+        },
+        {
+          "text": "here?",
+          "startMs": 28560,
+          "endMs": 28810
+        }
+      ]
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 29110,
+      "endMs": 31040,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 29110,
+          "endMs": 29255
+        },
+        {
+          "text": "근처에",
+          "startMs": 29328,
+          "endMs": 29983
+        },
+        {
+          "text": "편의점",
+          "startMs": 30055,
+          "endMs": 30419
+        },
+        {
+          "text": "있어요?",
+          "startMs": 30492,
+          "endMs": 31040
+        }
+      ]
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 31340,
+      "endMs": 32960,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 31340,
+          "endMs": 31470
+        },
+        {
+          "text": "there",
+          "startMs": 31550,
+          "endMs": 31710
+        },
+        {
+          "text": "a",
+          "startMs": 31750,
+          "endMs": 31790
+        },
+        {
+          "text": "bank",
+          "startMs": 31950,
+          "endMs": 32190
+        },
+        {
+          "text": "around",
+          "startMs": 32350,
+          "endMs": 32510
+        },
+        {
+          "text": "here?",
+          "startMs": 32590,
+          "endMs": 32960
+        }
+      ]
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 33260,
+      "endMs": 35100,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 33260,
+          "endMs": 33405
+        },
+        {
+          "text": "근처에",
+          "startMs": 33551,
+          "endMs": 34133
+        },
+        {
+          "text": "은행",
+          "startMs": 34278,
+          "endMs": 34496
+        },
+        {
+          "text": "있어요?",
+          "startMs": 34605,
+          "endMs": 35100
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 35580,
+      "endMs": 36930,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 35580,
+          "endMs": 36016
+        },
+        {
+          "text": "따라",
+          "startMs": 36089,
+          "endMs": 36235
+        },
+        {
+          "text": "해",
+          "startMs": 36271,
+          "endMs": 36307
+        },
+        {
+          "text": "보세요!",
+          "startMs": 36380,
+          "endMs": 36930
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 37230,
+      "endMs": 38970,
+      "words": [
+        {
+          "text": "Is",
+          "startMs": 37230,
+          "endMs": 37370
+        },
+        {
+          "text": "there",
+          "startMs": 37450,
+          "endMs": 37530
+        },
+        {
+          "text": "a",
+          "startMs": 37610,
+          "endMs": 37690
+        },
+        {
+          "text": "bathroom",
+          "startMs": 37770,
+          "endMs": 38170
+        },
+        {
+          "text": "around",
+          "startMs": 38250,
+          "endMs": 38490
+        },
+        {
+          "text": "here?",
+          "startMs": 38570,
+          "endMs": 38970
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 41058
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 41538,
+      "endMs": 47567,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 41538,
+          "endMs": 41746
+        },
+        {
+          "text": "패턴,",
+          "startMs": 41855,
+          "endMs": 42546
+        },
+        {
+          "text": "입에",
+          "startMs": 42619,
+          "endMs": 42837
+        },
+        {
+          "text": "익혀",
+          "startMs": 42910,
+          "endMs": 43055
+        },
+        {
+          "text": "두면",
+          "startMs": 43128,
+          "endMs": 43564
+        },
+        {
+          "text": "정말",
+          "startMs": 43710,
+          "endMs": 44001
+        },
+        {
+          "text": "편해요.",
+          "startMs": 44110,
+          "endMs": 44946
+        },
+        {
+          "text": "더",
+          "startMs": 45019,
+          "endMs": 45164
+        },
+        {
+          "text": "자세한",
+          "startMs": 45237,
+          "endMs": 45528
+        },
+        {
+          "text": "설명은",
+          "startMs": 45637,
+          "endMs": 46183
+        },
+        {
+          "text": "위고업잉글리시에서!",
+          "startMs": 46255,
+          "endMs": 47567
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "startMs": 0,
+      "endMs": 3880
+    },
+    {
+      "id": "s2",
+      "startMs": 3880,
+      "endMs": 19580
+    },
+    {
+      "id": "s3",
+      "startMs": 19580,
+      "endMs": 35340
+    },
+    {
+      "id": "s4",
+      "startMs": 35340,
+      "endMs": 41298
+    },
+    {
+      "id": "s5",
+      "startMs": 41298,
+      "endMs": 48767
+    }
+  ],
+  "measured": true,
+  "audioFile": "narration.wav",
+  "loudnessLufs": -16.03,
+  "provider": "elevenlabs/eleven_v4"
+}

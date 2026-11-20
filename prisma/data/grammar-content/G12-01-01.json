@@ -1,0 +1,619 @@
+{
+  "code": "G12-01-01",
+  "summary": "영어는 주어가 하나(단수)인지 여럿(복수)인지에 따라 동사 모양을 맞춰요. 이걸 수 일치라고 해요. 3인칭 단수 주어 + 현재일 때 일반동사에 -s를 붙이고, be·have·do는 is·has·does를 써요. 복수 주어면 are·have·do와 동사원형을 써요. A and B는 복수, every·everyone·셀 수 없는 명사·동명사 주어는 단수예요. There is·are는 뒤에 오는 명사에 맞춰요.",
+  "rules": [
+    {
+      "text": "우리말은 '학생이 와요 / 학생들이 와요'처럼 동사가 같아요. 영어는 주어가 하나냐 여럿이냐에 따라 동사 모양을 맞춰요. 이걸 수 일치라고 해요.",
+      "formula": "A student comes. / Students come."
+    },
+    {
+      "text": "현재시제 일반동사는 주어가 3인칭 단수일 때만 -s를 붙여요. I·you는 한 명이어도 -s를 붙이지 않아요.",
+      "formula": "He plays. / They play. / I play."
+    },
+    {
+      "text": "be동사·have·do도 주어에 맞춰요.",
+      "formula": "is / are · was / were · has / have · does / do"
+    },
+    {
+      "text": "과거 일반동사와 조동사(can, will 등)는 주어와 상관없이 모양이 같아요.",
+      "formula": "He played. / They played. / He can swim."
+    },
+    {
+      "text": "명사에 붙는 -s는 '여럿', 동사에 붙는 -s는 '하나(3인칭 단수 현재)'라는 표시예요. people은 -s가 없어도 복수예요.",
+      "formula": "The dog barks. / The dogs bark. / People are"
+    },
+    {
+      "text": "and로 두 사람·두 물건을 묶은 주어는 여럿이라서 복수 동사를 써요.",
+      "formula": "Tom and Jerry are best friends."
+    },
+    {
+      "text": "each·every + 단수 명사, -one·-body·-thing으로 끝나는 말은 단수로 취급해요. 우리말로 '모두'여도 영어는 단수예요.",
+      "formula": "Every student has a locker. / Everyone is here."
+    },
+    {
+      "text": "셀 수 없는 명사(water, news, information)는 단수예요. news는 -s로 끝나도 단수예요.",
+      "formula": "Water is / The news is"
+    },
+    {
+      "text": "동명사 주어는 하나의 행동이라서 단수예요. 바로 앞 명사에 끌려 복수 동사를 쓰지 않아요.",
+      "formula": "Reading comics is fun."
+    },
+    {
+      "text": "There is·are에서 진짜 주어는 be동사 뒤의 명사예요. 뒤의 명사가 단수거나 셀 수 없으면 is, 복수면 are예요.",
+      "formula": "There is a cat. / There are two cats. / There is some milk."
+    },
+    {
+      "text": "회화에서는 복수 앞에도 There's라고 줄여 말하는 사람이 많지만, 시험과 글에서는 There are가 맞아요.",
+      "formula": "There are many people here."
+    }
+  ],
+  "examples": [
+    {
+      "en": "My brother plays the guitar.",
+      "ko": "우리 형은 기타를 쳐요. (3인칭 단수 현재)",
+      "highlight": "plays"
+    },
+    {
+      "en": "Do your parents work on weekends?",
+      "ko": "너희 부모님은 주말에도 일하셔? (복수 주어 → Do)",
+      "highlight": "Do"
+    },
+    {
+      "en": "Tom and I are in the same class.",
+      "ko": "톰이랑 나는 같은 반이야. (A and B → 복수)",
+      "highlight": "are"
+    },
+    {
+      "en": "Everyone is here, so let's get started.",
+      "ko": "다 왔으니까 시작하자. (everyone → 단수)",
+      "highlight": "is"
+    },
+    {
+      "en": "Every student has a locker.",
+      "ko": "학생마다 사물함이 있어요. (every + 단수 명사)",
+      "highlight": "has"
+    },
+    {
+      "en": "Water boils at 100 degrees.",
+      "ko": "물은 100도에서 끓어요. (셀 수 없는 명사 → 단수)",
+      "highlight": "boils"
+    },
+    {
+      "en": "Learning a new language takes time.",
+      "ko": "새 언어를 배우는 건 시간이 걸려요. (동명사 주어 → 단수)",
+      "highlight": "takes"
+    },
+    {
+      "en": "There are three people ahead of us.",
+      "ko": "우리 앞에 세 사람 있어요. (뒤의 명사가 복수)",
+      "highlight": "are"
+    },
+    {
+      "en": "The news is really surprising.",
+      "ko": "그 소식 정말 놀라워. (news는 단수)",
+      "highlight": "is"
+    },
+    {
+      "en": "Is there a pharmacy around here?",
+      "ko": "이 근처에 약국 있어요? (뒤의 명사가 단수)",
+      "highlight": "Is"
+    },
+    {
+      "en": "Everybody's talking about the new drama.",
+      "ko": "다들 새 드라마 얘기만 해. (Everybody's = Everybody is)",
+      "highlight": "Everybody's"
+    },
+    {
+      "en": "How much are these sneakers?",
+      "ko": "이 운동화 얼마예요? (짝으로 된 물건 → 복수)",
+      "highlight": "are"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "There is many people here.",
+      "correct": "There are many people here.",
+      "reason": "There 뒤 be동사는 뒤의 명사에 맞춰요. people은 -s가 없어도 복수라서 are예요."
+    },
+    {
+      "wrong": "Reading comics are fun.",
+      "correct": "Reading comics is fun.",
+      "reason": "주어는 '만화 읽기'라는 하나의 행동이에요. 바로 앞 comics에 끌려 are를 쓰지 않아요."
+    },
+    {
+      "wrong": "The news are really surprising.",
+      "correct": "The news is really surprising.",
+      "reason": "news는 -s로 끝나도 셀 수 없는 명사라서 단수예요."
+    },
+    {
+      "wrong": "Everyone love this song.",
+      "correct": "Everyone loves this song.",
+      "reason": "우리말로는 '모두'라서 여럿 같지만, everyone은 단수로 취급해요."
+    },
+    {
+      "wrong": "He cans swim.",
+      "correct": "He can swim.",
+      "reason": "조동사 can은 주어와 상관없이 모양이 같아요. -s를 붙이지 않아요."
+    },
+    {
+      "wrong": "I likes pizza.",
+      "correct": "I like pizza.",
+      "reason": "-s는 3인칭 단수 + 현재일 때만 붙여요. I·you는 한 명이어도 -s가 없어요."
+    }
+  ],
+  "sourceScript": {
+    "title": "주어와 동사의 수 일치 — 강의 기준 원고",
+    "content": "[강의 범위]\n주어와 동사의 수 일치 기본 단원이다. 대상은 중학생~고등학생, 성인 초급. 다루는 범위는 주어가 하나(단수)인지 여럿(복수)인지에 따라 동사 모양이 바뀐다는 점, 수 일치가 드러나는 곳(현재시제 일반동사 -s, be동사 am·is·are·was·were, have·has, do·does), 과거 일반동사·조동사는 주어와 상관없이 모양이 같다는 점, 명사의 -s는 복수·동사의 -s는 단수, A and B 주어는 복수, each·every + 단수 명사와 -one·-body·-thing은 단수, 셀 수 없는 명사(water, news, information)는 단수, 동명사 주어는 단수, There is·are는 뒤의 명사에 맞춘다는 점, people은 -s가 없어도 복수라는 점이다. 수식어가 붙은 긴 주어(G12-01-02), both A and B·either A or B·neither A nor B와 some of·most of 같은 부분 표현(G12-01-03), the number of·a number of(G12-01-04), 집합명사, 금액·시간 한 덩어리, 관계대명사절 안의 수 일치는 뒤 단원에서 다룬다.\n\n[도입]\nEveryone love this song. 은 틀린 문장이다. 우리말 '모두'는 여러 명 같지만 영어 everyone은 단수로 취급하므로 Everyone loves this song. 이 맞다.\n\n[1. 왜 필요할까]\n- 우리말은 '학생이 와요 / 학생들이 와요' 동사가 똑같다.\n- 영어는 주어가 하나냐 여럿이냐에 따라 동사 모양을 맞춘다. 이것이 수 일치다. A student comes. / Students come.\n- 그래서 동사만 들어도 주어가 하나인지 여럿인지 알 수 있다.\n\n[2. 어디서 보이나]\n- 현재시제 일반동사: He plays. / They play. -s는 3인칭 단수 + 현재일 때만 붙는다. I·you는 한 명이어도 -s가 없다(I play, You play).\n- be동사·have·do: is·are, was·were, has·have, does·do. I는 am, you는 are.\n- 과거 일반동사·조동사는 그대로: He played. / They played. / He can swim. (cans는 틀림)\n\n[3. 명사의 -s vs 동사의 -s]\n- The dog barks. (개 한 마리) / The dogs bark. (개 여러 마리)\n- 명사에 -s가 붙으면 복수, 동사에 -s가 붙으면 단수(3인칭 단수 현재).\n- people은 -s가 없어도 복수라서 People are ~.\n\n[4. A and B는 복수]\n- Tom and Jerry are best friends. / My sister and I are twins.\n- and로 두 사람·두 물건을 묶으면 여럿이므로 복수 동사를 쓴다.\n\n[5. 하나로 보는 주어 ①]\n- each·every + 단수 명사: Every student has a locker.\n- everyone·somebody·nothing 같은 -one·-body·-thing: Everyone is here.\n- 우리말로 '모두'여도 영어는 단수 취급이다. everyone은 '한 사람 한 사람 모두'라는 느낌이다.\n\n[6. 하나로 보는 주어 ②]\n- 셀 수 없는 명사: Water is ~ / The news is ~ (news는 -s로 끝나도 단수)\n- 동명사 주어: Swimming is good exercise. 하나의 행동·덩어리라서 단수다.\n\n[7. 공식]\n- 단수 주어 + is·was·has·does / 일반동사 + -s: My brother plays soccer.\n- 복수 주어 + are·were·have·do / 동사원형: My brothers play soccer.\n- There + is/are + 뒤 명사에 맞춘다: There are two cats in the yard. 셀 수 없는 명사는 There is some milk. 회화에서는 복수 앞에도 There's라고 줄여 말하는 사람이 많지만, 시험과 글에서는 There are가 맞다.\n\n[흔한 실수]\n- There is many people here. → There are many people here.\n- Reading comics are fun. → Reading comics is fun. (앞의 comics에 끌리지 않기)\n- The news are really surprising. → The news is really surprising.\n\n[일상회화 패턴]\n- Is there a ~ around here? (이 근처에 ~ 있어요?) 찾는 것이 여러 개면 Are there any ~ around here?\n- Everybody's talking about ~. (다들 ~ 얘기만 해) Everybody's = Everybody is.\n- How much is ~? (~ 얼마예요?) 여러 개거나 신발·바지처럼 짝으로 된 것은 How much are these ~?"
+  },
+  "lecture": {
+    "title": "주어와 동사의 수 일치 완전 정복! 단수·복수 동사 구분법 쉽게 배우기",
+    "youtube": "https://youtu.be/1W4JfJ-mcR0",
+    "durationSec": 955
+  },
+  "questions": [
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "My brother ____ the guitar after school.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "plays",
+          "play",
+          "playing",
+          "are play"
+        ],
+        "correct_answer": "A",
+        "explanation": "my brother는 3인칭 단수이고 현재라서 plays예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "My parents ____ on weekends.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "works",
+          "work",
+          "is work",
+          "working"
+        ],
+        "correct_answer": "B",
+        "explanation": "my parents는 여럿(복수)이라서 동사원형 work를 써요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "____ your sister like K-pop?",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "Do",
+          "Is",
+          "Does",
+          "Are"
+        ],
+        "correct_answer": "C",
+        "explanation": "your sister는 3인칭 단수예요. 의문문에서도 수 일치를 해서 Does를 써요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Tom and I ____ in the same class.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "is",
+          "am",
+          "be",
+          "are"
+        ],
+        "correct_answer": "D",
+        "explanation": "Tom and I는 두 사람이라 복수예요. A and B 주어는 are를 써요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Everyone ____ here, so let's get started.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "is",
+          "are",
+          "be",
+          "were"
+        ],
+        "correct_answer": "A",
+        "explanation": "everyone은 우리말로 '모두'지만 영어에서는 단수 취급이라 is예요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Every student ____ a locker.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "have",
+          "has",
+          "having",
+          "are have"
+        ],
+        "correct_answer": "B",
+        "explanation": "every + 단수 명사는 단수 취급이라 has를 써요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Water ____ at 100 degrees.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "boil",
+          "are boiling",
+          "boils",
+          "boiling"
+        ],
+        "correct_answer": "C",
+        "explanation": "water는 셀 수 없는 명사라서 단수예요. 그래서 boils예요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The news ____ really surprising.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "are",
+          "were",
+          "be",
+          "is"
+        ],
+        "correct_answer": "D",
+        "explanation": "news는 -s로 끝나도 셀 수 없는 명사라서 단수예요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Learning a new language ____ time.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "takes",
+          "take",
+          "are taking",
+          "taking"
+        ],
+        "correct_answer": "A",
+        "explanation": "주어는 '새 언어를 배우는 것'이라는 하나의 행동이에요. 동명사 주어는 단수라 takes예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "There ____ three people ahead of us.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "is",
+          "are",
+          "has",
+          "be"
+        ],
+        "correct_answer": "B",
+        "explanation": "There 뒤 be동사는 뒤의 명사에 맞춰요. three people은 복수라서 are예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "There ____ some milk in the fridge.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "are",
+          "have",
+          "is",
+          "be"
+        ],
+        "correct_answer": "C",
+        "explanation": "milk는 셀 수 없는 명사라서 There is를 써요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Somebody ____ at the door.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "are",
+          "be",
+          "were",
+          "is"
+        ],
+        "correct_answer": "D",
+        "explanation": "somebody처럼 -body로 끝나는 말은 단수 취급이라 is예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "My sister and I ____ twins.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "are",
+          "is",
+          "am",
+          "was"
+        ],
+        "correct_answer": "A",
+        "explanation": "My sister and I는 두 사람이라 복수예요. 그래서 are예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "He ____ swim very well.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "cans",
+          "can",
+          "can to",
+          "is can"
+        ],
+        "correct_answer": "B",
+        "explanation": "조동사 can은 주어와 상관없이 모양이 같아요. -s를 붙이지 않아요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Yesterday she ____ tennis with her friends.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "plays",
+          "play",
+          "played",
+          "playeds"
+        ],
+        "correct_answer": "C",
+        "explanation": "yesterday는 과거예요. 과거 일반동사는 주어와 상관없이 played예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The dogs ____ loudly at night.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "barks",
+          "is barking",
+          "barking",
+          "bark"
+        ],
+        "correct_answer": "D",
+        "explanation": "dogs는 명사에 -s가 붙은 복수예요. 복수 주어라서 동사원형 bark를 써요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Each room ____ its own bathroom.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "has",
+          "have",
+          "are having",
+          "having"
+        ],
+        "correct_answer": "A",
+        "explanation": "each + 단수 명사는 단수 취급이라 has예요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "____ there any good restaurants around here?",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "Is",
+          "Are",
+          "Does",
+          "Do"
+        ],
+        "correct_answer": "B",
+        "explanation": "진짜 주어는 뒤의 restaurants(복수)예요. 그래서 Are there any ~?를 써요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "How much ____ these shoes?",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "is",
+          "does",
+          "are",
+          "do"
+        ],
+        "correct_answer": "C",
+        "explanation": "shoes는 짝으로 된 복수 명사라서 How much are these ~?예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Swimming ____ good exercise.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "are",
+          "be",
+          "have",
+          "is"
+        ],
+        "correct_answer": "D",
+        "explanation": "Swimming은 동명사 주어예요. 하나의 행동이라 단수 is를 써요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "People ____ very friendly here.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "are",
+          "is",
+          "was",
+          "has"
+        ],
+        "correct_answer": "A",
+        "explanation": "people은 -s가 없어도 '사람들'이라는 복수예요. 그래서 are예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Which sentence is correct?",
+        "question_text_ko": "올바른 문장을 고르세요.",
+        "options": [
+          "Everybody know the answer.",
+          "Everybody knows the answer.",
+          "Everybody are know the answer.",
+          "Everybody knowing the answer."
+        ],
+        "correct_answer": "B",
+        "explanation": "everybody는 단수 취급이라 knows를 써요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Which sentence is correct?",
+        "question_text_ko": "올바른 문장을 고르세요.",
+        "options": [
+          "Reading comics are fun.",
+          "Reading comics be fun.",
+          "Reading comics is fun.",
+          "Reading comics am fun."
+        ],
+        "correct_answer": "C",
+        "explanation": "주어는 '만화 읽기'라는 하나의 행동이라 is예요. 앞의 comics에 끌리지 않아요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Which sentence is wrong?",
+        "question_text_ko": "틀린 문장을 고르세요.",
+        "options": [
+          "There are many people here.",
+          "Every child needs love.",
+          "The dogs bark at night.",
+          "There is many cars on the road."
+        ],
+        "correct_answer": "D",
+        "explanation": "cars가 복수라서 There are many cars on the road.가 맞아요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "She ____ to school by bus. (go / goes)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "goes",
+        "explanation": "she는 3인칭 단수이고 현재라서 goes예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "My friends ____ soccer every Saturday. (play / plays)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "play",
+        "explanation": "my friends는 복수라서 동사원형 play예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "There ____ two cats in the yard. (is / are)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "are",
+        "explanation": "뒤의 two cats가 복수라서 are예요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "Information ____ important these days. (is / are)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "is",
+        "explanation": "information은 셀 수 없는 명사라서 단수 is예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "Where ____ your parents work? (do / does)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "do",
+        "explanation": "your parents는 복수라서 do를 써요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "Everybody ____ talking about the new drama. (is / are)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "is",
+        "explanation": "everybody는 단수 취급이라 is예요. 줄이면 Everybody's예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "My mom ____ coffee every morning. (drink / drinks)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "drinks",
+        "explanation": "my mom은 3인칭 단수이고 현재라서 drinks예요."
+      }
+    },
+    {
+      "difficulty": 8,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "Playing video games ____ fun. (is / are)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "is",
+        "explanation": "동명사 주어 Playing video games는 하나의 행동이라 단수 is예요."
+      }
+    }
+  ]
+}

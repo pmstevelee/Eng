@@ -1,0 +1,700 @@
+{
+  "version": 1,
+  "totalMs": 56916,
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "startMs": 250,
+      "endMs": 3640,
+      "words": [
+        {
+          "text": "다들",
+          "startMs": 250,
+          "endMs": 614
+        },
+        {
+          "text": "얘기만",
+          "startMs": 686,
+          "endMs": 1123
+        },
+        {
+          "text": "해",
+          "startMs": 1195,
+          "endMs": 1705
+        },
+        {
+          "text": "영어로",
+          "startMs": 1850,
+          "endMs": 2359
+        },
+        {
+          "text": "바로",
+          "startMs": 2432,
+          "endMs": 2650
+        },
+        {
+          "text": "말할",
+          "startMs": 2723,
+          "endMs": 2941
+        },
+        {
+          "text": "수",
+          "startMs": 3014,
+          "endMs": 3050
+        },
+        {
+          "text": "있나요?",
+          "startMs": 3086,
+          "endMs": 3640
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 4120,
+      "endMs": 7110,
+      "words": [
+        {
+          "text": "오늘",
+          "startMs": 4120,
+          "endMs": 4411
+        },
+        {
+          "text": "배울",
+          "startMs": 4484,
+          "endMs": 4702
+        },
+        {
+          "text": "패턴,",
+          "startMs": 4811,
+          "endMs": 5575
+        },
+        {
+          "text": "원어민이",
+          "startMs": 5647,
+          "endMs": 6156
+        },
+        {
+          "text": "읽어",
+          "startMs": 6265,
+          "endMs": 6447
+        },
+        {
+          "text": "드릴게요.",
+          "startMs": 6484,
+          "endMs": 7110
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 7410,
+      "endMs": 9180,
+      "words": [
+        {
+          "text": "Everybody's",
+          "startMs": 7410,
+          "endMs": 8130
+        },
+        {
+          "text": "talking",
+          "startMs": 8170,
+          "endMs": 8530
+        },
+        {
+          "text": "about.",
+          "startMs": 8610,
+          "endMs": 9180
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 9480,
+      "endMs": 15440,
+      "words": [
+        {
+          "text": "요즘",
+          "startMs": 9480,
+          "endMs": 9979
+        },
+        {
+          "text": "다들",
+          "startMs": 10052,
+          "endMs": 10343
+        },
+        {
+          "text": "한",
+          "startMs": 10415,
+          "endMs": 10561
+        },
+        {
+          "text": "가지",
+          "startMs": 10634,
+          "endMs": 10779
+        },
+        {
+          "text": "얘기만",
+          "startMs": 10852,
+          "endMs": 11143
+        },
+        {
+          "text": "할",
+          "startMs": 11215,
+          "endMs": 11361
+        },
+        {
+          "text": "때",
+          "startMs": 11434,
+          "endMs": 11506
+        },
+        {
+          "text": "써요.",
+          "startMs": 11615,
+          "endMs": 12306
+        },
+        {
+          "text": "드라마,",
+          "startMs": 12379,
+          "endMs": 13106
+        },
+        {
+          "text": "새",
+          "startMs": 13179,
+          "endMs": 13252
+        },
+        {
+          "text": "선생님,",
+          "startMs": 13397,
+          "endMs": 14052
+        },
+        {
+          "text": "학교",
+          "startMs": 14234,
+          "endMs": 14415
+        },
+        {
+          "text": "축제처럼요.",
+          "startMs": 14525,
+          "endMs": 15440
+        }
+      ]
+    },
+    {
+      "id": "s2-3b",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 15620,
+      "endMs": 21990,
+      "words": [
+        {
+          "text": "주의할",
+          "startMs": 15620,
+          "endMs": 16129
+        },
+        {
+          "text": "점!",
+          "startMs": 16202,
+          "endMs": 16929
+        },
+        {
+          "text": "우리말로는",
+          "startMs": 17002,
+          "endMs": 17729
+        },
+        {
+          "text": "다들이지만,",
+          "startMs": 17802,
+          "endMs": 18965
+        },
+        {
+          "text": "영어에서는",
+          "startMs": 19038,
+          "endMs": 19765
+        },
+        {
+          "text": "단수",
+          "startMs": 19911,
+          "endMs": 20202
+        },
+        {
+          "text": "취급이라서",
+          "startMs": 20275,
+          "endMs": 21075
+        },
+        {
+          "text": "이렇게",
+          "startMs": 21111,
+          "endMs": 21438
+        },
+        {
+          "text": "말해요.",
+          "startMs": 21511,
+          "endMs": 21990
+        }
+      ]
+    },
+    {
+      "id": "s2-3c",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 22290,
+      "endMs": 24380,
+      "words": [
+        {
+          "text": "Everybody",
+          "startMs": 22290,
+          "endMs": 23010
+        },
+        {
+          "text": "is",
+          "startMs": 23130,
+          "endMs": 23250
+        },
+        {
+          "text": "talking",
+          "startMs": 23290,
+          "endMs": 23650
+        },
+        {
+          "text": "about",
+          "startMs": 23730,
+          "endMs": 23970
+        },
+        {
+          "text": "it.",
+          "startMs": 24130,
+          "endMs": 24380
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 24860,
+      "endMs": 26820,
+      "words": [
+        {
+          "text": "예문",
+          "startMs": 24860,
+          "endMs": 25224
+        },
+        {
+          "text": "세",
+          "startMs": 25296,
+          "endMs": 25442
+        },
+        {
+          "text": "개,",
+          "startMs": 25515,
+          "endMs": 25951
+        },
+        {
+          "text": "바로",
+          "startMs": 26024,
+          "endMs": 26169
+        },
+        {
+          "text": "갈게요!",
+          "startMs": 26242,
+          "endMs": 26820
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 27120,
+      "endMs": 29640,
+      "words": [
+        {
+          "text": "Everybody's",
+          "startMs": 27120,
+          "endMs": 27830
+        },
+        {
+          "text": "talking",
+          "startMs": 27870,
+          "endMs": 28150
+        },
+        {
+          "text": "about",
+          "startMs": 28230,
+          "endMs": 28470
+        },
+        {
+          "text": "the",
+          "startMs": 28510,
+          "endMs": 28550
+        },
+        {
+          "text": "new",
+          "startMs": 28710,
+          "endMs": 28870
+        },
+        {
+          "text": "drama.",
+          "startMs": 28950,
+          "endMs": 29640
+        }
+      ]
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 29940,
+      "endMs": 31880,
+      "words": [
+        {
+          "text": "다들",
+          "startMs": 29940,
+          "endMs": 30376
+        },
+        {
+          "text": "새",
+          "startMs": 30449,
+          "endMs": 30595
+        },
+        {
+          "text": "드라마",
+          "startMs": 30667,
+          "endMs": 30958
+        },
+        {
+          "text": "얘기만",
+          "startMs": 31031,
+          "endMs": 31395
+        },
+        {
+          "text": "해",
+          "startMs": 31576,
+          "endMs": 31880
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 32180,
+      "endMs": 34660,
+      "words": [
+        {
+          "text": "Everybody's",
+          "startMs": 32180,
+          "endMs": 32820
+        },
+        {
+          "text": "talking",
+          "startMs": 32900,
+          "endMs": 33220
+        },
+        {
+          "text": "about",
+          "startMs": 33300,
+          "endMs": 33540
+        },
+        {
+          "text": "the",
+          "startMs": 33580,
+          "endMs": 33620
+        },
+        {
+          "text": "new",
+          "startMs": 33700,
+          "endMs": 33860
+        },
+        {
+          "text": "teacher.",
+          "startMs": 33940,
+          "endMs": 34660
+        }
+      ]
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 34960,
+      "endMs": 37340,
+      "words": [
+        {
+          "text": "다들",
+          "startMs": 34960,
+          "endMs": 35396
+        },
+        {
+          "text": "새로",
+          "startMs": 35542,
+          "endMs": 35724
+        },
+        {
+          "text": "오신",
+          "startMs": 35760,
+          "endMs": 35978
+        },
+        {
+          "text": "선생님",
+          "startMs": 36124,
+          "endMs": 36415
+        },
+        {
+          "text": "얘기만",
+          "startMs": 36487,
+          "endMs": 36851
+        },
+        {
+          "text": "해",
+          "startMs": 36924,
+          "endMs": 37340
+        }
+      ]
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 37640,
+      "endMs": 40160,
+      "words": [
+        {
+          "text": "Everybody's",
+          "startMs": 37640,
+          "endMs": 38310
+        },
+        {
+          "text": "talking",
+          "startMs": 38350,
+          "endMs": 38710
+        },
+        {
+          "text": "about",
+          "startMs": 38790,
+          "endMs": 39030
+        },
+        {
+          "text": "the",
+          "startMs": 39070,
+          "endMs": 39110
+        },
+        {
+          "text": "big",
+          "startMs": 39270,
+          "endMs": 39510
+        },
+        {
+          "text": "game.",
+          "startMs": 39590,
+          "endMs": 40160
+        }
+      ]
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 40460,
+      "endMs": 42990,
+      "words": [
+        {
+          "text": "다들",
+          "startMs": 40460,
+          "endMs": 40896
+        },
+        {
+          "text": "그",
+          "startMs": 41042,
+          "endMs": 41260
+        },
+        {
+          "text": "중요한",
+          "startMs": 41369,
+          "endMs": 41769
+        },
+        {
+          "text": "경기",
+          "startMs": 41878,
+          "endMs": 42060
+        },
+        {
+          "text": "얘기만",
+          "startMs": 42133,
+          "endMs": 42496
+        },
+        {
+          "text": "해",
+          "startMs": 42678,
+          "endMs": 42990
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 43470,
+      "endMs": 44810,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 43470,
+          "endMs": 43906
+        },
+        {
+          "text": "따라",
+          "startMs": 43979,
+          "endMs": 44125
+        },
+        {
+          "text": "해",
+          "startMs": 44161,
+          "endMs": 44197
+        },
+        {
+          "text": "보세요!",
+          "startMs": 44270,
+          "endMs": 44810
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 45110,
+      "endMs": 46840,
+      "words": [
+        {
+          "text": "Everybody's",
+          "startMs": 45110,
+          "endMs": 45750
+        },
+        {
+          "text": "talking",
+          "startMs": 45790,
+          "endMs": 46150
+        },
+        {
+          "text": "about",
+          "startMs": 46310,
+          "endMs": 46470
+        },
+        {
+          "text": "it.",
+          "startMs": 46590,
+          "endMs": 46840
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 48916
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 49396,
+      "endMs": 55716,
+      "words": [
+        {
+          "text": "많이",
+          "startMs": 49396,
+          "endMs": 49687
+        },
+        {
+          "text": "들었던",
+          "startMs": 49760,
+          "endMs": 50123
+        },
+        {
+          "text": "패턴이죠?",
+          "startMs": 50196,
+          "endMs": 51214
+        },
+        {
+          "text": "꼭",
+          "startMs": 51396,
+          "endMs": 51578
+        },
+        {
+          "text": "입으로",
+          "startMs": 51651,
+          "endMs": 51941
+        },
+        {
+          "text": "연습해",
+          "startMs": 52014,
+          "endMs": 52305
+        },
+        {
+          "text": "보세요.",
+          "startMs": 52378,
+          "endMs": 53178
+        },
+        {
+          "text": "더",
+          "startMs": 53251,
+          "endMs": 53396
+        },
+        {
+          "text": "자세한",
+          "startMs": 53469,
+          "endMs": 53760
+        },
+        {
+          "text": "설명은",
+          "startMs": 53832,
+          "endMs": 54414
+        },
+        {
+          "text": "위고업잉글리시에서!",
+          "startMs": 54487,
+          "endMs": 55716
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "startMs": 0,
+      "endMs": 3880
+    },
+    {
+      "id": "s2",
+      "startMs": 3880,
+      "endMs": 24620
+    },
+    {
+      "id": "s3",
+      "startMs": 24620,
+      "endMs": 43230
+    },
+    {
+      "id": "s4",
+      "startMs": 43230,
+      "endMs": 49156
+    },
+    {
+      "id": "s5",
+      "startMs": 49156,
+      "endMs": 56916
+    }
+  ],
+  "measured": true,
+  "audioFile": "narration.wav",
+  "loudnessLufs": -16.05,
+  "provider": "elevenlabs/eleven_v4"
+}

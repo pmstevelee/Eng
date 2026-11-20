@@ -1,0 +1,110 @@
+{
+  "version": 1,
+  "slug": "subject-verb-agreement",
+  "title": "주어와 동사의 수 일치",
+  "cards": [
+    {
+      "type": "cover",
+      "topic": "수 일치 공식",
+      "hook": "everyone은 단수? 복수? 헷갈린다면",
+      "label": "중학 영문법"
+    },
+    {
+      "type": "question",
+      "sentence": "Everyone love this song.",
+      "prompt": "이거 맞을까요?",
+      "hint": "everyone은 여럿 같지만…"
+    },
+    {
+      "type": "rule",
+      "heading": "수 일치란?",
+      "lines": [
+        "영어는 주어의 **수**에 따라",
+        "동사 모양이 **바뀐다**"
+      ],
+      "example": {
+        "en": "Students come.",
+        "ko": "학생들이 와요 (A student comes.)"
+      }
+    },
+    {
+      "type": "rule",
+      "heading": "단수 주어 공식",
+      "formula": [
+        "is · has · does",
+        "동사 + -s"
+      ],
+      "lines": [
+        "3인칭 단수 현재는 **-s**"
+      ],
+      "example": {
+        "en": "My brother plays soccer.",
+        "ko": "우리 형은 축구를 해"
+      }
+    },
+    {
+      "type": "rule",
+      "heading": "복수 주어 공식",
+      "formula": [
+        "are · have · do",
+        "동사원형"
+      ],
+      "lines": [
+        "여럿이면 **동사원형**"
+      ],
+      "example": {
+        "en": "My brothers play soccer.",
+        "ko": "우리 형들은 축구를 해"
+      }
+    },
+    {
+      "type": "mistakes",
+      "heading": "흔한 실수 TOP 3",
+      "items": [
+        {
+          "wrong": "There is many ~",
+          "right": "There are many ~"
+        },
+        {
+          "wrong": "Reading comics are",
+          "right": "Reading comics is"
+        },
+        {
+          "wrong": "The news are",
+          "right": "The news is"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "question": "빈칸에 알맞은 말은?",
+      "sentence": "Everybody ___ the answer.",
+      "choices": [
+        "know",
+        "knows",
+        "are know"
+      ]
+    },
+    {
+      "type": "answer",
+      "answer": "knows",
+      "sentence": "Everybody knows the answer.",
+      "explanation": "everybody는 단수라서 knows가 맞아요."
+    },
+    {
+      "type": "pattern",
+      "pattern": "Is there a ~ around here?",
+      "slot": "단수 명사",
+      "ko": "이 근처에 ~ 있어요?",
+      "example": {
+        "en": "Is there a bathroom around here?",
+        "ko": "이 근처에 화장실 있어요?"
+      }
+    },
+    {
+      "type": "cta",
+      "lectureTitle": "주어와 동사의 수 일치",
+      "message": "저장하고 복습하세요"
+    }
+  ]
+}

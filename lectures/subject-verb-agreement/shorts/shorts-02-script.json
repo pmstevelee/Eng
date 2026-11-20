@@ -1,0 +1,215 @@
+{
+  "version": 1,
+  "slug": "subject-verb-agreement-shorts-02",
+  "title": "주어와 동사의 수 일치 숏폼 2 — Everybody's talking about ~.",
+  "grammarPoint": {
+    "code": "G12-01-01",
+    "title": "주어와 동사의 수 일치"
+  },
+  "targetMinutes": 1,
+  "createdAt": "2026-11-20T02:49:54.128Z",
+  "format": "shorts",
+  "tempo": {
+    "koSpeedScale": 1.1,
+    "enSpeed": 1,
+    "gapScale": 0.6,
+    "leadInMs": 250,
+    "tailMs": 1200,
+    "repeatPause": {
+      "factor": 1.2,
+      "extraSec": 0
+    }
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "type": "hook",
+      "data": {
+        "question": "'다들 ~얘기만 해' 영어로 바로 말할 수 있나요?",
+        "sub": "3초 안에 떠올려 보세요"
+      },
+      "chapter": "훅"
+    },
+    {
+      "id": "s2",
+      "type": "pattern",
+      "data": {
+        "pattern": "Everybody's talking about ~.",
+        "ko": "다들 ~ 얘기만 해",
+        "slot": "명사"
+      },
+      "chapter": "패턴"
+    },
+    {
+      "id": "s3",
+      "type": "examples",
+      "data": {
+        "examples": [
+          {
+            "en": "Everybody's talking about the new drama.",
+            "ko": "다들 새 드라마 얘기만 해"
+          },
+          {
+            "en": "Everybody's talking about the new teacher.",
+            "ko": "다들 새로 오신 선생님 얘기만 해"
+          },
+          {
+            "en": "Everybody's talking about the big game.",
+            "ko": "다들 그 중요한 경기 얘기만 해"
+          }
+        ]
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s4",
+      "type": "repeat",
+      "data": {
+        "sentence": "Everybody's talking about it.",
+        "ko": "다들 그 얘기만 해",
+        "stress": [
+          "Everybody's",
+          "talking"
+        ],
+        "links": [
+          {
+            "text": "talking about it",
+            "hint": "토킹어바우릿"
+          }
+        ]
+      },
+      "chapter": "따라하기"
+    },
+    {
+      "id": "s5",
+      "type": "cta",
+      "data": {
+        "lectureTitle": "주어와 동사의 수 일치",
+        "message": "더 자세한 설명은 위고업잉글리시에서!"
+      },
+      "chapter": "위고업잉글리시 안내"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "'다들 ~얘기만 해' 영어로 바로 말할 수 있나요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "오늘 배울 패턴, 원어민이 읽어 드릴게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "Everybody's talking about ….",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "요즘 다들 한 가지 얘기만 할 때 써요. 드라마, 새 선생님, 학교 축제처럼요.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s2-3b",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "주의할 점! 우리말로는 '다들'이지만, 영어에서는 단수 취급이라서 이렇게 말해요.",
+      "emotion": "강조"
+    },
+    {
+      "id": "s2-3c",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "Everybody is talking about it.",
+      "emotion": "강조"
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "예문 세 개, 바로 갈게요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "Everybody's talking about the new drama.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "다들 새 드라마 얘기만 해",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "Everybody's talking about the new teacher.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "다들 새로 오신 선생님 얘기만 해",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "Everybody's talking about the big game.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "다들 그 중요한 경기 얘기만 해",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이제 따라 해 보세요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "Everybody's talking about it.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "많이 들었던 패턴이죠? 꼭 입으로 연습해 보세요. 더 자세한 설명은 위고업잉글리시에서!",
+      "emotion": "칭찬"
+    }
+  ]
+}

@@ -1,0 +1,630 @@
+{
+  "version": 1,
+  "totalMs": 47441,
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "startMs": 250,
+      "endMs": 3171,
+      "words": [
+        {
+          "text": "얼마예요?",
+          "startMs": 250,
+          "endMs": 1341
+        },
+        {
+          "text": "영어로",
+          "startMs": 1486,
+          "endMs": 1923
+        },
+        {
+          "text": "바로",
+          "startMs": 1995,
+          "endMs": 2214
+        },
+        {
+          "text": "말할",
+          "startMs": 2286,
+          "endMs": 2505
+        },
+        {
+          "text": "수",
+          "startMs": 2577,
+          "endMs": 2650
+        },
+        {
+          "text": "있나요?",
+          "startMs": 2723,
+          "endMs": 3171
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 3651,
+      "endMs": 5831,
+      "words": [
+        {
+          "text": "이번엔",
+          "startMs": 3651,
+          "endMs": 4306
+        },
+        {
+          "text": "가격",
+          "startMs": 4451,
+          "endMs": 4669
+        },
+        {
+          "text": "묻는",
+          "startMs": 4742,
+          "endMs": 4960
+        },
+        {
+          "text": "패턴이에요.",
+          "startMs": 5033,
+          "endMs": 5831
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 6131,
+      "endMs": 7421,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 6131,
+          "endMs": 6361
+        },
+        {
+          "text": "much",
+          "startMs": 6441,
+          "endMs": 6681
+        },
+        {
+          "text": "is?",
+          "startMs": 6841,
+          "endMs": 7421
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 7721,
+      "endMs": 10821,
+      "words": [
+        {
+          "text": "가게에서",
+          "startMs": 7721,
+          "endMs": 8521
+        },
+        {
+          "text": "물건",
+          "startMs": 8666,
+          "endMs": 8957
+        },
+        {
+          "text": "하나의",
+          "startMs": 9030,
+          "endMs": 9321
+        },
+        {
+          "text": "가격을",
+          "startMs": 9466,
+          "endMs": 9757
+        },
+        {
+          "text": "물을",
+          "startMs": 9830,
+          "endMs": 10121
+        },
+        {
+          "text": "때",
+          "startMs": 10194,
+          "endMs": 10266
+        },
+        {
+          "text": "써요.",
+          "startMs": 10339,
+          "endMs": 10821
+        }
+      ]
+    },
+    {
+      "id": "s2-3b",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 11001,
+      "endMs": 17161,
+      "words": [
+        {
+          "text": "여러",
+          "startMs": 11001,
+          "endMs": 11292
+        },
+        {
+          "text": "개이거나,",
+          "startMs": 11365,
+          "endMs": 12237
+        },
+        {
+          "text": "신발,",
+          "startMs": 12310,
+          "endMs": 13037
+        },
+        {
+          "text": "바지처럼",
+          "startMs": 13110,
+          "endMs": 13983
+        },
+        {
+          "text": "짝으로",
+          "startMs": 14092,
+          "endMs": 14346
+        },
+        {
+          "text": "된",
+          "startMs": 14419,
+          "endMs": 14637
+        },
+        {
+          "text": "건",
+          "startMs": 14783,
+          "endMs": 14928
+        },
+        {
+          "text": "복수라서",
+          "startMs": 15074,
+          "endMs": 15946
+        },
+        {
+          "text": "동사가",
+          "startMs": 16056,
+          "endMs": 16456
+        },
+        {
+          "text": "바뀌어요.",
+          "startMs": 16601,
+          "endMs": 17161
+        }
+      ]
+    },
+    {
+      "id": "s2-3c",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 17461,
+      "endMs": 19081,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 17461,
+          "endMs": 17641
+        },
+        {
+          "text": "much",
+          "startMs": 17721,
+          "endMs": 17881
+        },
+        {
+          "text": "are",
+          "startMs": 17921,
+          "endMs": 17961
+        },
+        {
+          "text": "these",
+          "startMs": 18041,
+          "endMs": 18281
+        },
+        {
+          "text": "shoes?",
+          "startMs": 18361,
+          "endMs": 19081
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 19561,
+      "endMs": 21491,
+      "words": [
+        {
+          "text": "예문",
+          "startMs": 19561,
+          "endMs": 19915
+        },
+        {
+          "text": "세",
+          "startMs": 19987,
+          "endMs": 20133
+        },
+        {
+          "text": "개,",
+          "startMs": 20206,
+          "endMs": 20642
+        },
+        {
+          "text": "바로",
+          "startMs": 20715,
+          "endMs": 20860
+        },
+        {
+          "text": "갈게요!",
+          "startMs": 20933,
+          "endMs": 21491
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 21791,
+      "endMs": 23321,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 21791,
+          "endMs": 21991
+        },
+        {
+          "text": "much",
+          "startMs": 22071,
+          "endMs": 22231
+        },
+        {
+          "text": "is",
+          "startMs": 22311,
+          "endMs": 22391
+        },
+        {
+          "text": "this",
+          "startMs": 22471,
+          "endMs": 22631
+        },
+        {
+          "text": "jacket?",
+          "startMs": 22711,
+          "endMs": 23321
+        }
+      ]
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 23621,
+      "endMs": 25191,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 23621,
+          "endMs": 23839
+        },
+        {
+          "text": "재킷",
+          "startMs": 23948,
+          "endMs": 24348
+        },
+        {
+          "text": "얼마예요?",
+          "startMs": 24421,
+          "endMs": 25191
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 25491,
+      "endMs": 26911,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 25491,
+          "endMs": 25671
+        },
+        {
+          "text": "much",
+          "startMs": 25751,
+          "endMs": 25911
+        },
+        {
+          "text": "is",
+          "startMs": 25991,
+          "endMs": 26071
+        },
+        {
+          "text": "this",
+          "startMs": 26151,
+          "endMs": 26311
+        },
+        {
+          "text": "cap?",
+          "startMs": 26391,
+          "endMs": 26911
+        }
+      ]
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 27211,
+      "endMs": 28861,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 27211,
+          "endMs": 27429
+        },
+        {
+          "text": "모자",
+          "startMs": 27502,
+          "endMs": 28011
+        },
+        {
+          "text": "얼마예요?",
+          "startMs": 28084,
+          "endMs": 28861
+        }
+      ]
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 29161,
+      "endMs": 30681,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 29161,
+          "endMs": 29331
+        },
+        {
+          "text": "much",
+          "startMs": 29411,
+          "endMs": 29571
+        },
+        {
+          "text": "are",
+          "startMs": 29651,
+          "endMs": 29731
+        },
+        {
+          "text": "these",
+          "startMs": 29851,
+          "endMs": 29971
+        },
+        {
+          "text": "pants?",
+          "startMs": 30051,
+          "endMs": 30681
+        }
+      ]
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 30981,
+      "endMs": 32511,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 30981,
+          "endMs": 31169
+        },
+        {
+          "text": "바지",
+          "startMs": 31242,
+          "endMs": 31678
+        },
+        {
+          "text": "얼마예요?",
+          "startMs": 31751,
+          "endMs": 32511
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 32991,
+      "endMs": 34341,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 32991,
+          "endMs": 33427
+        },
+        {
+          "text": "따라",
+          "startMs": 33500,
+          "endMs": 33646
+        },
+        {
+          "text": "해",
+          "startMs": 33718,
+          "endMs": 33791
+        },
+        {
+          "text": "보세요!",
+          "startMs": 33864,
+          "endMs": 34341
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 34641,
+      "endMs": 36141,
+      "words": [
+        {
+          "text": "How",
+          "startMs": 34641,
+          "endMs": 34821
+        },
+        {
+          "text": "much",
+          "startMs": 34901,
+          "endMs": 35061
+        },
+        {
+          "text": "is",
+          "startMs": 35141,
+          "endMs": 35221
+        },
+        {
+          "text": "this",
+          "startMs": 35301,
+          "endMs": 35461
+        },
+        {
+          "text": "jacket?",
+          "startMs": 35541,
+          "endMs": 36141
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 37941
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 38421,
+      "endMs": 46241,
+      "words": [
+        {
+          "text": "쇼핑할",
+          "startMs": 38421,
+          "endMs": 38993
+        },
+        {
+          "text": "때",
+          "startMs": 39138,
+          "endMs": 39284
+        },
+        {
+          "text": "가격",
+          "startMs": 39356,
+          "endMs": 39647
+        },
+        {
+          "text": "물어보기,",
+          "startMs": 39720,
+          "endMs": 40447
+        },
+        {
+          "text": "이제",
+          "startMs": 40520,
+          "endMs": 40811
+        },
+        {
+          "text": "자신",
+          "startMs": 40884,
+          "endMs": 41102
+        },
+        {
+          "text": "있죠?",
+          "startMs": 41175,
+          "endMs": 41902
+        },
+        {
+          "text": "꼭",
+          "startMs": 42047,
+          "endMs": 42193
+        },
+        {
+          "text": "소리",
+          "startMs": 42266,
+          "endMs": 42411
+        },
+        {
+          "text": "내어",
+          "startMs": 42484,
+          "endMs": 42702
+        },
+        {
+          "text": "써",
+          "startMs": 42738,
+          "endMs": 42775
+        },
+        {
+          "text": "보세요.",
+          "startMs": 42847,
+          "endMs": 43647
+        },
+        {
+          "text": "더",
+          "startMs": 43720,
+          "endMs": 43866
+        },
+        {
+          "text": "자세한",
+          "startMs": 43938,
+          "endMs": 44229
+        },
+        {
+          "text": "설명은",
+          "startMs": 44338,
+          "endMs": 44884
+        },
+        {
+          "text": "위고업잉글리시에서!",
+          "startMs": 44956,
+          "endMs": 46241
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "startMs": 0,
+      "endMs": 3411
+    },
+    {
+      "id": "s2",
+      "startMs": 3411,
+      "endMs": 19321
+    },
+    {
+      "id": "s3",
+      "startMs": 19321,
+      "endMs": 32751
+    },
+    {
+      "id": "s4",
+      "startMs": 32751,
+      "endMs": 38181
+    },
+    {
+      "id": "s5",
+      "startMs": 38181,
+      "endMs": 47441
+    }
+  ],
+  "measured": true,
+  "audioFile": "narration.wav",
+  "loudnessLufs": -16.03,
+  "provider": "elevenlabs/eleven_v4"
+}

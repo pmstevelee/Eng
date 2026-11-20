@@ -1,0 +1,219 @@
+{
+  "version": 1,
+  "slug": "subject-verb-agreement-shorts-01",
+  "title": "주어와 동사의 수 일치 숏폼 1 — Is there a ~ around here?",
+  "grammarPoint": {
+    "code": "G12-01-01",
+    "title": "주어와 동사의 수 일치"
+  },
+  "targetMinutes": 1,
+  "createdAt": "2026-11-20T02:49:42.417Z",
+  "format": "shorts",
+  "tempo": {
+    "koSpeedScale": 1.1,
+    "enSpeed": 1,
+    "gapScale": 0.6,
+    "leadInMs": 250,
+    "tailMs": 1200,
+    "repeatPause": {
+      "factor": 1.2,
+      "extraSec": 0
+    }
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "type": "hook",
+      "data": {
+        "question": "'이 근처에 ~ 있어요?' 영어로 바로 말할 수 있나요?",
+        "sub": "3초 안에 떠올려 보세요"
+      },
+      "chapter": "훅"
+    },
+    {
+      "id": "s2",
+      "type": "pattern",
+      "data": {
+        "pattern": "Is there a ~ around here?",
+        "ko": "이 근처에 ~ 있어요?",
+        "slot": "단수 명사"
+      },
+      "chapter": "패턴"
+    },
+    {
+      "id": "s3",
+      "type": "examples",
+      "data": {
+        "examples": [
+          {
+            "en": "Is there a bathroom around here?",
+            "ko": "이 근처에 화장실 있어요?"
+          },
+          {
+            "en": "Is there a convenience store around here?",
+            "ko": "이 근처에 편의점 있어요?"
+          },
+          {
+            "en": "Is there a bank around here?",
+            "ko": "이 근처에 은행 있어요?"
+          }
+        ]
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s4",
+      "type": "repeat",
+      "data": {
+        "sentence": "Is there a bathroom around here?",
+        "ko": "이 근처에 화장실 있어요?",
+        "stress": [
+          "bathroom",
+          "around"
+        ],
+        "links": [
+          {
+            "text": "Is there a",
+            "hint": "이즈데어러"
+          },
+          {
+            "text": "around here",
+            "hint": "어라운디어"
+          }
+        ]
+      },
+      "chapter": "따라하기"
+    },
+    {
+      "id": "s5",
+      "type": "cta",
+      "data": {
+        "lectureTitle": "주어와 동사의 수 일치",
+        "message": "더 자세한 설명은 위고업잉글리시에서!"
+      },
+      "chapter": "위고업잉글리시 안내"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "'이 근처에 ~ 있어요?' 영어로 바로 말할 수 있나요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "오늘은 '이 근처에 ~ 있어요?' 패턴 배워요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "Is there a … around here?",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "근처에 무언가 하나 있는지 물을 때 써요.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s2-3b",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "찾는 게 여러 개면 be동사가 바뀌어요. 이렇게요.",
+      "emotion": "강조"
+    },
+    {
+      "id": "s2-3c",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "Are there any good restaurants around here?",
+      "emotion": "강조"
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "예문 세 개, 바로 들어갑니다!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "Is there a bathroom around here?",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "이 근처에 화장실 있어요?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "Is there a convenience store around here?",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "이 근처에 편의점 있어요?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "Is there a bank around here?",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "이 근처에 은행 있어요?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이제 따라 해 보세요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "Is there a bathroom around here?",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "이 패턴, 입에 익혀 두면 정말 편해요. 더 자세한 설명은 위고업잉글리시에서!",
+      "emotion": "칭찬"
+    }
+  ]
+}
