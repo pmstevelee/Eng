@@ -1,0 +1,9289 @@
+{
+  "version": 1,
+  "totalMs": 908060,
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "startMs": 800,
+      "endMs": 11460,
+      "words": [
+        {
+          "text": "안녕하세요,",
+          "startMs": 800,
+          "endMs": 1750
+        },
+        {
+          "text": "위고업잉글리시예요!",
+          "startMs": 1830,
+          "endMs": 3590
+        },
+        {
+          "text": "오늘은",
+          "startMs": 3670,
+          "endMs": 4310
+        },
+        {
+          "text": "영어",
+          "startMs": 4390,
+          "endMs": 4550
+        },
+        {
+          "text": "문장을",
+          "startMs": 4630,
+          "endMs": 5190
+        },
+        {
+          "text": "훨씬",
+          "startMs": 5390,
+          "endMs": 5750
+        },
+        {
+          "text": "생생하게",
+          "startMs": 5870,
+          "endMs": 6310
+        },
+        {
+          "text": "만들어",
+          "startMs": 6390,
+          "endMs": 6710
+        },
+        {
+          "text": "주는",
+          "startMs": 6830,
+          "endMs": 6950
+        },
+        {
+          "text": "말,",
+          "startMs": 7030,
+          "endMs": 7670
+        },
+        {
+          "text": "형용사가",
+          "startMs": 7750,
+          "endMs": 8630
+        },
+        {
+          "text": "문장에서",
+          "startMs": 8750,
+          "endMs": 9270
+        },
+        {
+          "text": "어떻게",
+          "startMs": 9350,
+          "endMs": 9830
+        },
+        {
+          "text": "쓰이는지",
+          "startMs": 9910,
+          "endMs": 10550
+        },
+        {
+          "text": "알아볼",
+          "startMs": 10630,
+          "endMs": 10950
+        },
+        {
+          "text": "거예요.",
+          "startMs": 11030,
+          "endMs": 11460
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 12260,
+      "endMs": 19260,
+      "words": [
+        {
+          "text": "먼저",
+          "startMs": 12260,
+          "endMs": 12740
+        },
+        {
+          "text": "문장",
+          "startMs": 12820,
+          "endMs": 13060
+        },
+        {
+          "text": "하나",
+          "startMs": 13140,
+          "endMs": 13300
+        },
+        {
+          "text": "볼게요.",
+          "startMs": 13380,
+          "endMs": 14420
+        },
+        {
+          "text": "그는",
+          "startMs": 14500,
+          "endMs": 14900
+        },
+        {
+          "text": "친절해,",
+          "startMs": 14980,
+          "endMs": 16020
+        },
+        {
+          "text": "를",
+          "startMs": 16100,
+          "endMs": 16500
+        },
+        {
+          "text": "영어로",
+          "startMs": 16660,
+          "endMs": 16900
+        },
+        {
+          "text": "이렇게",
+          "startMs": 16980,
+          "endMs": 17300
+        },
+        {
+          "text": "쓰는",
+          "startMs": 17380,
+          "endMs": 17540
+        },
+        {
+          "text": "학생이",
+          "startMs": 17620,
+          "endMs": 18180
+        },
+        {
+          "text": "정말",
+          "startMs": 18260,
+          "endMs": 18660
+        },
+        {
+          "text": "많아요.",
+          "startMs": 18740,
+          "endMs": 19260
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 19760,
+      "endMs": 21000,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 19760,
+          "endMs": 19980
+        },
+        {
+          "text": "is",
+          "startMs": 20140,
+          "endMs": 20220
+        },
+        {
+          "text": "a",
+          "startMs": 20260,
+          "endMs": 20300
+        },
+        {
+          "text": "kind.",
+          "startMs": 20380,
+          "endMs": 21000
+        }
+      ]
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 21500,
+      "endMs": 25790,
+      "words": [
+        {
+          "text": "어때요,",
+          "startMs": 21500,
+          "endMs": 22210
+        },
+        {
+          "text": "맞는",
+          "startMs": 22290,
+          "endMs": 22450
+        },
+        {
+          "text": "것",
+          "startMs": 22530,
+          "endMs": 22610
+        },
+        {
+          "text": "같죠?",
+          "startMs": 22690,
+          "endMs": 23490
+        },
+        {
+          "text": "그런데",
+          "startMs": 23570,
+          "endMs": 24210
+        },
+        {
+          "text": "이",
+          "startMs": 24370,
+          "endMs": 24450
+        },
+        {
+          "text": "문장은",
+          "startMs": 24530,
+          "endMs": 24930
+        },
+        {
+          "text": "틀렸어요.",
+          "startMs": 25010,
+          "endMs": 25790
+        }
+      ]
+    },
+    {
+      "id": "s2-4",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 26090,
+      "endMs": 36090,
+      "words": [
+        {
+          "text": "관사",
+          "startMs": 26090,
+          "endMs": 26570
+        },
+        {
+          "text": "어는",
+          "startMs": 26650,
+          "endMs": 27210
+        },
+        {
+          "text": "명사",
+          "startMs": 27370,
+          "endMs": 27610
+        },
+        {
+          "text": "앞에",
+          "startMs": 27770,
+          "endMs": 27930
+        },
+        {
+          "text": "붙는",
+          "startMs": 28090,
+          "endMs": 28330
+        },
+        {
+          "text": "말이에요.",
+          "startMs": 28410,
+          "endMs": 29450
+        },
+        {
+          "text": "그런데",
+          "startMs": 29530,
+          "endMs": 30090
+        },
+        {
+          "text": "이",
+          "startMs": 30170,
+          "endMs": 30250
+        },
+        {
+          "text": "문장에는",
+          "startMs": 30330,
+          "endMs": 30970
+        },
+        {
+          "text": "명사가",
+          "startMs": 31130,
+          "endMs": 31570
+        },
+        {
+          "text": "없어요.",
+          "startMs": 31690,
+          "endMs": 32650
+        },
+        {
+          "text": "친절한,",
+          "startMs": 32890,
+          "endMs": 33930
+        },
+        {
+          "text": "이라는",
+          "startMs": 34010,
+          "endMs": 34410
+        },
+        {
+          "text": "형용사만",
+          "startMs": 34570,
+          "endMs": 35050
+        },
+        {
+          "text": "있죠.",
+          "startMs": 35210,
+          "endMs": 36090
+        }
+      ]
+    },
+    {
+      "id": "s2-5",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 36390,
+      "endMs": 38250,
+      "words": [
+        {
+          "text": "맞는",
+          "startMs": 36390,
+          "endMs": 36710
+        },
+        {
+          "text": "문장은",
+          "startMs": 36790,
+          "endMs": 37430
+        },
+        {
+          "text": "이거예요.",
+          "startMs": 37510,
+          "endMs": 38250
+        }
+      ]
+    },
+    {
+      "id": "s2-6",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 38750,
+      "endMs": 39840,
+      "words": [
+        {
+          "text": "He",
+          "startMs": 38750,
+          "endMs": 38950
+        },
+        {
+          "text": "is",
+          "startMs": 39070,
+          "endMs": 39190
+        },
+        {
+          "text": "kind.",
+          "startMs": 39470,
+          "endMs": 39840
+        }
+      ]
+    },
+    {
+      "id": "s2-7",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 40340,
+      "endMs": 53490,
+      "words": [
+        {
+          "text": "그럼",
+          "startMs": 40340,
+          "endMs": 40950
+        },
+        {
+          "text": "관사는",
+          "startMs": 41110,
+          "endMs": 41510
+        },
+        {
+          "text": "언제",
+          "startMs": 41590,
+          "endMs": 41830
+        },
+        {
+          "text": "붙일까요?",
+          "startMs": 41910,
+          "endMs": 43110
+        },
+        {
+          "text": "형용사가",
+          "startMs": 43270,
+          "endMs": 43910
+        },
+        {
+          "text": "명사",
+          "startMs": 44150,
+          "endMs": 44390
+        },
+        {
+          "text": "앞에",
+          "startMs": 44470,
+          "endMs": 44630
+        },
+        {
+          "text": "있을",
+          "startMs": 44710,
+          "endMs": 44950
+        },
+        {
+          "text": "때와",
+          "startMs": 45070,
+          "endMs": 45510
+        },
+        {
+          "text": "비동사",
+          "startMs": 45670,
+          "endMs": 46070
+        },
+        {
+          "text": "뒤에",
+          "startMs": 46230,
+          "endMs": 46470
+        },
+        {
+          "text": "혼자",
+          "startMs": 46630,
+          "endMs": 46830
+        },
+        {
+          "text": "있을",
+          "startMs": 46870,
+          "endMs": 47190
+        },
+        {
+          "text": "때,",
+          "startMs": 47270,
+          "endMs": 47830
+        },
+        {
+          "text": "이",
+          "startMs": 47990,
+          "endMs": 48070
+        },
+        {
+          "text": "둘은",
+          "startMs": 48230,
+          "endMs": 48630
+        },
+        {
+          "text": "규칙이",
+          "startMs": 48710,
+          "endMs": 49030
+        },
+        {
+          "text": "달라요.",
+          "startMs": 49190,
+          "endMs": 50150
+        },
+        {
+          "text": "오늘",
+          "startMs": 50230,
+          "endMs": 50630
+        },
+        {
+          "text": "이",
+          "startMs": 50710,
+          "endMs": 50870
+        },
+        {
+          "text": "두",
+          "startMs": 50950,
+          "endMs": 51030
+        },
+        {
+          "text": "가지",
+          "startMs": 51110,
+          "endMs": 51350
+        },
+        {
+          "text": "쓰임을",
+          "startMs": 51430,
+          "endMs": 51910
+        },
+        {
+          "text": "확실하게",
+          "startMs": 52070,
+          "endMs": 52550
+        },
+        {
+          "text": "정리해",
+          "startMs": 52710,
+          "endMs": 52910
+        },
+        {
+          "text": "드릴게요.",
+          "startMs": 52950,
+          "endMs": 53490
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 54290,
+      "endMs": 55830,
+      "words": [
+        {
+          "text": "오늘의",
+          "startMs": 54290,
+          "endMs": 54690
+        },
+        {
+          "text": "학습목표예요.",
+          "startMs": 54810,
+          "endMs": 55830
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 56130,
+      "endMs": 59350,
+      "words": [
+        {
+          "text": "첫째,",
+          "startMs": 56130,
+          "endMs": 57090
+        },
+        {
+          "text": "형용사가",
+          "startMs": 57250,
+          "endMs": 57810
+        },
+        {
+          "text": "무엇인지",
+          "startMs": 57970,
+          "endMs": 58610
+        },
+        {
+          "text": "알아봐요.",
+          "startMs": 58770,
+          "endMs": 59350
+        }
+      ]
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 59650,
+      "endMs": 63500,
+      "words": [
+        {
+          "text": "둘째,",
+          "startMs": 59650,
+          "endMs": 60690
+        },
+        {
+          "text": "명사",
+          "startMs": 60930,
+          "endMs": 61210
+        },
+        {
+          "text": "앞에서",
+          "startMs": 61330,
+          "endMs": 61810
+        },
+        {
+          "text": "꾸미는",
+          "startMs": 61970,
+          "endMs": 62370
+        },
+        {
+          "text": "쓰임을",
+          "startMs": 62450,
+          "endMs": 62850
+        },
+        {
+          "text": "배워요.",
+          "startMs": 63010,
+          "endMs": 63500
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 63800,
+      "endMs": 68330,
+      "words": [
+        {
+          "text": "셋째,",
+          "startMs": 63800,
+          "endMs": 64840
+        },
+        {
+          "text": "비동사",
+          "startMs": 64920,
+          "endMs": 65400
+        },
+        {
+          "text": "뒤에서",
+          "startMs": 65480,
+          "endMs": 66120
+        },
+        {
+          "text": "주어를",
+          "startMs": 66280,
+          "endMs": 66680
+        },
+        {
+          "text": "설명하는",
+          "startMs": 66760,
+          "endMs": 67320
+        },
+        {
+          "text": "쓰임을",
+          "startMs": 67400,
+          "endMs": 67720
+        },
+        {
+          "text": "배워요.",
+          "startMs": 67880,
+          "endMs": 68330
+        }
+      ]
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 68630,
+      "endMs": 74190,
+      "words": [
+        {
+          "text": "그리고",
+          "startMs": 68630,
+          "endMs": 68950
+        },
+        {
+          "text": "마지막엔",
+          "startMs": 69110,
+          "endMs": 69990
+        },
+        {
+          "text": "형용사가",
+          "startMs": 70150,
+          "endMs": 70630
+        },
+        {
+          "text": "들어간",
+          "startMs": 70710,
+          "endMs": 71190
+        },
+        {
+          "text": "회화",
+          "startMs": 71270,
+          "endMs": 71510
+        },
+        {
+          "text": "패턴",
+          "startMs": 71670,
+          "endMs": 71910
+        },
+        {
+          "text": "세",
+          "startMs": 72070,
+          "endMs": 72150
+        },
+        {
+          "text": "개를",
+          "startMs": 72230,
+          "endMs": 72710
+        },
+        {
+          "text": "직접",
+          "startMs": 72870,
+          "endMs": 73190
+        },
+        {
+          "text": "말해",
+          "startMs": 73350,
+          "endMs": 73510
+        },
+        {
+          "text": "볼",
+          "startMs": 73590,
+          "endMs": 73670
+        },
+        {
+          "text": "거예요.",
+          "startMs": 73750,
+          "endMs": 74190
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 74990,
+      "endMs": 77960,
+      "words": [
+        {
+          "text": "그럼",
+          "startMs": 74990,
+          "endMs": 75550
+        },
+        {
+          "text": "형용사가",
+          "startMs": 75710,
+          "endMs": 76350
+        },
+        {
+          "text": "왜",
+          "startMs": 76430,
+          "endMs": 76670
+        },
+        {
+          "text": "필요한지부터",
+          "startMs": 76750,
+          "endMs": 77390
+        },
+        {
+          "text": "볼까요?",
+          "startMs": 77470,
+          "endMs": 77960
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 78260,
+      "endMs": 85780,
+      "words": [
+        {
+          "text": "친구가,",
+          "startMs": 78260,
+          "endMs": 79380
+        },
+        {
+          "text": "나",
+          "startMs": 79460,
+          "endMs": 79620
+        },
+        {
+          "text": "강아지",
+          "startMs": 79780,
+          "endMs": 80100
+        },
+        {
+          "text": "키워,",
+          "startMs": 80180,
+          "endMs": 80900
+        },
+        {
+          "text": "라고",
+          "startMs": 81060,
+          "endMs": 81220
+        },
+        {
+          "text": "말했어요.",
+          "startMs": 81300,
+          "endMs": 82420
+        },
+        {
+          "text": "그럼",
+          "startMs": 82500,
+          "endMs": 82820
+        },
+        {
+          "text": "바로",
+          "startMs": 82980,
+          "endMs": 83140
+        },
+        {
+          "text": "궁금해지죠.",
+          "startMs": 83300,
+          "endMs": 84500
+        },
+        {
+          "text": "어떤",
+          "startMs": 84660,
+          "endMs": 84900
+        },
+        {
+          "text": "강아지일까?",
+          "startMs": 85060,
+          "endMs": 85780
+        }
+      ]
+    },
+    {
+      "id": "s4-3",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 86080,
+      "endMs": 91890,
+      "words": [
+        {
+          "text": "명사만으로는",
+          "startMs": 86080,
+          "endMs": 87280
+        },
+        {
+          "text": "그",
+          "startMs": 87360,
+          "endMs": 87520
+        },
+        {
+          "text": "강아지가",
+          "startMs": 87600,
+          "endMs": 88240
+        },
+        {
+          "text": "큰지,",
+          "startMs": 88320,
+          "endMs": 89040
+        },
+        {
+          "text": "작은지,",
+          "startMs": 89200,
+          "endMs": 90000
+        },
+        {
+          "text": "귀여운지",
+          "startMs": 90120,
+          "endMs": 90880
+        },
+        {
+          "text": "알",
+          "startMs": 90960,
+          "endMs": 91120
+        },
+        {
+          "text": "수",
+          "startMs": 91160,
+          "endMs": 91200
+        },
+        {
+          "text": "없어요.",
+          "startMs": 91280,
+          "endMs": 91890
+        }
+      ]
+    },
+    {
+      "id": "s4-4",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 92190,
+      "endMs": 95290,
+      "words": [
+        {
+          "text": "그래서",
+          "startMs": 92190,
+          "endMs": 92830
+        },
+        {
+          "text": "명사",
+          "startMs": 93070,
+          "endMs": 93310
+        },
+        {
+          "text": "앞에",
+          "startMs": 93550,
+          "endMs": 93870
+        },
+        {
+          "text": "한",
+          "startMs": 94030,
+          "endMs": 94110
+        },
+        {
+          "text": "단어를",
+          "startMs": 94350,
+          "endMs": 94590
+        },
+        {
+          "text": "더해요.",
+          "startMs": 94750,
+          "endMs": 95290
+        }
+      ]
+    },
+    {
+      "id": "s4-5",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 95790,
+      "endMs": 96860,
+      "words": [
+        {
+          "text": "a",
+          "startMs": 95790,
+          "endMs": 95910
+        },
+        {
+          "text": "big",
+          "startMs": 96070,
+          "endMs": 96310
+        },
+        {
+          "text": "dog",
+          "startMs": 96390,
+          "endMs": 96790
+        }
+      ]
+    },
+    {
+      "id": "s4-6",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 97160,
+      "endMs": 98210,
+      "words": [
+        {
+          "text": "a",
+          "startMs": 97160,
+          "endMs": 97240
+        },
+        {
+          "text": "cute",
+          "startMs": 97320,
+          "endMs": 97640
+        },
+        {
+          "text": "dog",
+          "startMs": 97720,
+          "endMs": 98210
+        }
+      ]
+    },
+    {
+      "id": "s4-7",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 98710,
+      "endMs": 104100,
+      "words": [
+        {
+          "text": "큰",
+          "startMs": 98710,
+          "endMs": 99030
+        },
+        {
+          "text": "강아지,",
+          "startMs": 99110,
+          "endMs": 99830
+        },
+        {
+          "text": "귀여운",
+          "startMs": 99910,
+          "endMs": 100310
+        },
+        {
+          "text": "강아지.",
+          "startMs": 100390,
+          "endMs": 100870
+        },
+        {
+          "text": "이제",
+          "startMs": 101350,
+          "endMs": 101830
+        },
+        {
+          "text": "어떤",
+          "startMs": 101910,
+          "endMs": 102230
+        },
+        {
+          "text": "강아지인지",
+          "startMs": 102310,
+          "endMs": 103030
+        },
+        {
+          "text": "그림이",
+          "startMs": 103110,
+          "endMs": 103350
+        },
+        {
+          "text": "그려지죠?",
+          "startMs": 103430,
+          "endMs": 104100
+        }
+      ]
+    },
+    {
+      "id": "s4-8",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 104400,
+      "endMs": 114370,
+      "words": [
+        {
+          "text": "이렇게",
+          "startMs": 104400,
+          "endMs": 105030
+        },
+        {
+          "text": "사람이나",
+          "startMs": 105190,
+          "endMs": 105670
+        },
+        {
+          "text": "물건이",
+          "startMs": 105830,
+          "endMs": 106150
+        },
+        {
+          "text": "어떤지,",
+          "startMs": 106310,
+          "endMs": 107350
+        },
+        {
+          "text": "그러니까",
+          "startMs": 107430,
+          "endMs": 108390
+        },
+        {
+          "text": "크기,",
+          "startMs": 108550,
+          "endMs": 109310
+        },
+        {
+          "text": "색깔,",
+          "startMs": 109430,
+          "endMs": 110150
+        },
+        {
+          "text": "성격,",
+          "startMs": 110390,
+          "endMs": 111110
+        },
+        {
+          "text": "기분,",
+          "startMs": 111190,
+          "endMs": 111830
+        },
+        {
+          "text": "상태를",
+          "startMs": 112070,
+          "endMs": 112390
+        },
+        {
+          "text": "알려",
+          "startMs": 112470,
+          "endMs": 112630
+        },
+        {
+          "text": "주는",
+          "startMs": 112710,
+          "endMs": 112870
+        },
+        {
+          "text": "말이",
+          "startMs": 113030,
+          "endMs": 113430
+        },
+        {
+          "text": "형용사예요.",
+          "startMs": 113590,
+          "endMs": 114370
+        }
+      ]
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 115170,
+      "endMs": 118410,
+      "words": [
+        {
+          "text": "형용사가",
+          "startMs": 115170,
+          "endMs": 115920
+        },
+        {
+          "text": "문장에서",
+          "startMs": 116000,
+          "endMs": 116480
+        },
+        {
+          "text": "하는",
+          "startMs": 116560,
+          "endMs": 116800
+        },
+        {
+          "text": "일은",
+          "startMs": 116880,
+          "endMs": 117280
+        },
+        {
+          "text": "딱",
+          "startMs": 117400,
+          "endMs": 117520
+        },
+        {
+          "text": "두",
+          "startMs": 117600,
+          "endMs": 117680
+        },
+        {
+          "text": "가지예요.",
+          "startMs": 117760,
+          "endMs": 118410
+        }
+      ]
+    },
+    {
+      "id": "s5-2",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 118710,
+      "endMs": 126710,
+      "words": [
+        {
+          "text": "첫째,",
+          "startMs": 118710,
+          "endMs": 119590
+        },
+        {
+          "text": "꾸밈.",
+          "startMs": 119750,
+          "endMs": 120710
+        },
+        {
+          "text": "명사",
+          "startMs": 120870,
+          "endMs": 121190
+        },
+        {
+          "text": "바로",
+          "startMs": 121350,
+          "endMs": 121510
+        },
+        {
+          "text": "앞에서",
+          "startMs": 121590,
+          "endMs": 122230
+        },
+        {
+          "text": "그",
+          "startMs": 122310,
+          "endMs": 122390
+        },
+        {
+          "text": "명사를",
+          "startMs": 122550,
+          "endMs": 122950
+        },
+        {
+          "text": "꾸며요.",
+          "startMs": 123110,
+          "endMs": 124150
+        },
+        {
+          "text": "큰",
+          "startMs": 124390,
+          "endMs": 124470
+        },
+        {
+          "text": "강아지,",
+          "startMs": 124630,
+          "endMs": 125430
+        },
+        {
+          "text": "처럼요.",
+          "startMs": 125510,
+          "endMs": 126710
+        }
+      ]
+    },
+    {
+      "id": "s5-3",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 127010,
+      "endMs": 134990,
+      "words": [
+        {
+          "text": "둘째,",
+          "startMs": 127010,
+          "endMs": 127890
+        },
+        {
+          "text": "서술.",
+          "startMs": 128050,
+          "endMs": 129090
+        },
+        {
+          "text": "동사",
+          "startMs": 129250,
+          "endMs": 129490
+        },
+        {
+          "text": "뒤에서",
+          "startMs": 129650,
+          "endMs": 130210
+        },
+        {
+          "text": "주어가",
+          "startMs": 130370,
+          "endMs": 130690
+        },
+        {
+          "text": "어떤지",
+          "startMs": 130770,
+          "endMs": 131330
+        },
+        {
+          "text": "설명해요.",
+          "startMs": 131490,
+          "endMs": 132610
+        },
+        {
+          "text": "그",
+          "startMs": 132690,
+          "endMs": 132770
+        },
+        {
+          "text": "강아지는",
+          "startMs": 132930,
+          "endMs": 133570
+        },
+        {
+          "text": "커요,",
+          "startMs": 133730,
+          "endMs": 134370
+        },
+        {
+          "text": "처럼요.",
+          "startMs": 134450,
+          "endMs": 134990
+        }
+      ]
+    },
+    {
+      "id": "s5-4",
+      "slideId": "s5",
+      "lang": "en",
+      "startMs": 135490,
+      "endMs": 136620,
+      "words": [
+        {
+          "text": "a",
+          "startMs": 135490,
+          "endMs": 135660
+        },
+        {
+          "text": "big",
+          "startMs": 135820,
+          "endMs": 136060
+        },
+        {
+          "text": "dog",
+          "startMs": 136140,
+          "endMs": 136620
+        }
+      ]
+    },
+    {
+      "id": "s5-5",
+      "slideId": "s5",
+      "lang": "en",
+      "startMs": 136920,
+      "endMs": 138390,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 136920,
+          "endMs": 137000
+        },
+        {
+          "text": "dog",
+          "startMs": 137160,
+          "endMs": 137480
+        },
+        {
+          "text": "is",
+          "startMs": 137560,
+          "endMs": 137800
+        },
+        {
+          "text": "big.",
+          "startMs": 137880,
+          "endMs": 138390
+        }
+      ]
+    },
+    {
+      "id": "s5-6",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 138890,
+      "endMs": 145330,
+      "words": [
+        {
+          "text": "같은",
+          "startMs": 138890,
+          "endMs": 139290
+        },
+        {
+          "text": "형용사인데",
+          "startMs": 139370,
+          "endMs": 140330
+        },
+        {
+          "text": "자리가",
+          "startMs": 140410,
+          "endMs": 140730
+        },
+        {
+          "text": "다르죠?",
+          "startMs": 140810,
+          "endMs": 141770
+        },
+        {
+          "text": "자리가",
+          "startMs": 141850,
+          "endMs": 142170
+        },
+        {
+          "text": "다르면",
+          "startMs": 142250,
+          "endMs": 142810
+        },
+        {
+          "text": "규칙도",
+          "startMs": 142890,
+          "endMs": 143290
+        },
+        {
+          "text": "달라져요.",
+          "startMs": 143370,
+          "endMs": 144330
+        },
+        {
+          "text": "하나씩",
+          "startMs": 144410,
+          "endMs": 144730
+        },
+        {
+          "text": "볼게요.",
+          "startMs": 144810,
+          "endMs": 145330
+        }
+      ]
+    },
+    {
+      "id": "s6-1",
+      "slideId": "s6",
+      "lang": "ko",
+      "startMs": 146130,
+      "endMs": 154810,
+      "words": [
+        {
+          "text": "먼저",
+          "startMs": 146130,
+          "endMs": 146690
+        },
+        {
+          "text": "꾸밈이에요.",
+          "startMs": 146770,
+          "endMs": 147970
+        },
+        {
+          "text": "형용사를",
+          "startMs": 148130,
+          "endMs": 148770
+        },
+        {
+          "text": "명사",
+          "startMs": 149010,
+          "endMs": 149250
+        },
+        {
+          "text": "바로",
+          "startMs": 149410,
+          "endMs": 149570
+        },
+        {
+          "text": "앞에",
+          "startMs": 149690,
+          "endMs": 149890
+        },
+        {
+          "text": "써요.",
+          "startMs": 149970,
+          "endMs": 150690
+        },
+        {
+          "text": "새",
+          "startMs": 150930,
+          "endMs": 151090
+        },
+        {
+          "text": "휴대폰.",
+          "startMs": 151170,
+          "endMs": 152290
+        },
+        {
+          "text": "우리말과",
+          "startMs": 152370,
+          "endMs": 152930
+        },
+        {
+          "text": "순서가",
+          "startMs": 153010,
+          "endMs": 153410
+        },
+        {
+          "text": "똑같아서",
+          "startMs": 153490,
+          "endMs": 154210
+        },
+        {
+          "text": "쉬워요.",
+          "startMs": 154330,
+          "endMs": 154810
+        }
+      ]
+    },
+    {
+      "id": "s6-2",
+      "slideId": "s6",
+      "lang": "ko",
+      "startMs": 155110,
+      "endMs": 163560,
+      "words": [
+        {
+          "text": "주의할",
+          "startMs": 155110,
+          "endMs": 155590
+        },
+        {
+          "text": "건",
+          "startMs": 155790,
+          "endMs": 155990
+        },
+        {
+          "text": "관사예요.",
+          "startMs": 156070,
+          "endMs": 157350
+        },
+        {
+          "text": "관사,",
+          "startMs": 157510,
+          "endMs": 158550
+        },
+        {
+          "text": "그리고",
+          "startMs": 158630,
+          "endMs": 159350
+        },
+        {
+          "text": "나의,",
+          "startMs": 159430,
+          "endMs": 160150
+        },
+        {
+          "text": "너의",
+          "startMs": 160230,
+          "endMs": 160710
+        },
+        {
+          "text": "같은",
+          "startMs": 160790,
+          "endMs": 161110
+        },
+        {
+          "text": "말은",
+          "startMs": 161190,
+          "endMs": 161830
+        },
+        {
+          "text": "형용사보다",
+          "startMs": 161990,
+          "endMs": 162790
+        },
+        {
+          "text": "앞에",
+          "startMs": 162870,
+          "endMs": 163190
+        },
+        {
+          "text": "와요.",
+          "startMs": 163270,
+          "endMs": 163560
+        }
+      ]
+    },
+    {
+      "id": "s6-3",
+      "slideId": "s6",
+      "lang": "en",
+      "startMs": 164060,
+      "endMs": 165050,
+      "words": [
+        {
+          "text": "a",
+          "startMs": 164060,
+          "endMs": 164210
+        },
+        {
+          "text": "new",
+          "startMs": 164330,
+          "endMs": 164450
+        },
+        {
+          "text": "phone",
+          "startMs": 164690,
+          "endMs": 165050
+        }
+      ]
+    },
+    {
+      "id": "s6-4",
+      "slideId": "s6",
+      "lang": "ko",
+      "startMs": 165550,
+      "endMs": 168410,
+      "words": [
+        {
+          "text": "관사,",
+          "startMs": 165550,
+          "endMs": 166350
+        },
+        {
+          "text": "형용사,",
+          "startMs": 166430,
+          "endMs": 167230
+        },
+        {
+          "text": "명사",
+          "startMs": 167310,
+          "endMs": 167710
+        },
+        {
+          "text": "순서예요.",
+          "startMs": 167790,
+          "endMs": 168410
+        }
+      ]
+    },
+    {
+      "id": "s6-5",
+      "slideId": "s6",
+      "lang": "ko",
+      "startMs": 168710,
+      "endMs": 177120,
+      "words": [
+        {
+          "text": "하나",
+          "startMs": 168710,
+          "endMs": 168950
+        },
+        {
+          "text": "더!",
+          "startMs": 169030,
+          "endMs": 169830
+        },
+        {
+          "text": "관사",
+          "startMs": 170070,
+          "endMs": 170470
+        },
+        {
+          "text": "어를",
+          "startMs": 170630,
+          "endMs": 170870
+        },
+        {
+          "text": "쓸지",
+          "startMs": 171110,
+          "endMs": 171590
+        },
+        {
+          "text": "언을",
+          "startMs": 171830,
+          "endMs": 171990
+        },
+        {
+          "text": "쓸지는",
+          "startMs": 172150,
+          "endMs": 172950
+        },
+        {
+          "text": "명사가",
+          "startMs": 173190,
+          "endMs": 173510
+        },
+        {
+          "text": "아니라,",
+          "startMs": 173590,
+          "endMs": 174310
+        },
+        {
+          "text": "바로",
+          "startMs": 174470,
+          "endMs": 174710
+        },
+        {
+          "text": "뒤에",
+          "startMs": 174870,
+          "endMs": 175030
+        },
+        {
+          "text": "오는",
+          "startMs": 175110,
+          "endMs": 175350
+        },
+        {
+          "text": "단어의",
+          "startMs": 175510,
+          "endMs": 175910
+        },
+        {
+          "text": "첫소리로",
+          "startMs": 176150,
+          "endMs": 176630
+        },
+        {
+          "text": "정해요.",
+          "startMs": 176710,
+          "endMs": 177120
+        }
+      ]
+    },
+    {
+      "id": "s6-6",
+      "slideId": "s6",
+      "lang": "en",
+      "startMs": 177620,
+      "endMs": 178780,
+      "words": [
+        {
+          "text": "an",
+          "startMs": 177620,
+          "endMs": 177810
+        },
+        {
+          "text": "old",
+          "startMs": 177890,
+          "endMs": 178130
+        },
+        {
+          "text": "car",
+          "startMs": 178210,
+          "endMs": 178780
+        }
+      ]
+    },
+    {
+      "id": "s6-7",
+      "slideId": "s6",
+      "lang": "ko",
+      "startMs": 179280,
+      "endMs": 185760,
+      "words": [
+        {
+          "text": "명사는",
+          "startMs": 179280,
+          "endMs": 180000
+        },
+        {
+          "text": "자음",
+          "startMs": 180080,
+          "endMs": 180400
+        },
+        {
+          "text": "소리로",
+          "startMs": 180480,
+          "endMs": 180720
+        },
+        {
+          "text": "시작하지만,",
+          "startMs": 180800,
+          "endMs": 181840
+        },
+        {
+          "text": "바로",
+          "startMs": 181920,
+          "endMs": 182160
+        },
+        {
+          "text": "뒤의",
+          "startMs": 182240,
+          "endMs": 182400
+        },
+        {
+          "text": "형용사가",
+          "startMs": 182560,
+          "endMs": 183280
+        },
+        {
+          "text": "모음",
+          "startMs": 183360,
+          "endMs": 183600
+        },
+        {
+          "text": "소리로",
+          "startMs": 183680,
+          "endMs": 184000
+        },
+        {
+          "text": "시작하니까",
+          "startMs": 184040,
+          "endMs": 184960
+        },
+        {
+          "text": "언을",
+          "startMs": 185080,
+          "endMs": 185360
+        },
+        {
+          "text": "써요.",
+          "startMs": 185440,
+          "endMs": 185760
+        }
+      ]
+    },
+    {
+      "id": "s7-1",
+      "slideId": "s7",
+      "lang": "ko",
+      "startMs": 186560,
+      "endMs": 192580,
+      "words": [
+        {
+          "text": "다음은",
+          "startMs": 186560,
+          "endMs": 187120
+        },
+        {
+          "text": "서술이에요.",
+          "startMs": 187280,
+          "endMs": 188560
+        },
+        {
+          "text": "형용사가",
+          "startMs": 188640,
+          "endMs": 189360
+        },
+        {
+          "text": "비동사",
+          "startMs": 189440,
+          "endMs": 189920
+        },
+        {
+          "text": "뒤에",
+          "startMs": 190000,
+          "endMs": 190160
+        },
+        {
+          "text": "와서",
+          "startMs": 190240,
+          "endMs": 190800
+        },
+        {
+          "text": "주어가",
+          "startMs": 190880,
+          "endMs": 191200
+        },
+        {
+          "text": "어떤지",
+          "startMs": 191280,
+          "endMs": 191920
+        },
+        {
+          "text": "설명해요.",
+          "startMs": 192040,
+          "endMs": 192580
+        }
+      ]
+    },
+    {
+      "id": "s7-2",
+      "slideId": "s7",
+      "lang": "en",
+      "startMs": 193080,
+      "endMs": 194610,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 193080,
+          "endMs": 193250
+        },
+        {
+          "text": "phone",
+          "startMs": 193330,
+          "endMs": 193650
+        },
+        {
+          "text": "is",
+          "startMs": 193730,
+          "endMs": 193890
+        },
+        {
+          "text": "new.",
+          "startMs": 193970,
+          "endMs": 194610
+        }
+      ]
+    },
+    {
+      "id": "s7-3",
+      "slideId": "s7",
+      "lang": "ko",
+      "startMs": 195110,
+      "endMs": 200060,
+      "words": [
+        {
+          "text": "내",
+          "startMs": 195110,
+          "endMs": 195350
+        },
+        {
+          "text": "휴대폰은",
+          "startMs": 195430,
+          "endMs": 196070
+        },
+        {
+          "text": "새",
+          "startMs": 196150,
+          "endMs": 196230
+        },
+        {
+          "text": "거예요.",
+          "startMs": 196310,
+          "endMs": 197350
+        },
+        {
+          "text": "주어인",
+          "startMs": 197510,
+          "endMs": 198070
+        },
+        {
+          "text": "내",
+          "startMs": 198150,
+          "endMs": 198310
+        },
+        {
+          "text": "휴대폰이",
+          "startMs": 198390,
+          "endMs": 198870
+        },
+        {
+          "text": "어떤지",
+          "startMs": 198950,
+          "endMs": 199350
+        },
+        {
+          "text": "알려",
+          "startMs": 199430,
+          "endMs": 199590
+        },
+        {
+          "text": "주죠?",
+          "startMs": 199670,
+          "endMs": 200060
+        }
+      ]
+    },
+    {
+      "id": "s7-4",
+      "slideId": "s7",
+      "lang": "ko",
+      "startMs": 200360,
+      "endMs": 208180,
+      "words": [
+        {
+          "text": "이때는",
+          "startMs": 200360,
+          "endMs": 201080
+        },
+        {
+          "text": "형용사",
+          "startMs": 201240,
+          "endMs": 201640
+        },
+        {
+          "text": "뒤에",
+          "startMs": 201800,
+          "endMs": 202040
+        },
+        {
+          "text": "명사가",
+          "startMs": 202200,
+          "endMs": 202520
+        },
+        {
+          "text": "없으니까",
+          "startMs": 202680,
+          "endMs": 203480
+        },
+        {
+          "text": "관사를",
+          "startMs": 203720,
+          "endMs": 204040
+        },
+        {
+          "text": "쓰지",
+          "startMs": 204120,
+          "endMs": 204280
+        },
+        {
+          "text": "않아요.",
+          "startMs": 204440,
+          "endMs": 205480
+        },
+        {
+          "text": "오프닝",
+          "startMs": 205560,
+          "endMs": 205960
+        },
+        {
+          "text": "문장이",
+          "startMs": 206040,
+          "endMs": 206360
+        },
+        {
+          "text": "틀린",
+          "startMs": 206520,
+          "endMs": 206720
+        },
+        {
+          "text": "이유가",
+          "startMs": 206760,
+          "endMs": 207320
+        },
+        {
+          "text": "바로",
+          "startMs": 207400,
+          "endMs": 207560
+        },
+        {
+          "text": "이거예요.",
+          "startMs": 207640,
+          "endMs": 208180
+        }
+      ]
+    },
+    {
+      "id": "s7-5",
+      "slideId": "s7",
+      "lang": "ko",
+      "startMs": 208480,
+      "endMs": 215710,
+      "words": [
+        {
+          "text": "그리고",
+          "startMs": 208480,
+          "endMs": 209120
+        },
+        {
+          "text": "비동사",
+          "startMs": 209280,
+          "endMs": 209680
+        },
+        {
+          "text": "말고,",
+          "startMs": 209840,
+          "endMs": 210640
+        },
+        {
+          "text": "보이다,",
+          "startMs": 210800,
+          "endMs": 211600
+        },
+        {
+          "text": "느끼다,",
+          "startMs": 211760,
+          "endMs": 212560
+        },
+        {
+          "text": "들리다",
+          "startMs": 212640,
+          "endMs": 213080
+        },
+        {
+          "text": "같은",
+          "startMs": 213200,
+          "endMs": 213360
+        },
+        {
+          "text": "뜻의",
+          "startMs": 213520,
+          "endMs": 213720
+        },
+        {
+          "text": "동사",
+          "startMs": 213840,
+          "endMs": 214080
+        },
+        {
+          "text": "뒤에도",
+          "startMs": 214160,
+          "endMs": 214720
+        },
+        {
+          "text": "형용사가",
+          "startMs": 214880,
+          "endMs": 215360
+        },
+        {
+          "text": "와요.",
+          "startMs": 215440,
+          "endMs": 215710
+        }
+      ]
+    },
+    {
+      "id": "s7-6",
+      "slideId": "s7",
+      "lang": "en",
+      "startMs": 216210,
+      "endMs": 217190,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 216210,
+          "endMs": 216380
+        },
+        {
+          "text": "look",
+          "startMs": 216460,
+          "endMs": 216540
+        },
+        {
+          "text": "happy.",
+          "startMs": 216620,
+          "endMs": 217190
+        }
+      ]
+    },
+    {
+      "id": "s7-7",
+      "slideId": "s7",
+      "lang": "ko",
+      "startMs": 217690,
+      "endMs": 222240,
+      "words": [
+        {
+          "text": "너",
+          "startMs": 217690,
+          "endMs": 217930
+        },
+        {
+          "text": "행복해",
+          "startMs": 218010,
+          "endMs": 218410
+        },
+        {
+          "text": "보여.",
+          "startMs": 218490,
+          "endMs": 219370
+        },
+        {
+          "text": "이것도",
+          "startMs": 219450,
+          "endMs": 220170
+        },
+        {
+          "text": "주어인",
+          "startMs": 220250,
+          "endMs": 220730
+        },
+        {
+          "text": "너를",
+          "startMs": 220810,
+          "endMs": 221130
+        },
+        {
+          "text": "설명하고",
+          "startMs": 221250,
+          "endMs": 221610
+        },
+        {
+          "text": "있어요.",
+          "startMs": 221690,
+          "endMs": 222240
+        }
+      ]
+    },
+    {
+      "id": "s8-1",
+      "slideId": "s8",
+      "lang": "ko",
+      "startMs": 223040,
+      "endMs": 231900,
+      "words": [
+        {
+          "text": "좋은",
+          "startMs": 223040,
+          "endMs": 223360
+        },
+        {
+          "text": "소식이",
+          "startMs": 223440,
+          "endMs": 223680
+        },
+        {
+          "text": "하나",
+          "startMs": 223720,
+          "endMs": 223840
+        },
+        {
+          "text": "있어요.",
+          "startMs": 223960,
+          "endMs": 224880
+        },
+        {
+          "text": "영어",
+          "startMs": 225040,
+          "endMs": 225200
+        },
+        {
+          "text": "형용사는",
+          "startMs": 225360,
+          "endMs": 226080
+        },
+        {
+          "text": "모양이",
+          "startMs": 226160,
+          "endMs": 226560
+        },
+        {
+          "text": "변하지",
+          "startMs": 226640,
+          "endMs": 226960
+        },
+        {
+          "text": "않아요.",
+          "startMs": 227040,
+          "endMs": 228000
+        },
+        {
+          "text": "명사가",
+          "startMs": 228160,
+          "endMs": 228560
+        },
+        {
+          "text": "여럿이어도",
+          "startMs": 228640,
+          "endMs": 229600
+        },
+        {
+          "text": "형용사에는",
+          "startMs": 229680,
+          "endMs": 230560
+        },
+        {
+          "text": "에스를",
+          "startMs": 230680,
+          "endMs": 231040
+        },
+        {
+          "text": "붙이지",
+          "startMs": 231160,
+          "endMs": 231440
+        },
+        {
+          "text": "않아요.",
+          "startMs": 231520,
+          "endMs": 231900
+        }
+      ]
+    },
+    {
+      "id": "s8-2",
+      "slideId": "s8",
+      "lang": "en",
+      "startMs": 232400,
+      "endMs": 233510,
+      "words": [
+        {
+          "text": "big",
+          "startMs": 232400,
+          "endMs": 232800
+        },
+        {
+          "text": "dogs",
+          "startMs": 232880,
+          "endMs": 233510
+        }
+      ]
+    },
+    {
+      "id": "s8-3",
+      "slideId": "s8",
+      "lang": "ko",
+      "startMs": 234010,
+      "endMs": 236110,
+      "words": [
+        {
+          "text": "복수",
+          "startMs": 234010,
+          "endMs": 234330
+        },
+        {
+          "text": "표시는",
+          "startMs": 234410,
+          "endMs": 234970
+        },
+        {
+          "text": "명사에만",
+          "startMs": 235210,
+          "endMs": 235690
+        },
+        {
+          "text": "해요.",
+          "startMs": 235770,
+          "endMs": 236110
+        }
+      ]
+    },
+    {
+      "id": "s8-4",
+      "slideId": "s8",
+      "lang": "ko",
+      "startMs": 236410,
+      "endMs": 241500,
+      "words": [
+        {
+          "text": "주어가",
+          "startMs": 236410,
+          "endMs": 237050
+        },
+        {
+          "text": "한",
+          "startMs": 237130,
+          "endMs": 237210
+        },
+        {
+          "text": "명이든",
+          "startMs": 237370,
+          "endMs": 237850
+        },
+        {
+          "text": "여러",
+          "startMs": 238010,
+          "endMs": 238170
+        },
+        {
+          "text": "명이든,",
+          "startMs": 238330,
+          "endMs": 239130
+        },
+        {
+          "text": "형용사는",
+          "startMs": 239290,
+          "endMs": 240010
+        },
+        {
+          "text": "늘",
+          "startMs": 240170,
+          "endMs": 240330
+        },
+        {
+          "text": "같은",
+          "startMs": 240570,
+          "endMs": 240730
+        },
+        {
+          "text": "모양이에요.",
+          "startMs": 240810,
+          "endMs": 241500
+        }
+      ]
+    },
+    {
+      "id": "s8-5",
+      "slideId": "s8",
+      "lang": "en",
+      "startMs": 242000,
+      "endMs": 244670,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 242000,
+          "endMs": 242300
+        },
+        {
+          "text": "is",
+          "startMs": 242420,
+          "endMs": 242540
+        },
+        {
+          "text": "kind.",
+          "startMs": 242780,
+          "endMs": 243580
+        },
+        {
+          "text": "They",
+          "startMs": 243740,
+          "endMs": 243900
+        },
+        {
+          "text": "are",
+          "startMs": 243980,
+          "endMs": 244060
+        },
+        {
+          "text": "kind.",
+          "startMs": 244140,
+          "endMs": 244670
+        }
+      ]
+    },
+    {
+      "id": "s9-1",
+      "slideId": "s9",
+      "lang": "ko",
+      "startMs": 245470,
+      "endMs": 251590,
+      "words": [
+        {
+          "text": "대부분의",
+          "startMs": 245470,
+          "endMs": 245950
+        },
+        {
+          "text": "형용사는",
+          "startMs": 246110,
+          "endMs": 246910
+        },
+        {
+          "text": "꾸밈과",
+          "startMs": 246990,
+          "endMs": 247630
+        },
+        {
+          "text": "서술,",
+          "startMs": 247710,
+          "endMs": 248350
+        },
+        {
+          "text": "둘",
+          "startMs": 248430,
+          "endMs": 248510
+        },
+        {
+          "text": "다",
+          "startMs": 248590,
+          "endMs": 248670
+        },
+        {
+          "text": "할",
+          "startMs": 248750,
+          "endMs": 248830
+        },
+        {
+          "text": "수",
+          "startMs": 248870,
+          "endMs": 248910
+        },
+        {
+          "text": "있어요.",
+          "startMs": 248990,
+          "endMs": 249790
+        },
+        {
+          "text": "그런데",
+          "startMs": 249870,
+          "endMs": 250590
+        },
+        {
+          "text": "예외가",
+          "startMs": 250670,
+          "endMs": 250990
+        },
+        {
+          "text": "있어요.",
+          "startMs": 251110,
+          "endMs": 251590
+        }
+      ]
+    },
+    {
+      "id": "s9-2",
+      "slideId": "s9",
+      "lang": "en",
+      "startMs": 252090,
+      "endMs": 256410,
+      "words": [
+        {
+          "text": "asleep,",
+          "startMs": 252090,
+          "endMs": 253210
+        },
+        {
+          "text": "alone,",
+          "startMs": 253530,
+          "endMs": 254410
+        },
+        {
+          "text": "afraid,",
+          "startMs": 254530,
+          "endMs": 255610
+        },
+        {
+          "text": "alive",
+          "startMs": 255690,
+          "endMs": 256410
+        }
+      ]
+    },
+    {
+      "id": "s9-3",
+      "slideId": "s9",
+      "lang": "ko",
+      "startMs": 256910,
+      "endMs": 265370,
+      "words": [
+        {
+          "text": "잠든,",
+          "startMs": 256910,
+          "endMs": 257870
+        },
+        {
+          "text": "혼자인,",
+          "startMs": 257950,
+          "endMs": 258990
+        },
+        {
+          "text": "무서워하는,",
+          "startMs": 259070,
+          "endMs": 260190
+        },
+        {
+          "text": "살아",
+          "startMs": 260270,
+          "endMs": 260510
+        },
+        {
+          "text": "있는.",
+          "startMs": 260710,
+          "endMs": 261470
+        },
+        {
+          "text": "이",
+          "startMs": 261630,
+          "endMs": 261710
+        },
+        {
+          "text": "형용사들은",
+          "startMs": 261870,
+          "endMs": 262750
+        },
+        {
+          "text": "비동사",
+          "startMs": 262830,
+          "endMs": 263310
+        },
+        {
+          "text": "뒤,",
+          "startMs": 263430,
+          "endMs": 263870
+        },
+        {
+          "text": "서술",
+          "startMs": 263950,
+          "endMs": 264270
+        },
+        {
+          "text": "자리에서만",
+          "startMs": 264350,
+          "endMs": 264910
+        },
+        {
+          "text": "써요.",
+          "startMs": 264990,
+          "endMs": 265370
+        }
+      ]
+    },
+    {
+      "id": "s9-4",
+      "slideId": "s9",
+      "lang": "en",
+      "startMs": 265870,
+      "endMs": 267480,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 265870,
+          "endMs": 266000
+        },
+        {
+          "text": "baby",
+          "startMs": 266080,
+          "endMs": 266480
+        },
+        {
+          "text": "is",
+          "startMs": 266640,
+          "endMs": 266720
+        },
+        {
+          "text": "asleep.",
+          "startMs": 266800,
+          "endMs": 267480
+        }
+      ]
+    },
+    {
+      "id": "s9-5",
+      "slideId": "s9",
+      "lang": "ko",
+      "startMs": 267980,
+      "endMs": 271560,
+      "words": [
+        {
+          "text": "아기가",
+          "startMs": 267980,
+          "endMs": 268460
+        },
+        {
+          "text": "잠들었어요.",
+          "startMs": 268620,
+          "endMs": 269820
+        },
+        {
+          "text": "이건",
+          "startMs": 269980,
+          "endMs": 270300
+        },
+        {
+          "text": "맞는",
+          "startMs": 270460,
+          "endMs": 270700
+        },
+        {
+          "text": "문장이에요.",
+          "startMs": 270860,
+          "endMs": 271560
+        }
+      ]
+    },
+    {
+      "id": "s9-6",
+      "slideId": "s9",
+      "lang": "ko",
+      "startMs": 271860,
+      "endMs": 278400,
+      "words": [
+        {
+          "text": "하지만",
+          "startMs": 271860,
+          "endMs": 272580
+        },
+        {
+          "text": "명사",
+          "startMs": 272820,
+          "endMs": 273100
+        },
+        {
+          "text": "앞에는",
+          "startMs": 273220,
+          "endMs": 273540
+        },
+        {
+          "text": "쓰지",
+          "startMs": 273620,
+          "endMs": 273900
+        },
+        {
+          "text": "못해요.",
+          "startMs": 274020,
+          "endMs": 275060
+        },
+        {
+          "text": "잠든",
+          "startMs": 275300,
+          "endMs": 275620
+        },
+        {
+          "text": "아기라고",
+          "startMs": 275780,
+          "endMs": 276500
+        },
+        {
+          "text": "할",
+          "startMs": 276580,
+          "endMs": 276660
+        },
+        {
+          "text": "때는",
+          "startMs": 276740,
+          "endMs": 277300
+        },
+        {
+          "text": "다른",
+          "startMs": 277380,
+          "endMs": 277620
+        },
+        {
+          "text": "단어를",
+          "startMs": 277780,
+          "endMs": 278020
+        },
+        {
+          "text": "써요.",
+          "startMs": 278180,
+          "endMs": 278400
+        }
+      ]
+    },
+    {
+      "id": "s9-7",
+      "slideId": "s9",
+      "lang": "en",
+      "startMs": 278900,
+      "endMs": 280210,
+      "words": [
+        {
+          "text": "a",
+          "startMs": 278900,
+          "endMs": 279060
+        },
+        {
+          "text": "sleeping",
+          "startMs": 279220,
+          "endMs": 279540
+        },
+        {
+          "text": "baby",
+          "startMs": 279620,
+          "endMs": 280210
+        }
+      ]
+    },
+    {
+      "id": "s9-8",
+      "slideId": "s9",
+      "lang": "ko",
+      "startMs": 280710,
+      "endMs": 286950,
+      "words": [
+        {
+          "text": "그리고",
+          "startMs": 280710,
+          "endMs": 281260
+        },
+        {
+          "text": "형용사가",
+          "startMs": 281420,
+          "endMs": 282060
+        },
+        {
+          "text": "명사",
+          "startMs": 282220,
+          "endMs": 282460
+        },
+        {
+          "text": "뒤에서",
+          "startMs": 282540,
+          "endMs": 282860
+        },
+        {
+          "text": "꾸미는",
+          "startMs": 282940,
+          "endMs": 283260
+        },
+        {
+          "text": "특별한",
+          "startMs": 283420,
+          "endMs": 283740
+        },
+        {
+          "text": "경우도",
+          "startMs": 283900,
+          "endMs": 284100
+        },
+        {
+          "text": "있는데,",
+          "startMs": 284140,
+          "endMs": 285100
+        },
+        {
+          "text": "이건",
+          "startMs": 285180,
+          "endMs": 285580
+        },
+        {
+          "text": "다음",
+          "startMs": 285740,
+          "endMs": 285980
+        },
+        {
+          "text": "강의에서",
+          "startMs": 286060,
+          "endMs": 286380
+        },
+        {
+          "text": "배워요.",
+          "startMs": 286460,
+          "endMs": 286950
+        }
+      ]
+    },
+    {
+      "id": "s10-1",
+      "slideId": "s10",
+      "lang": "ko",
+      "startMs": 287750,
+      "endMs": 293040,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 287750,
+          "endMs": 288150
+        },
+        {
+          "text": "문장",
+          "startMs": 288310,
+          "endMs": 288630
+        },
+        {
+          "text": "구조를",
+          "startMs": 288710,
+          "endMs": 289110
+        },
+        {
+          "text": "공식으로",
+          "startMs": 289190,
+          "endMs": 289670
+        },
+        {
+          "text": "정리해",
+          "startMs": 289750,
+          "endMs": 289990
+        },
+        {
+          "text": "볼게요.",
+          "startMs": 290070,
+          "endMs": 291030
+        },
+        {
+          "text": "첫",
+          "startMs": 291110,
+          "endMs": 291190
+        },
+        {
+          "text": "번째는",
+          "startMs": 291350,
+          "endMs": 291910
+        },
+        {
+          "text": "꾸밈",
+          "startMs": 291990,
+          "endMs": 292230
+        },
+        {
+          "text": "공식이에요.",
+          "startMs": 292310,
+          "endMs": 293040
+        }
+      ]
+    },
+    {
+      "id": "s10-2",
+      "slideId": "s10",
+      "lang": "ko",
+      "startMs": 293340,
+      "endMs": 294800,
+      "words": [
+        {
+          "text": "맨",
+          "startMs": 293340,
+          "endMs": 293500
+        },
+        {
+          "text": "앞에",
+          "startMs": 293660,
+          "endMs": 294140
+        },
+        {
+          "text": "관사",
+          "startMs": 294380,
+          "endMs": 294800
+        }
+      ]
+    },
+    {
+      "id": "s10-3",
+      "slideId": "s10",
+      "lang": "ko",
+      "startMs": 295100,
+      "endMs": 296540,
+      "words": [
+        {
+          "text": "그다음에",
+          "startMs": 295100,
+          "endMs": 295900
+        },
+        {
+          "text": "형용사",
+          "startMs": 296060,
+          "endMs": 296540
+        }
+      ]
+    },
+    {
+      "id": "s10-4",
+      "slideId": "s10",
+      "lang": "ko",
+      "startMs": 296840,
+      "endMs": 298720,
+      "words": [
+        {
+          "text": "마지막에",
+          "startMs": 296840,
+          "endMs": 297640
+        },
+        {
+          "text": "명사를",
+          "startMs": 297880,
+          "endMs": 298280
+        },
+        {
+          "text": "써요.",
+          "startMs": 298360,
+          "endMs": 298720
+        }
+      ]
+    },
+    {
+      "id": "s10-5",
+      "slideId": "s10",
+      "lang": "en",
+      "startMs": 299220,
+      "endMs": 300460,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 299220,
+          "endMs": 299380
+        },
+        {
+          "text": "have",
+          "startMs": 299460,
+          "endMs": 299540
+        },
+        {
+          "text": "a",
+          "startMs": 299567,
+          "endMs": 299593
+        },
+        {
+          "text": "new",
+          "startMs": 299620,
+          "endMs": 299780
+        },
+        {
+          "text": "phone.",
+          "startMs": 299860,
+          "endMs": 300460
+        }
+      ]
+    },
+    {
+      "id": "s10-6",
+      "slideId": "s10",
+      "lang": "ko",
+      "startMs": 300960,
+      "endMs": 307760,
+      "words": [
+        {
+          "text": "나는",
+          "startMs": 300960,
+          "endMs": 301520
+        },
+        {
+          "text": "새",
+          "startMs": 301680,
+          "endMs": 301760
+        },
+        {
+          "text": "휴대폰이",
+          "startMs": 301840,
+          "endMs": 302320
+        },
+        {
+          "text": "있어요.",
+          "startMs": 302400,
+          "endMs": 303360
+        },
+        {
+          "text": "관사,",
+          "startMs": 303600,
+          "endMs": 304240
+        },
+        {
+          "text": "형용사,",
+          "startMs": 304320,
+          "endMs": 305040
+        },
+        {
+          "text": "명사.",
+          "startMs": 305200,
+          "endMs": 306000
+        },
+        {
+          "text": "이",
+          "startMs": 306080,
+          "endMs": 306160
+        },
+        {
+          "text": "순서를",
+          "startMs": 306320,
+          "endMs": 306800
+        },
+        {
+          "text": "꼭",
+          "startMs": 306880,
+          "endMs": 307040
+        },
+        {
+          "text": "기억하세요.",
+          "startMs": 307120,
+          "endMs": 307760
+        }
+      ]
+    },
+    {
+      "id": "s10-7",
+      "slideId": "s10",
+      "lang": "ko",
+      "startMs": 308060,
+      "endMs": 315360,
+      "words": [
+        {
+          "text": "셀",
+          "startMs": 308060,
+          "endMs": 308300
+        },
+        {
+          "text": "수",
+          "startMs": 308380,
+          "endMs": 308460
+        },
+        {
+          "text": "없는",
+          "startMs": 308540,
+          "endMs": 308780
+        },
+        {
+          "text": "명사나",
+          "startMs": 308940,
+          "endMs": 309580
+        },
+        {
+          "text": "복수",
+          "startMs": 309740,
+          "endMs": 309900
+        },
+        {
+          "text": "명사",
+          "startMs": 310060,
+          "endMs": 310220
+        },
+        {
+          "text": "앞에서는",
+          "startMs": 310380,
+          "endMs": 311260
+        },
+        {
+          "text": "관사",
+          "startMs": 311500,
+          "endMs": 312060
+        },
+        {
+          "text": "어,",
+          "startMs": 312380,
+          "endMs": 312487
+        },
+        {
+          "text": "언",
+          "startMs": 312540,
+          "endMs": 312660
+        },
+        {
+          "text": "없이",
+          "startMs": 312780,
+          "endMs": 313420
+        },
+        {
+          "text": "형용사와",
+          "startMs": 313580,
+          "endMs": 314300
+        },
+        {
+          "text": "명사만",
+          "startMs": 314540,
+          "endMs": 314940
+        },
+        {
+          "text": "써요.",
+          "startMs": 315100,
+          "endMs": 315360
+        }
+      ]
+    },
+    {
+      "id": "s11-1",
+      "slideId": "s11",
+      "lang": "ko",
+      "startMs": 316160,
+      "endMs": 318340,
+      "words": [
+        {
+          "text": "두",
+          "startMs": 316160,
+          "endMs": 316320
+        },
+        {
+          "text": "번째는",
+          "startMs": 316520,
+          "endMs": 317040
+        },
+        {
+          "text": "서술",
+          "startMs": 317120,
+          "endMs": 317520
+        },
+        {
+          "text": "공식이에요.",
+          "startMs": 317600,
+          "endMs": 318340
+        }
+      ]
+    },
+    {
+      "id": "s11-2",
+      "slideId": "s11",
+      "lang": "ko",
+      "startMs": 318640,
+      "endMs": 319840,
+      "words": [
+        {
+          "text": "주어를",
+          "startMs": 318640,
+          "endMs": 319120
+        },
+        {
+          "text": "쓰고",
+          "startMs": 319200,
+          "endMs": 319840
+        }
+      ]
+    },
+    {
+      "id": "s11-3",
+      "slideId": "s11",
+      "lang": "ko",
+      "startMs": 320140,
+      "endMs": 322220,
+      "words": [
+        {
+          "text": "주어에",
+          "startMs": 320140,
+          "endMs": 320540
+        },
+        {
+          "text": "맞는",
+          "startMs": 320700,
+          "endMs": 321100
+        },
+        {
+          "text": "비동사를",
+          "startMs": 321180,
+          "endMs": 321820
+        },
+        {
+          "text": "써요.",
+          "startMs": 321900,
+          "endMs": 322220
+        }
+      ]
+    },
+    {
+      "id": "s11-4",
+      "slideId": "s11",
+      "lang": "ko",
+      "startMs": 322520,
+      "endMs": 327510,
+      "words": [
+        {
+          "text": "그",
+          "startMs": 322520,
+          "endMs": 322760
+        },
+        {
+          "text": "뒤에",
+          "startMs": 322880,
+          "endMs": 323240
+        },
+        {
+          "text": "형용사를",
+          "startMs": 323400,
+          "endMs": 323960
+        },
+        {
+          "text": "써요.",
+          "startMs": 324040,
+          "endMs": 324920
+        },
+        {
+          "text": "명사가",
+          "startMs": 325080,
+          "endMs": 325440
+        },
+        {
+          "text": "없으니까",
+          "startMs": 325560,
+          "endMs": 326280
+        },
+        {
+          "text": "관사도",
+          "startMs": 326520,
+          "endMs": 326880
+        },
+        {
+          "text": "없어요.",
+          "startMs": 327000,
+          "endMs": 327510
+        }
+      ]
+    },
+    {
+      "id": "s11-5",
+      "slideId": "s11",
+      "lang": "en",
+      "startMs": 328010,
+      "endMs": 329400,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 328010,
+          "endMs": 328160
+        },
+        {
+          "text": "phone",
+          "startMs": 328320,
+          "endMs": 328640
+        },
+        {
+          "text": "is",
+          "startMs": 328720,
+          "endMs": 328880
+        },
+        {
+          "text": "new.",
+          "startMs": 328960,
+          "endMs": 329400
+        }
+      ]
+    },
+    {
+      "id": "s11-6",
+      "slideId": "s11",
+      "lang": "ko",
+      "startMs": 329900,
+      "endMs": 344430,
+      "words": [
+        {
+          "text": "내",
+          "startMs": 329900,
+          "endMs": 330140
+        },
+        {
+          "text": "휴대폰은",
+          "startMs": 330220,
+          "endMs": 330860
+        },
+        {
+          "text": "새",
+          "startMs": 330940,
+          "endMs": 331100
+        },
+        {
+          "text": "거예요.",
+          "startMs": 331180,
+          "endMs": 332060
+        },
+        {
+          "text": "여기서",
+          "startMs": 332220,
+          "endMs": 332620
+        },
+        {
+          "text": "중요한",
+          "startMs": 332700,
+          "endMs": 333100
+        },
+        {
+          "text": "점!",
+          "startMs": 333180,
+          "endMs": 333340
+        },
+        {
+          "text": "우리말은,",
+          "startMs": 333820,
+          "endMs": 334700
+        },
+        {
+          "text": "새",
+          "startMs": 334780,
+          "endMs": 334940
+        },
+        {
+          "text": "거예요,",
+          "startMs": 335020,
+          "endMs": 335740
+        },
+        {
+          "text": "행복해요,",
+          "startMs": 335820,
+          "endMs": 336620
+        },
+        {
+          "text": "처럼",
+          "startMs": 336860,
+          "endMs": 337100
+        },
+        {
+          "text": "형용사만으로",
+          "startMs": 337180,
+          "endMs": 337980
+        },
+        {
+          "text": "문장이",
+          "startMs": 338060,
+          "endMs": 338460
+        },
+        {
+          "text": "끝나죠?",
+          "startMs": 338540,
+          "endMs": 339580
+        },
+        {
+          "text": "하지만",
+          "startMs": 339660,
+          "endMs": 339980
+        },
+        {
+          "text": "영어는",
+          "startMs": 340060,
+          "endMs": 340780
+        },
+        {
+          "text": "형용사",
+          "startMs": 340860,
+          "endMs": 341300
+        },
+        {
+          "text": "앞에",
+          "startMs": 341340,
+          "endMs": 341900
+        },
+        {
+          "text": "비동사",
+          "startMs": 341980,
+          "endMs": 342380
+        },
+        {
+          "text": "같은",
+          "startMs": 342500,
+          "endMs": 342700
+        },
+        {
+          "text": "동사가",
+          "startMs": 342820,
+          "endMs": 343340
+        },
+        {
+          "text": "꼭",
+          "startMs": 343460,
+          "endMs": 343580
+        },
+        {
+          "text": "있어야",
+          "startMs": 343700,
+          "endMs": 344060
+        },
+        {
+          "text": "해요.",
+          "startMs": 344140,
+          "endMs": 344430
+        }
+      ]
+    },
+    {
+      "id": "s12-1",
+      "slideId": "s12",
+      "lang": "ko",
+      "startMs": 345230,
+      "endMs": 350030,
+      "words": [
+        {
+          "text": "세",
+          "startMs": 345230,
+          "endMs": 345470
+        },
+        {
+          "text": "번째",
+          "startMs": 345630,
+          "endMs": 345790
+        },
+        {
+          "text": "공식이에요.",
+          "startMs": 345910,
+          "endMs": 347070
+        },
+        {
+          "text": "비동사",
+          "startMs": 347150,
+          "endMs": 347550
+        },
+        {
+          "text": "자리에",
+          "startMs": 347630,
+          "endMs": 348190
+        },
+        {
+          "text": "다른",
+          "startMs": 348270,
+          "endMs": 348590
+        },
+        {
+          "text": "동사가",
+          "startMs": 348710,
+          "endMs": 348990
+        },
+        {
+          "text": "들어가요.",
+          "startMs": 349070,
+          "endMs": 350030
+        }
+      ]
+    },
+    {
+      "id": "s12-2",
+      "slideId": "s12",
+      "lang": "ko",
+      "startMs": 350330,
+      "endMs": 351370,
+      "words": [
+        {
+          "text": "주어",
+          "startMs": 350330,
+          "endMs": 350650
+        },
+        {
+          "text": "다음에",
+          "startMs": 350730,
+          "endMs": 351370
+        }
+      ]
+    },
+    {
+      "id": "s12-3",
+      "slideId": "s12",
+      "lang": "ko",
+      "startMs": 351670,
+      "endMs": 356160,
+      "words": [
+        {
+          "text": "보이다,",
+          "startMs": 351670,
+          "endMs": 352620
+        },
+        {
+          "text": "느끼다,",
+          "startMs": 352780,
+          "endMs": 353740
+        },
+        {
+          "text": "들리다",
+          "startMs": 353820,
+          "endMs": 354460
+        },
+        {
+          "text": "같은",
+          "startMs": 354620,
+          "endMs": 354860
+        },
+        {
+          "text": "뜻의",
+          "startMs": 355020,
+          "endMs": 355100
+        },
+        {
+          "text": "동사를",
+          "startMs": 355260,
+          "endMs": 355660
+        },
+        {
+          "text": "쓰고",
+          "startMs": 355740,
+          "endMs": 356160
+        }
+      ]
+    },
+    {
+      "id": "s12-4",
+      "slideId": "s12",
+      "lang": "ko",
+      "startMs": 356460,
+      "endMs": 358500,
+      "words": [
+        {
+          "text": "그",
+          "startMs": 356460,
+          "endMs": 356700
+        },
+        {
+          "text": "뒤에",
+          "startMs": 356780,
+          "endMs": 357260
+        },
+        {
+          "text": "형용사를",
+          "startMs": 357420,
+          "endMs": 357980
+        },
+        {
+          "text": "써요.",
+          "startMs": 358060,
+          "endMs": 358500
+        }
+      ]
+    },
+    {
+      "id": "s12-5",
+      "slideId": "s12",
+      "lang": "en",
+      "startMs": 359000,
+      "endMs": 360170,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 359000,
+          "endMs": 359180
+        },
+        {
+          "text": "look",
+          "startMs": 359300,
+          "endMs": 359420
+        },
+        {
+          "text": "tired.",
+          "startMs": 359500,
+          "endMs": 360170
+        }
+      ]
+    },
+    {
+      "id": "s12-6",
+      "slideId": "s12",
+      "lang": "ko",
+      "startMs": 360670,
+      "endMs": 371220,
+      "words": [
+        {
+          "text": "너",
+          "startMs": 360670,
+          "endMs": 360910
+        },
+        {
+          "text": "피곤해",
+          "startMs": 360990,
+          "endMs": 361310
+        },
+        {
+          "text": "보여.",
+          "startMs": 361390,
+          "endMs": 362270
+        },
+        {
+          "text": "우리말로는,",
+          "startMs": 362350,
+          "endMs": 363390
+        },
+        {
+          "text": "피곤하게,",
+          "startMs": 363550,
+          "endMs": 364510
+        },
+        {
+          "text": "라고",
+          "startMs": 364670,
+          "endMs": 364910
+        },
+        {
+          "text": "해석돼서",
+          "startMs": 364990,
+          "endMs": 365790
+        },
+        {
+          "text": "부사를",
+          "startMs": 365870,
+          "endMs": 366270
+        },
+        {
+          "text": "쓰고",
+          "startMs": 366350,
+          "endMs": 366510
+        },
+        {
+          "text": "싶어지죠?",
+          "startMs": 366590,
+          "endMs": 367710
+        },
+        {
+          "text": "하지만",
+          "startMs": 367790,
+          "endMs": 368510
+        },
+        {
+          "text": "주어를",
+          "startMs": 368590,
+          "endMs": 368910
+        },
+        {
+          "text": "설명하는",
+          "startMs": 368990,
+          "endMs": 369390
+        },
+        {
+          "text": "자리라서",
+          "startMs": 369470,
+          "endMs": 370190
+        },
+        {
+          "text": "형용사를",
+          "startMs": 370270,
+          "endMs": 370830
+        },
+        {
+          "text": "써요.",
+          "startMs": 370910,
+          "endMs": 371220
+        }
+      ]
+    },
+    {
+      "id": "s13-1",
+      "slideId": "s13",
+      "lang": "ko",
+      "startMs": 372020,
+      "endMs": 376540,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 372020,
+          "endMs": 372500
+        },
+        {
+          "text": "예문으로",
+          "startMs": 372580,
+          "endMs": 373060
+        },
+        {
+          "text": "연습해",
+          "startMs": 373140,
+          "endMs": 373460
+        },
+        {
+          "text": "볼게요.",
+          "startMs": 373540,
+          "endMs": 374500
+        },
+        {
+          "text": "원어민",
+          "startMs": 374580,
+          "endMs": 374980
+        },
+        {
+          "text": "발음을",
+          "startMs": 375060,
+          "endMs": 375540
+        },
+        {
+          "text": "잘",
+          "startMs": 375620,
+          "endMs": 375860
+        },
+        {
+          "text": "들어",
+          "startMs": 375900,
+          "endMs": 376020
+        },
+        {
+          "text": "보세요.",
+          "startMs": 376100,
+          "endMs": 376540
+        }
+      ]
+    },
+    {
+      "id": "s13-2",
+      "slideId": "s13",
+      "lang": "en",
+      "startMs": 377040,
+      "endMs": 378420,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 377040,
+          "endMs": 377200
+        },
+        {
+          "text": "need",
+          "startMs": 377280,
+          "endMs": 377360
+        },
+        {
+          "text": "a",
+          "startMs": 377440,
+          "endMs": 377480
+        },
+        {
+          "text": "new",
+          "startMs": 377520,
+          "endMs": 377680
+        },
+        {
+          "text": "phone.",
+          "startMs": 377840,
+          "endMs": 378420
+        }
+      ]
+    },
+    {
+      "id": "s13-3",
+      "slideId": "s13",
+      "lang": "ko",
+      "startMs": 378920,
+      "endMs": 381320,
+      "words": [
+        {
+          "text": "나",
+          "startMs": 378920,
+          "endMs": 379240
+        },
+        {
+          "text": "새",
+          "startMs": 379560,
+          "endMs": 379720
+        },
+        {
+          "text": "휴대폰이",
+          "startMs": 379800,
+          "endMs": 380280
+        },
+        {
+          "text": "필요해.",
+          "startMs": 380360,
+          "endMs": 381320
+        }
+      ]
+    },
+    {
+      "id": "s13-4",
+      "slideId": "s13",
+      "lang": "ko",
+      "startMs": 381620,
+      "endMs": 389400,
+      "words": [
+        {
+          "text": "새,",
+          "startMs": 381620,
+          "endMs": 382500
+        },
+        {
+          "text": "라는",
+          "startMs": 382660,
+          "endMs": 382900
+        },
+        {
+          "text": "형용사가",
+          "startMs": 383060,
+          "endMs": 383860
+        },
+        {
+          "text": "바로",
+          "startMs": 384020,
+          "endMs": 384260
+        },
+        {
+          "text": "뒤의",
+          "startMs": 384420,
+          "endMs": 384580
+        },
+        {
+          "text": "명사를",
+          "startMs": 384820,
+          "endMs": 385140
+        },
+        {
+          "text": "꾸미고",
+          "startMs": 385220,
+          "endMs": 385540
+        },
+        {
+          "text": "있어요.",
+          "startMs": 385620,
+          "endMs": 386580
+        },
+        {
+          "text": "관사,",
+          "startMs": 386820,
+          "endMs": 387380
+        },
+        {
+          "text": "형용사,",
+          "startMs": 387460,
+          "endMs": 388220
+        },
+        {
+          "text": "명사",
+          "startMs": 388340,
+          "endMs": 388820
+        },
+        {
+          "text": "순서죠?",
+          "startMs": 388980,
+          "endMs": 389400
+        }
+      ]
+    },
+    {
+      "id": "s14-1",
+      "slideId": "s14",
+      "lang": "en",
+      "startMs": 390200,
+      "endMs": 391900,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 390200,
+          "endMs": 390400
+        },
+        {
+          "text": "a",
+          "startMs": 390440,
+          "endMs": 390560
+        },
+        {
+          "text": "beautiful",
+          "startMs": 390680,
+          "endMs": 391240
+        },
+        {
+          "text": "day.",
+          "startMs": 391400,
+          "endMs": 391900
+        }
+      ]
+    },
+    {
+      "id": "s14-2",
+      "slideId": "s14",
+      "lang": "ko",
+      "startMs": 392400,
+      "endMs": 394220,
+      "words": [
+        {
+          "text": "날씨가",
+          "startMs": 392400,
+          "endMs": 392960
+        },
+        {
+          "text": "정말",
+          "startMs": 393040,
+          "endMs": 393440
+        },
+        {
+          "text": "좋네요.",
+          "startMs": 393520,
+          "endMs": 394220
+        }
+      ]
+    },
+    {
+      "id": "s14-3",
+      "slideId": "s14",
+      "lang": "ko",
+      "startMs": 394520,
+      "endMs": 402590,
+      "words": [
+        {
+          "text": "날씨가",
+          "startMs": 394520,
+          "endMs": 395080
+        },
+        {
+          "text": "좋은",
+          "startMs": 395160,
+          "endMs": 395400
+        },
+        {
+          "text": "날",
+          "startMs": 395640,
+          "endMs": 395960
+        },
+        {
+          "text": "원어민이",
+          "startMs": 396040,
+          "endMs": 396520
+        },
+        {
+          "text": "자주",
+          "startMs": 396680,
+          "endMs": 396880
+        },
+        {
+          "text": "하는",
+          "startMs": 396920,
+          "endMs": 397080
+        },
+        {
+          "text": "말이에요.",
+          "startMs": 397240,
+          "endMs": 398200
+        },
+        {
+          "text": "아름다운",
+          "startMs": 398280,
+          "endMs": 398920
+        },
+        {
+          "text": "날.",
+          "startMs": 399080,
+          "endMs": 399880
+        },
+        {
+          "text": "형용사가",
+          "startMs": 399960,
+          "endMs": 400680
+        },
+        {
+          "text": "명사",
+          "startMs": 400920,
+          "endMs": 401160
+        },
+        {
+          "text": "앞에서",
+          "startMs": 401240,
+          "endMs": 401720
+        },
+        {
+          "text": "꾸미고",
+          "startMs": 401800,
+          "endMs": 402120
+        },
+        {
+          "text": "있어요.",
+          "startMs": 402200,
+          "endMs": 402590
+        }
+      ]
+    },
+    {
+      "id": "s15-1",
+      "slideId": "s15",
+      "lang": "en",
+      "startMs": 403390,
+      "endMs": 404910,
+      "words": [
+        {
+          "text": "She",
+          "startMs": 403390,
+          "endMs": 403620
+        },
+        {
+          "text": "has",
+          "startMs": 403700,
+          "endMs": 403940
+        },
+        {
+          "text": "long",
+          "startMs": 404020,
+          "endMs": 404340
+        },
+        {
+          "text": "hair.",
+          "startMs": 404420,
+          "endMs": 404910
+        }
+      ]
+    },
+    {
+      "id": "s15-2",
+      "slideId": "s15",
+      "lang": "ko",
+      "startMs": 405410,
+      "endMs": 407300,
+      "words": [
+        {
+          "text": "그",
+          "startMs": 405410,
+          "endMs": 405570
+        },
+        {
+          "text": "애는",
+          "startMs": 405650,
+          "endMs": 406130
+        },
+        {
+          "text": "머리가",
+          "startMs": 406210,
+          "endMs": 406530
+        },
+        {
+          "text": "길어.",
+          "startMs": 406690,
+          "endMs": 407300
+        }
+      ]
+    },
+    {
+      "id": "s15-3",
+      "slideId": "s15",
+      "lang": "ko",
+      "startMs": 407600,
+      "endMs": 415970,
+      "words": [
+        {
+          "text": "머리카락",
+          "startMs": 407600,
+          "endMs": 408160
+        },
+        {
+          "text": "전체는",
+          "startMs": 408320,
+          "endMs": 408880
+        },
+        {
+          "text": "셀",
+          "startMs": 409040,
+          "endMs": 409120
+        },
+        {
+          "text": "수",
+          "startMs": 409200,
+          "endMs": 409280
+        },
+        {
+          "text": "없는",
+          "startMs": 409360,
+          "endMs": 409640
+        },
+        {
+          "text": "명사로",
+          "startMs": 409760,
+          "endMs": 410080
+        },
+        {
+          "text": "봐서",
+          "startMs": 410160,
+          "endMs": 410800
+        },
+        {
+          "text": "관사",
+          "startMs": 411040,
+          "endMs": 411440
+        },
+        {
+          "text": "어를",
+          "startMs": 411600,
+          "endMs": 412000
+        },
+        {
+          "text": "쓰지",
+          "startMs": 412080,
+          "endMs": 412320
+        },
+        {
+          "text": "않아요.",
+          "startMs": 412400,
+          "endMs": 413440
+        },
+        {
+          "text": "형용사와",
+          "startMs": 413520,
+          "endMs": 414160
+        },
+        {
+          "text": "명사만",
+          "startMs": 414400,
+          "endMs": 414880
+        },
+        {
+          "text": "나란히",
+          "startMs": 415040,
+          "endMs": 415360
+        },
+        {
+          "text": "썼어요.",
+          "startMs": 415520,
+          "endMs": 415970
+        }
+      ]
+    },
+    {
+      "id": "s16-1",
+      "slideId": "s16",
+      "lang": "en",
+      "startMs": 416770,
+      "endMs": 418640,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 416770,
+          "endMs": 417000
+        },
+        {
+          "text": "love",
+          "startMs": 417160,
+          "endMs": 417400
+        },
+        {
+          "text": "your",
+          "startMs": 417480,
+          "endMs": 417560
+        },
+        {
+          "text": "new",
+          "startMs": 417640,
+          "endMs": 417800
+        },
+        {
+          "text": "shoes.",
+          "startMs": 417960,
+          "endMs": 418640
+        }
+      ]
+    },
+    {
+      "id": "s16-2",
+      "slideId": "s16",
+      "lang": "ko",
+      "startMs": 419140,
+      "endMs": 421470,
+      "words": [
+        {
+          "text": "네",
+          "startMs": 419140,
+          "endMs": 419380
+        },
+        {
+          "text": "새",
+          "startMs": 419540,
+          "endMs": 419620
+        },
+        {
+          "text": "신발",
+          "startMs": 419700,
+          "endMs": 420180
+        },
+        {
+          "text": "정말",
+          "startMs": 420260,
+          "endMs": 420580
+        },
+        {
+          "text": "예쁘다.",
+          "startMs": 420660,
+          "endMs": 421470
+        }
+      ]
+    },
+    {
+      "id": "s16-3",
+      "slideId": "s16",
+      "lang": "ko",
+      "startMs": 421770,
+      "endMs": 430090,
+      "words": [
+        {
+          "text": "신발은",
+          "startMs": 421770,
+          "endMs": 422330
+        },
+        {
+          "text": "복수지만",
+          "startMs": 422410,
+          "endMs": 423290
+        },
+        {
+          "text": "형용사에는",
+          "startMs": 423450,
+          "endMs": 424250
+        },
+        {
+          "text": "에스가",
+          "startMs": 424330,
+          "endMs": 424730
+        },
+        {
+          "text": "없어요.",
+          "startMs": 424890,
+          "endMs": 425930
+        },
+        {
+          "text": "그리고",
+          "startMs": 426010,
+          "endMs": 426730
+        },
+        {
+          "text": "너의,",
+          "startMs": 426890,
+          "endMs": 427570
+        },
+        {
+          "text": "라는",
+          "startMs": 427610,
+          "endMs": 427850
+        },
+        {
+          "text": "말이",
+          "startMs": 428010,
+          "endMs": 428330
+        },
+        {
+          "text": "형용사보다",
+          "startMs": 428490,
+          "endMs": 429210
+        },
+        {
+          "text": "앞에",
+          "startMs": 429450,
+          "endMs": 429650
+        },
+        {
+          "text": "왔죠?",
+          "startMs": 429770,
+          "endMs": 430090
+        }
+      ]
+    },
+    {
+      "id": "s17-1",
+      "slideId": "s17",
+      "lang": "en",
+      "startMs": 430890,
+      "endMs": 432800,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 430890,
+          "endMs": 431290
+        },
+        {
+          "text": "so",
+          "startMs": 431450,
+          "endMs": 431770
+        },
+        {
+          "text": "hungry.",
+          "startMs": 431930,
+          "endMs": 432800
+        }
+      ]
+    },
+    {
+      "id": "s17-2",
+      "slideId": "s17",
+      "lang": "ko",
+      "startMs": 433300,
+      "endMs": 435110,
+      "words": [
+        {
+          "text": "나",
+          "startMs": 433300,
+          "endMs": 433540
+        },
+        {
+          "text": "너무",
+          "startMs": 433780,
+          "endMs": 434180
+        },
+        {
+          "text": "배고파.",
+          "startMs": 434260,
+          "endMs": 435110
+        }
+      ]
+    },
+    {
+      "id": "s17-3",
+      "slideId": "s17",
+      "lang": "ko",
+      "startMs": 435410,
+      "endMs": 445470,
+      "words": [
+        {
+          "text": "여기부터는",
+          "startMs": 435410,
+          "endMs": 436290
+        },
+        {
+          "text": "서술이에요.",
+          "startMs": 436370,
+          "endMs": 437730
+        },
+        {
+          "text": "비동사",
+          "startMs": 437810,
+          "endMs": 438290
+        },
+        {
+          "text": "뒤에서",
+          "startMs": 438370,
+          "endMs": 439010
+        },
+        {
+          "text": "주어인",
+          "startMs": 439090,
+          "endMs": 439570
+        },
+        {
+          "text": "내가",
+          "startMs": 439650,
+          "endMs": 440210
+        },
+        {
+          "text": "어떤",
+          "startMs": 440290,
+          "endMs": 440690
+        },
+        {
+          "text": "상태인지",
+          "startMs": 440850,
+          "endMs": 441410
+        },
+        {
+          "text": "설명해요.",
+          "startMs": 441570,
+          "endMs": 442770
+        },
+        {
+          "text": "뒤에",
+          "startMs": 442850,
+          "endMs": 443090
+        },
+        {
+          "text": "명사가",
+          "startMs": 443250,
+          "endMs": 443570
+        },
+        {
+          "text": "없으니",
+          "startMs": 443730,
+          "endMs": 444290
+        },
+        {
+          "text": "관사도",
+          "startMs": 444530,
+          "endMs": 444930
+        },
+        {
+          "text": "없어요.",
+          "startMs": 445010,
+          "endMs": 445470
+        }
+      ]
+    },
+    {
+      "id": "s18-1",
+      "slideId": "s18",
+      "lang": "en",
+      "startMs": 446270,
+      "endMs": 448500,
+      "words": [
+        {
+          "text": "This",
+          "startMs": 446270,
+          "endMs": 446510
+        },
+        {
+          "text": "pizza",
+          "startMs": 446590,
+          "endMs": 446990
+        },
+        {
+          "text": "is",
+          "startMs": 447150,
+          "endMs": 447310
+        },
+        {
+          "text": "really",
+          "startMs": 447550,
+          "endMs": 447870
+        },
+        {
+          "text": "good.",
+          "startMs": 447950,
+          "endMs": 448500
+        }
+      ]
+    },
+    {
+      "id": "s18-2",
+      "slideId": "s18",
+      "lang": "ko",
+      "startMs": 449000,
+      "endMs": 450940,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 449000,
+          "endMs": 449240
+        },
+        {
+          "text": "피자",
+          "startMs": 449320,
+          "endMs": 449640
+        },
+        {
+          "text": "진짜",
+          "startMs": 449840,
+          "endMs": 450120
+        },
+        {
+          "text": "맛있다.",
+          "startMs": 450200,
+          "endMs": 450940
+        }
+      ]
+    },
+    {
+      "id": "s18-3",
+      "slideId": "s18",
+      "lang": "ko",
+      "startMs": 451240,
+      "endMs": 456920,
+      "words": [
+        {
+          "text": "맛있다고",
+          "startMs": 451240,
+          "endMs": 451800
+        },
+        {
+          "text": "할",
+          "startMs": 451880,
+          "endMs": 452040
+        },
+        {
+          "text": "때",
+          "startMs": 452120,
+          "endMs": 452520
+        },
+        {
+          "text": "원어민은",
+          "startMs": 452680,
+          "endMs": 453240
+        },
+        {
+          "text": "이렇게",
+          "startMs": 453320,
+          "endMs": 453640
+        },
+        {
+          "text": "간단하게",
+          "startMs": 453880,
+          "endMs": 454280
+        },
+        {
+          "text": "말할",
+          "startMs": 454440,
+          "endMs": 454600
+        },
+        {
+          "text": "때가",
+          "startMs": 454680,
+          "endMs": 454840
+        },
+        {
+          "text": "많아요.",
+          "startMs": 455000,
+          "endMs": 455800
+        },
+        {
+          "text": "형용사",
+          "startMs": 455960,
+          "endMs": 456400
+        },
+        {
+          "text": "앞의",
+          "startMs": 456520,
+          "endMs": 456920
+        }
+      ]
+    },
+    {
+      "id": "s18-3b",
+      "slideId": "s18",
+      "lang": "en",
+      "startMs": 457070,
+      "endMs": 457720,
+      "words": [
+        {
+          "text": "really.",
+          "startMs": 457070,
+          "endMs": 457720
+        }
+      ]
+    },
+    {
+      "id": "s18-3c",
+      "slideId": "s18",
+      "lang": "ko",
+      "startMs": 457870,
+      "endMs": 460370,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 457870,
+          "endMs": 458030
+        },
+        {
+          "text": "말은",
+          "startMs": 458150,
+          "endMs": 458670
+        },
+        {
+          "text": "형용사를",
+          "startMs": 458830,
+          "endMs": 459390
+        },
+        {
+          "text": "강조해",
+          "startMs": 459550,
+          "endMs": 459870
+        },
+        {
+          "text": "줘요.",
+          "startMs": 459950,
+          "endMs": 460370
+        }
+      ]
+    },
+    {
+      "id": "s19-1",
+      "slideId": "s19",
+      "lang": "en",
+      "startMs": 461170,
+      "endMs": 462660,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 461170,
+          "endMs": 461330
+        },
+        {
+          "text": "look",
+          "startMs": 461450,
+          "endMs": 461570
+        },
+        {
+          "text": "tired",
+          "startMs": 461610,
+          "endMs": 462050
+        },
+        {
+          "text": "today.",
+          "startMs": 462290,
+          "endMs": 462660
+        }
+      ]
+    },
+    {
+      "id": "s19-2",
+      "slideId": "s19",
+      "lang": "ko",
+      "startMs": 463160,
+      "endMs": 465020,
+      "words": [
+        {
+          "text": "너",
+          "startMs": 463160,
+          "endMs": 463400
+        },
+        {
+          "text": "오늘",
+          "startMs": 463480,
+          "endMs": 463880
+        },
+        {
+          "text": "피곤해",
+          "startMs": 463960,
+          "endMs": 464280
+        },
+        {
+          "text": "보인다.",
+          "startMs": 464360,
+          "endMs": 465020
+        }
+      ]
+    },
+    {
+      "id": "s19-3",
+      "slideId": "s19",
+      "lang": "ko",
+      "startMs": 465320,
+      "endMs": 472960,
+      "words": [
+        {
+          "text": "비동사",
+          "startMs": 465320,
+          "endMs": 465800
+        },
+        {
+          "text": "자리에,",
+          "startMs": 465880,
+          "endMs": 466520
+        },
+        {
+          "text": "보이다,",
+          "startMs": 466680,
+          "endMs": 467400
+        },
+        {
+          "text": "라는",
+          "startMs": 467480,
+          "endMs": 467720
+        },
+        {
+          "text": "뜻의",
+          "startMs": 467880,
+          "endMs": 468120
+        },
+        {
+          "text": "동사가",
+          "startMs": 468360,
+          "endMs": 468680
+        },
+        {
+          "text": "왔어요.",
+          "startMs": 468840,
+          "endMs": 469880
+        },
+        {
+          "text": "그",
+          "startMs": 469960,
+          "endMs": 470040
+        },
+        {
+          "text": "뒤에는",
+          "startMs": 470120,
+          "endMs": 470760
+        },
+        {
+          "text": "부사가",
+          "startMs": 470920,
+          "endMs": 471280
+        },
+        {
+          "text": "아니라",
+          "startMs": 471320,
+          "endMs": 471880
+        },
+        {
+          "text": "형용사를",
+          "startMs": 472040,
+          "endMs": 472600
+        },
+        {
+          "text": "써요.",
+          "startMs": 472680,
+          "endMs": 472960
+        }
+      ]
+    },
+    {
+      "id": "s20-1",
+      "slideId": "s20",
+      "lang": "en",
+      "startMs": 473760,
+      "endMs": 475400,
+      "words": [
+        {
+          "text": "The",
+          "startMs": 473760,
+          "endMs": 473910
+        },
+        {
+          "text": "baby",
+          "startMs": 473990,
+          "endMs": 474390
+        },
+        {
+          "text": "is",
+          "startMs": 474470,
+          "endMs": 474630
+        },
+        {
+          "text": "asleep.",
+          "startMs": 474750,
+          "endMs": 475400
+        }
+      ]
+    },
+    {
+      "id": "s20-2",
+      "slideId": "s20",
+      "lang": "ko",
+      "startMs": 475900,
+      "endMs": 477290,
+      "words": [
+        {
+          "text": "아기가",
+          "startMs": 475900,
+          "endMs": 476300
+        },
+        {
+          "text": "잠들었어.",
+          "startMs": 476460,
+          "endMs": 477290
+        }
+      ]
+    },
+    {
+      "id": "s20-3",
+      "slideId": "s20",
+      "lang": "ko",
+      "startMs": 477590,
+      "endMs": 482800,
+      "words": [
+        {
+          "text": "서술로만",
+          "startMs": 477590,
+          "endMs": 478230
+        },
+        {
+          "text": "쓰는",
+          "startMs": 478310,
+          "endMs": 478550
+        },
+        {
+          "text": "형용사였죠?",
+          "startMs": 478630,
+          "endMs": 479990
+        },
+        {
+          "text": "비동사",
+          "startMs": 480070,
+          "endMs": 480550
+        },
+        {
+          "text": "뒤에",
+          "startMs": 480630,
+          "endMs": 480790
+        },
+        {
+          "text": "왔으니까",
+          "startMs": 480910,
+          "endMs": 481670
+        },
+        {
+          "text": "맞는",
+          "startMs": 481750,
+          "endMs": 481990
+        },
+        {
+          "text": "문장이에요.",
+          "startMs": 482070,
+          "endMs": 482800
+        }
+      ]
+    },
+    {
+      "id": "s21-1",
+      "slideId": "s21",
+      "lang": "ko",
+      "startMs": 483600,
+      "endMs": 488610,
+      "words": [
+        {
+          "text": "이번엔",
+          "startMs": 483600,
+          "endMs": 484160
+        },
+        {
+          "text": "한국",
+          "startMs": 484240,
+          "endMs": 484560
+        },
+        {
+          "text": "학생들이",
+          "startMs": 484760,
+          "endMs": 485200
+        },
+        {
+          "text": "자주",
+          "startMs": 485280,
+          "endMs": 485520
+        },
+        {
+          "text": "틀리는",
+          "startMs": 485600,
+          "endMs": 486080
+        },
+        {
+          "text": "세",
+          "startMs": 486160,
+          "endMs": 486240
+        },
+        {
+          "text": "가지를",
+          "startMs": 486320,
+          "endMs": 486560
+        },
+        {
+          "text": "볼게요.",
+          "startMs": 486640,
+          "endMs": 487680
+        },
+        {
+          "text": "첫",
+          "startMs": 487760,
+          "endMs": 487920
+        },
+        {
+          "text": "번째예요.",
+          "startMs": 488080,
+          "endMs": 488610
+        }
+      ]
+    },
+    {
+      "id": "s21-2",
+      "slideId": "s21",
+      "lang": "en",
+      "startMs": 489110,
+      "endMs": 490400,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 489110,
+          "endMs": 489340
+        },
+        {
+          "text": "happy",
+          "startMs": 489420,
+          "endMs": 489740
+        },
+        {
+          "text": "today.",
+          "startMs": 489820,
+          "endMs": 490400
+        }
+      ]
+    },
+    {
+      "id": "s21-3",
+      "slideId": "s21",
+      "lang": "ko",
+      "startMs": 490900,
+      "endMs": 496740,
+      "words": [
+        {
+          "text": "나",
+          "startMs": 490900,
+          "endMs": 491140
+        },
+        {
+          "text": "오늘",
+          "startMs": 491220,
+          "endMs": 491460
+        },
+        {
+          "text": "행복해.",
+          "startMs": 491580,
+          "endMs": 492660
+        },
+        {
+          "text": "우리말을",
+          "startMs": 492740,
+          "endMs": 493380
+        },
+        {
+          "text": "그대로",
+          "startMs": 493460,
+          "endMs": 493780
+        },
+        {
+          "text": "옮긴",
+          "startMs": 493900,
+          "endMs": 494100
+        },
+        {
+          "text": "문장이에요.",
+          "startMs": 494220,
+          "endMs": 495380
+        },
+        {
+          "text": "뭐가",
+          "startMs": 495540,
+          "endMs": 495780
+        },
+        {
+          "text": "빠졌을까요?",
+          "startMs": 495860,
+          "endMs": 496740
+        }
+      ]
+    },
+    {
+      "id": "s21-4",
+      "slideId": "s21",
+      "lang": "en",
+      "startMs": 497240,
+      "endMs": 498490,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 497240,
+          "endMs": 497480
+        },
+        {
+          "text": "happy",
+          "startMs": 497560,
+          "endMs": 497880
+        },
+        {
+          "text": "today.",
+          "startMs": 497960,
+          "endMs": 498490
+        }
+      ]
+    },
+    {
+      "id": "s21-5",
+      "slideId": "s21",
+      "lang": "ko",
+      "startMs": 498990,
+      "endMs": 504400,
+      "words": [
+        {
+          "text": "영어",
+          "startMs": 498990,
+          "endMs": 499300
+        },
+        {
+          "text": "형용사는",
+          "startMs": 499460,
+          "endMs": 500180
+        },
+        {
+          "text": "혼자서",
+          "startMs": 500260,
+          "endMs": 500660
+        },
+        {
+          "text": "문장을",
+          "startMs": 500740,
+          "endMs": 501140
+        },
+        {
+          "text": "끝낼",
+          "startMs": 501220,
+          "endMs": 501460
+        },
+        {
+          "text": "수",
+          "startMs": 501500,
+          "endMs": 501540
+        },
+        {
+          "text": "없어요.",
+          "startMs": 501660,
+          "endMs": 502580
+        },
+        {
+          "text": "비동사와",
+          "startMs": 502660,
+          "endMs": 503300
+        },
+        {
+          "text": "함께",
+          "startMs": 503420,
+          "endMs": 503620
+        },
+        {
+          "text": "써야",
+          "startMs": 503700,
+          "endMs": 503940
+        },
+        {
+          "text": "해요.",
+          "startMs": 504020,
+          "endMs": 504400
+        }
+      ]
+    },
+    {
+      "id": "s22-1",
+      "slideId": "s22",
+      "lang": "ko",
+      "startMs": 505200,
+      "endMs": 506220,
+      "words": [
+        {
+          "text": "두",
+          "startMs": 505200,
+          "endMs": 505360
+        },
+        {
+          "text": "번째예요.",
+          "startMs": 505440,
+          "endMs": 506220
+        }
+      ]
+    },
+    {
+      "id": "s22-2",
+      "slideId": "s22",
+      "lang": "en",
+      "startMs": 506720,
+      "endMs": 508820,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 506720,
+          "endMs": 506960
+        },
+        {
+          "text": "a",
+          "startMs": 507040,
+          "endMs": 507280
+        },
+        {
+          "text": "interesting",
+          "startMs": 507680,
+          "endMs": 508160
+        },
+        {
+          "text": "movie.",
+          "startMs": 508240,
+          "endMs": 508820
+        }
+      ]
+    },
+    {
+      "id": "s22-3",
+      "slideId": "s22",
+      "lang": "ko",
+      "startMs": 509320,
+      "endMs": 517190,
+      "words": [
+        {
+          "text": "영화라는",
+          "startMs": 509320,
+          "endMs": 509960
+        },
+        {
+          "text": "명사가",
+          "startMs": 510080,
+          "endMs": 510680
+        },
+        {
+          "text": "자음으로",
+          "startMs": 510800,
+          "endMs": 511240
+        },
+        {
+          "text": "시작하니까",
+          "startMs": 511280,
+          "endMs": 512200
+        },
+        {
+          "text": "관사",
+          "startMs": 512360,
+          "endMs": 512760
+        },
+        {
+          "text": "어를",
+          "startMs": 512880,
+          "endMs": 513160
+        },
+        {
+          "text": "쓴",
+          "startMs": 513240,
+          "endMs": 513320
+        },
+        {
+          "text": "거예요.",
+          "startMs": 513400,
+          "endMs": 514280
+        },
+        {
+          "text": "그런데",
+          "startMs": 514360,
+          "endMs": 515000
+        },
+        {
+          "text": "관사",
+          "startMs": 515120,
+          "endMs": 515400
+        },
+        {
+          "text": "바로",
+          "startMs": 515480,
+          "endMs": 515720
+        },
+        {
+          "text": "뒤에",
+          "startMs": 515800,
+          "endMs": 515960
+        },
+        {
+          "text": "온",
+          "startMs": 516040,
+          "endMs": 516200
+        },
+        {
+          "text": "단어는",
+          "startMs": 516280,
+          "endMs": 516760
+        },
+        {
+          "text": "뭐죠?",
+          "startMs": 516840,
+          "endMs": 517190
+        }
+      ]
+    },
+    {
+      "id": "s22-4",
+      "slideId": "s22",
+      "lang": "en",
+      "startMs": 517690,
+      "endMs": 519220,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 517690,
+          "endMs": 517870
+        },
+        {
+          "text": "an",
+          "startMs": 517950,
+          "endMs": 518030
+        },
+        {
+          "text": "interesting",
+          "startMs": 518310,
+          "endMs": 518590
+        },
+        {
+          "text": "movie.",
+          "startMs": 518670,
+          "endMs": 519220
+        }
+      ]
+    },
+    {
+      "id": "s22-5",
+      "slideId": "s22",
+      "lang": "ko",
+      "startMs": 519720,
+      "endMs": 526880,
+      "words": [
+        {
+          "text": "바로",
+          "startMs": 519720,
+          "endMs": 520120
+        },
+        {
+          "text": "뒤의",
+          "startMs": 520200,
+          "endMs": 520440
+        },
+        {
+          "text": "형용사가",
+          "startMs": 520520,
+          "endMs": 521320
+        },
+        {
+          "text": "모음",
+          "startMs": 521400,
+          "endMs": 521640
+        },
+        {
+          "text": "소리로",
+          "startMs": 521720,
+          "endMs": 521960
+        },
+        {
+          "text": "시작하니까",
+          "startMs": 522040,
+          "endMs": 522920
+        },
+        {
+          "text": "언을",
+          "startMs": 523040,
+          "endMs": 523320
+        },
+        {
+          "text": "써요.",
+          "startMs": 523400,
+          "endMs": 524280
+        },
+        {
+          "text": "관사는",
+          "startMs": 524440,
+          "endMs": 525000
+        },
+        {
+          "text": "바로",
+          "startMs": 525080,
+          "endMs": 525400
+        },
+        {
+          "text": "뒤",
+          "startMs": 525480,
+          "endMs": 525560
+        },
+        {
+          "text": "단어의",
+          "startMs": 525720,
+          "endMs": 526040
+        },
+        {
+          "text": "소리만",
+          "startMs": 526120,
+          "endMs": 526440
+        },
+        {
+          "text": "봐요.",
+          "startMs": 526520,
+          "endMs": 526880
+        }
+      ]
+    },
+    {
+      "id": "s23-1",
+      "slideId": "s23",
+      "lang": "ko",
+      "startMs": 527680,
+      "endMs": 528750,
+      "words": [
+        {
+          "text": "세",
+          "startMs": 527680,
+          "endMs": 527920
+        },
+        {
+          "text": "번째예요.",
+          "startMs": 528120,
+          "endMs": 528750
+        }
+      ]
+    },
+    {
+      "id": "s23-2",
+      "slideId": "s23",
+      "lang": "en",
+      "startMs": 529250,
+      "endMs": 530540,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 529250,
+          "endMs": 529480
+        },
+        {
+          "text": "look",
+          "startMs": 529560,
+          "endMs": 529720
+        },
+        {
+          "text": "happily.",
+          "startMs": 529800,
+          "endMs": 530540
+        }
+      ]
+    },
+    {
+      "id": "s23-3",
+      "slideId": "s23",
+      "lang": "ko",
+      "startMs": 531040,
+      "endMs": 538160,
+      "words": [
+        {
+          "text": "행복하게",
+          "startMs": 531040,
+          "endMs": 531680
+        },
+        {
+          "text": "보인다고",
+          "startMs": 531760,
+          "endMs": 532160
+        },
+        {
+          "text": "생각해서",
+          "startMs": 532240,
+          "endMs": 532960
+        },
+        {
+          "text": "부사를",
+          "startMs": 533120,
+          "endMs": 533520
+        },
+        {
+          "text": "쓴",
+          "startMs": 533600,
+          "endMs": 533680
+        },
+        {
+          "text": "문장이에요.",
+          "startMs": 533760,
+          "endMs": 534960
+        },
+        {
+          "text": "하지만",
+          "startMs": 535040,
+          "endMs": 535600
+        },
+        {
+          "text": "이",
+          "startMs": 535680,
+          "endMs": 535760
+        },
+        {
+          "text": "자리는",
+          "startMs": 535840,
+          "endMs": 536480
+        },
+        {
+          "text": "주어를",
+          "startMs": 536560,
+          "endMs": 536960
+        },
+        {
+          "text": "설명하는",
+          "startMs": 537120,
+          "endMs": 537600
+        },
+        {
+          "text": "자리예요.",
+          "startMs": 537680,
+          "endMs": 538160
+        }
+      ]
+    },
+    {
+      "id": "s23-4",
+      "slideId": "s23",
+      "lang": "en",
+      "startMs": 538660,
+      "endMs": 539680,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 538660,
+          "endMs": 538830
+        },
+        {
+          "text": "look",
+          "startMs": 538910,
+          "endMs": 538990
+        },
+        {
+          "text": "happy.",
+          "startMs": 539070,
+          "endMs": 539680
+        }
+      ]
+    },
+    {
+      "id": "s23-5",
+      "slideId": "s23",
+      "lang": "ko",
+      "startMs": 540180,
+      "endMs": 547180,
+      "words": [
+        {
+          "text": "보이다,",
+          "startMs": 540180,
+          "endMs": 541060
+        },
+        {
+          "text": "느끼다,",
+          "startMs": 541180,
+          "endMs": 541860
+        },
+        {
+          "text": "들리다",
+          "startMs": 541940,
+          "endMs": 542660
+        },
+        {
+          "text": "같은",
+          "startMs": 542780,
+          "endMs": 542980
+        },
+        {
+          "text": "동사",
+          "startMs": 543060,
+          "endMs": 543300
+        },
+        {
+          "text": "뒤에는",
+          "startMs": 543380,
+          "endMs": 543940
+        },
+        {
+          "text": "부사가",
+          "startMs": 544020,
+          "endMs": 544420
+        },
+        {
+          "text": "아니라",
+          "startMs": 544500,
+          "endMs": 545060
+        },
+        {
+          "text": "형용사!",
+          "startMs": 545140,
+          "endMs": 546100
+        },
+        {
+          "text": "꼭",
+          "startMs": 546260,
+          "endMs": 546420
+        },
+        {
+          "text": "기억하세요.",
+          "startMs": 546460,
+          "endMs": 547180
+        }
+      ]
+    },
+    {
+      "id": "s24-1",
+      "slideId": "s24",
+      "lang": "ko",
+      "startMs": 547980,
+      "endMs": 553600,
+      "words": [
+        {
+          "text": "자,",
+          "startMs": 547980,
+          "endMs": 548450
+        },
+        {
+          "text": "이제",
+          "startMs": 548530,
+          "endMs": 548850
+        },
+        {
+          "text": "퀴즈예요!",
+          "startMs": 548970,
+          "endMs": 549970
+        },
+        {
+          "text": "첫",
+          "startMs": 550050,
+          "endMs": 550130
+        },
+        {
+          "text": "번째",
+          "startMs": 550250,
+          "endMs": 550370
+        },
+        {
+          "text": "문제.",
+          "startMs": 550450,
+          "endMs": 551250
+        },
+        {
+          "text": "빈칸에",
+          "startMs": 551330,
+          "endMs": 551970
+        },
+        {
+          "text": "알맞은",
+          "startMs": 552090,
+          "endMs": 552530
+        },
+        {
+          "text": "말을",
+          "startMs": 552610,
+          "endMs": 552850
+        },
+        {
+          "text": "골라",
+          "startMs": 552930,
+          "endMs": 553090
+        },
+        {
+          "text": "보세요.",
+          "startMs": 553170,
+          "endMs": 553600
+        }
+      ]
+    },
+    {
+      "id": "s24-2",
+      "slideId": "s24",
+      "lang": "en",
+      "startMs": 554100,
+      "endMs": 556240,
+      "words": [
+        {
+          "text": "My",
+          "startMs": 554100,
+          "endMs": 554280
+        },
+        {
+          "text": "brother",
+          "startMs": 554360,
+          "endMs": 554760
+        },
+        {
+          "text": "is",
+          "startMs": 554920,
+          "endMs": 555320
+        },
+        {
+          "text": "blank.",
+          "startMs": 555720,
+          "endMs": 556240
+        }
+      ]
+    },
+    {
+      "id": "s24-3",
+      "slideId": "s24",
+      "lang": "ko",
+      "startMs": 556740,
+      "endMs": 558140,
+      "words": [
+        {
+          "text": "보기는",
+          "startMs": 556740,
+          "endMs": 557380
+        },
+        {
+          "text": "일",
+          "startMs": 557620,
+          "endMs": 557780
+        },
+        {
+          "text": "번",
+          "startMs": 557900,
+          "endMs": 558140
+        }
+      ]
+    },
+    {
+      "id": "s24-3b",
+      "slideId": "s24",
+      "lang": "en",
+      "startMs": 558290,
+      "endMs": 558960,
+      "words": [
+        {
+          "text": "tall",
+          "startMs": 558290,
+          "endMs": 558960
+        }
+      ]
+    },
+    {
+      "id": "s24-3c",
+      "slideId": "s24",
+      "lang": "ko",
+      "startMs": 559110,
+      "endMs": 559750,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 559110,
+          "endMs": 559350
+        },
+        {
+          "text": "번",
+          "startMs": 559470,
+          "endMs": 559750
+        }
+      ]
+    },
+    {
+      "id": "s24-3d",
+      "slideId": "s24",
+      "lang": "en",
+      "startMs": 559900,
+      "endMs": 560770,
+      "words": [
+        {
+          "text": "a",
+          "startMs": 559900,
+          "endMs": 560050
+        },
+        {
+          "text": "tall",
+          "startMs": 560130,
+          "endMs": 560770
+        }
+      ]
+    },
+    {
+      "id": "s24-3e",
+      "slideId": "s24",
+      "lang": "ko",
+      "startMs": 560920,
+      "endMs": 561610,
+      "words": [
+        {
+          "text": "삼",
+          "startMs": 560920,
+          "endMs": 561160
+        },
+        {
+          "text": "번",
+          "startMs": 561240,
+          "endMs": 561610
+        }
+      ]
+    },
+    {
+      "id": "s24-3f",
+      "slideId": "s24",
+      "lang": "en",
+      "startMs": 561760,
+      "endMs": 562550,
+      "words": [
+        {
+          "text": "talls.",
+          "startMs": 561760,
+          "endMs": 562550
+        }
+      ]
+    },
+    {
+      "id": "s24-4",
+      "slideId": "s24",
+      "lang": "ko",
+      "startMs": 563050,
+      "endMs": 564190,
+      "words": [
+        {
+          "text": "오",
+          "startMs": 563050,
+          "endMs": 563290
+        },
+        {
+          "text": "초",
+          "startMs": 563370,
+          "endMs": 563450
+        },
+        {
+          "text": "드릴게요.",
+          "startMs": 563530,
+          "endMs": 564190
+        }
+      ]
+    },
+    {
+      "id": "s24-5",
+      "slideId": "s24",
+      "lang": "ko",
+      "startMs": 564490,
+      "endMs": 569490,
+      "wait": true
+    },
+    {
+      "id": "s24-6",
+      "slideId": "s24",
+      "lang": "ko",
+      "startMs": 569790,
+      "endMs": 571200,
+      "words": [
+        {
+          "text": "정답은",
+          "startMs": 569790,
+          "endMs": 570590
+        },
+        {
+          "text": "일",
+          "startMs": 570670,
+          "endMs": 570830
+        },
+        {
+          "text": "번",
+          "startMs": 570950,
+          "endMs": 571200
+        }
+      ]
+    },
+    {
+      "id": "s24-6b",
+      "slideId": "s24",
+      "lang": "en",
+      "startMs": 571350,
+      "endMs": 572060,
+      "words": [
+        {
+          "text": "tall!",
+          "startMs": 571350,
+          "endMs": 572060
+        }
+      ]
+    },
+    {
+      "id": "s24-7",
+      "slideId": "s24",
+      "lang": "ko",
+      "startMs": 572560,
+      "endMs": 581320,
+      "words": [
+        {
+          "text": "비동사",
+          "startMs": 572560,
+          "endMs": 573030
+        },
+        {
+          "text": "뒤에서",
+          "startMs": 573110,
+          "endMs": 573590
+        },
+        {
+          "text": "주어를",
+          "startMs": 573670,
+          "endMs": 573990
+        },
+        {
+          "text": "설명하니까",
+          "startMs": 574110,
+          "endMs": 574950
+        },
+        {
+          "text": "형용사만",
+          "startMs": 575030,
+          "endMs": 575590
+        },
+        {
+          "text": "써요.",
+          "startMs": 575670,
+          "endMs": 576470
+        },
+        {
+          "text": "뒤에",
+          "startMs": 576550,
+          "endMs": 576710
+        },
+        {
+          "text": "명사가",
+          "startMs": 576870,
+          "endMs": 577190
+        },
+        {
+          "text": "없으니",
+          "startMs": 577310,
+          "endMs": 577910
+        },
+        {
+          "text": "관사도,",
+          "startMs": 578070,
+          "endMs": 578830
+        },
+        {
+          "text": "에스도",
+          "startMs": 578870,
+          "endMs": 579430
+        },
+        {
+          "text": "필요",
+          "startMs": 579510,
+          "endMs": 579630
+        },
+        {
+          "text": "없어요.",
+          "startMs": 579670,
+          "endMs": 580550
+        },
+        {
+          "text": "잘했어요!",
+          "startMs": 580710,
+          "endMs": 581320
+        }
+      ]
+    },
+    {
+      "id": "s25-1",
+      "slideId": "s25",
+      "lang": "ko",
+      "startMs": 582120,
+      "endMs": 583400,
+      "words": [
+        {
+          "text": "두",
+          "startMs": 582120,
+          "endMs": 582280
+        },
+        {
+          "text": "번째",
+          "startMs": 582360,
+          "endMs": 582600
+        },
+        {
+          "text": "문제예요.",
+          "startMs": 582680,
+          "endMs": 583400
+        }
+      ]
+    },
+    {
+      "id": "s25-2",
+      "slideId": "s25",
+      "lang": "en",
+      "startMs": 583900,
+      "endMs": 585400,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 583900,
+          "endMs": 584140
+        },
+        {
+          "text": "have",
+          "startMs": 584220,
+          "endMs": 584540
+        },
+        {
+          "text": "blank.",
+          "startMs": 584860,
+          "endMs": 585400
+        }
+      ]
+    },
+    {
+      "id": "s25-3",
+      "slideId": "s25",
+      "lang": "ko",
+      "startMs": 585900,
+      "endMs": 587240,
+      "words": [
+        {
+          "text": "보기는",
+          "startMs": 585900,
+          "endMs": 586620
+        },
+        {
+          "text": "일",
+          "startMs": 586700,
+          "endMs": 586860
+        },
+        {
+          "text": "번",
+          "startMs": 586980,
+          "endMs": 587240
+        }
+      ]
+    },
+    {
+      "id": "s25-3b",
+      "slideId": "s25",
+      "lang": "en",
+      "startMs": 587390,
+      "endMs": 588810,
+      "words": [
+        {
+          "text": "a",
+          "startMs": 587390,
+          "endMs": 587510
+        },
+        {
+          "text": "old",
+          "startMs": 587670,
+          "endMs": 587910
+        },
+        {
+          "text": "umbrella",
+          "startMs": 588070,
+          "endMs": 588810
+        }
+      ]
+    },
+    {
+      "id": "s25-3c",
+      "slideId": "s25",
+      "lang": "ko",
+      "startMs": 588960,
+      "endMs": 589640,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 588960,
+          "endMs": 589200
+        },
+        {
+          "text": "번",
+          "startMs": 589360,
+          "endMs": 589640
+        }
+      ]
+    },
+    {
+      "id": "s25-3d",
+      "slideId": "s25",
+      "lang": "en",
+      "startMs": 589790,
+      "endMs": 591180,
+      "words": [
+        {
+          "text": "an",
+          "startMs": 589790,
+          "endMs": 589990
+        },
+        {
+          "text": "old",
+          "startMs": 590070,
+          "endMs": 590310
+        },
+        {
+          "text": "umbrella",
+          "startMs": 590470,
+          "endMs": 591180
+        }
+      ]
+    },
+    {
+      "id": "s25-3e",
+      "slideId": "s25",
+      "lang": "ko",
+      "startMs": 591330,
+      "endMs": 592010,
+      "words": [
+        {
+          "text": "삼",
+          "startMs": 591330,
+          "endMs": 591570
+        },
+        {
+          "text": "번",
+          "startMs": 591650,
+          "endMs": 592010
+        }
+      ]
+    },
+    {
+      "id": "s25-3f",
+      "slideId": "s25",
+      "lang": "en",
+      "startMs": 592160,
+      "endMs": 593610,
+      "words": [
+        {
+          "text": "an",
+          "startMs": 592160,
+          "endMs": 592280
+        },
+        {
+          "text": "umbrella",
+          "startMs": 592360,
+          "endMs": 592920
+        },
+        {
+          "text": "old.",
+          "startMs": 593080,
+          "endMs": 593610
+        }
+      ]
+    },
+    {
+      "id": "s25-4",
+      "slideId": "s25",
+      "lang": "ko",
+      "startMs": 594110,
+      "endMs": 595260,
+      "words": [
+        {
+          "text": "오",
+          "startMs": 594110,
+          "endMs": 594350
+        },
+        {
+          "text": "초",
+          "startMs": 594430,
+          "endMs": 594510
+        },
+        {
+          "text": "드릴게요.",
+          "startMs": 594590,
+          "endMs": 595260
+        }
+      ]
+    },
+    {
+      "id": "s25-5",
+      "slideId": "s25",
+      "lang": "ko",
+      "startMs": 595560,
+      "endMs": 600560,
+      "wait": true
+    },
+    {
+      "id": "s25-6",
+      "slideId": "s25",
+      "lang": "ko",
+      "startMs": 600860,
+      "endMs": 602340,
+      "words": [
+        {
+          "text": "정답은",
+          "startMs": 600860,
+          "endMs": 601740
+        },
+        {
+          "text": "이",
+          "startMs": 601820,
+          "endMs": 601980
+        },
+        {
+          "text": "번",
+          "startMs": 602100,
+          "endMs": 602340
+        }
+      ]
+    },
+    {
+      "id": "s25-6b",
+      "slideId": "s25",
+      "lang": "en",
+      "startMs": 602490,
+      "endMs": 603920,
+      "words": [
+        {
+          "text": "an",
+          "startMs": 602490,
+          "endMs": 602680
+        },
+        {
+          "text": "old",
+          "startMs": 602760,
+          "endMs": 603000
+        },
+        {
+          "text": "umbrella!",
+          "startMs": 603080,
+          "endMs": 603920
+        }
+      ]
+    },
+    {
+      "id": "s25-7",
+      "slideId": "s25",
+      "lang": "ko",
+      "startMs": 604420,
+      "endMs": 612280,
+      "words": [
+        {
+          "text": "순서는",
+          "startMs": 604420,
+          "endMs": 605220
+        },
+        {
+          "text": "관사,",
+          "startMs": 605460,
+          "endMs": 606140
+        },
+        {
+          "text": "형용사,",
+          "startMs": 606180,
+          "endMs": 606980
+        },
+        {
+          "text": "명사.",
+          "startMs": 607060,
+          "endMs": 607940
+        },
+        {
+          "text": "그리고",
+          "startMs": 608020,
+          "endMs": 608420
+        },
+        {
+          "text": "바로",
+          "startMs": 608500,
+          "endMs": 608740
+        },
+        {
+          "text": "뒤의",
+          "startMs": 608820,
+          "endMs": 608980
+        },
+        {
+          "text": "형용사가",
+          "startMs": 609140,
+          "endMs": 609860
+        },
+        {
+          "text": "모음",
+          "startMs": 609940,
+          "endMs": 610180
+        },
+        {
+          "text": "소리로",
+          "startMs": 610260,
+          "endMs": 610500
+        },
+        {
+          "text": "시작하니까",
+          "startMs": 610580,
+          "endMs": 611540
+        },
+        {
+          "text": "언이에요.",
+          "startMs": 611620,
+          "endMs": 612280
+        }
+      ]
+    },
+    {
+      "id": "s26-1",
+      "slideId": "s26",
+      "lang": "ko",
+      "startMs": 613080,
+      "endMs": 614360,
+      "words": [
+        {
+          "text": "마지막",
+          "startMs": 613080,
+          "endMs": 613560
+        },
+        {
+          "text": "문제예요.",
+          "startMs": 613680,
+          "endMs": 614360
+        }
+      ]
+    },
+    {
+      "id": "s26-2",
+      "slideId": "s26",
+      "lang": "en",
+      "startMs": 614860,
+      "endMs": 616900,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 614860,
+          "endMs": 615050
+        },
+        {
+          "text": "feel",
+          "startMs": 615210,
+          "endMs": 615530
+        },
+        {
+          "text": "blank",
+          "startMs": 615850,
+          "endMs": 616250
+        },
+        {
+          "text": "today.",
+          "startMs": 616330,
+          "endMs": 616900
+        }
+      ]
+    },
+    {
+      "id": "s26-3",
+      "slideId": "s26",
+      "lang": "ko",
+      "startMs": 617400,
+      "endMs": 618800,
+      "words": [
+        {
+          "text": "보기는",
+          "startMs": 617400,
+          "endMs": 618040
+        },
+        {
+          "text": "일",
+          "startMs": 618280,
+          "endMs": 618440
+        },
+        {
+          "text": "번",
+          "startMs": 618560,
+          "endMs": 618800
+        }
+      ]
+    },
+    {
+      "id": "s26-3b",
+      "slideId": "s26",
+      "lang": "en",
+      "startMs": 618950,
+      "endMs": 619590,
+      "words": [
+        {
+          "text": "great",
+          "startMs": 618950,
+          "endMs": 619590
+        }
+      ]
+    },
+    {
+      "id": "s26-3c",
+      "slideId": "s26",
+      "lang": "ko",
+      "startMs": 619740,
+      "endMs": 620380,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 619740,
+          "endMs": 619980
+        },
+        {
+          "text": "번",
+          "startMs": 620140,
+          "endMs": 620380
+        }
+      ]
+    },
+    {
+      "id": "s26-3d",
+      "slideId": "s26",
+      "lang": "en",
+      "startMs": 620530,
+      "endMs": 621300,
+      "words": [
+        {
+          "text": "greatly",
+          "startMs": 620530,
+          "endMs": 621300
+        }
+      ]
+    },
+    {
+      "id": "s26-3e",
+      "slideId": "s26",
+      "lang": "ko",
+      "startMs": 621450,
+      "endMs": 622140,
+      "words": [
+        {
+          "text": "삼",
+          "startMs": 621450,
+          "endMs": 621690
+        },
+        {
+          "text": "번",
+          "startMs": 621770,
+          "endMs": 622140
+        }
+      ]
+    },
+    {
+      "id": "s26-3f",
+      "slideId": "s26",
+      "lang": "en",
+      "startMs": 622290,
+      "endMs": 623160,
+      "words": [
+        {
+          "text": "a",
+          "startMs": 622290,
+          "endMs": 622450
+        },
+        {
+          "text": "great.",
+          "startMs": 622730,
+          "endMs": 623160
+        }
+      ]
+    },
+    {
+      "id": "s26-4",
+      "slideId": "s26",
+      "lang": "ko",
+      "startMs": 623660,
+      "endMs": 624760,
+      "words": [
+        {
+          "text": "오",
+          "startMs": 623660,
+          "endMs": 623900
+        },
+        {
+          "text": "초",
+          "startMs": 623980,
+          "endMs": 624060
+        },
+        {
+          "text": "드릴게요.",
+          "startMs": 624100,
+          "endMs": 624760
+        }
+      ]
+    },
+    {
+      "id": "s26-5",
+      "slideId": "s26",
+      "lang": "ko",
+      "startMs": 625060,
+      "endMs": 630060,
+      "wait": true
+    },
+    {
+      "id": "s26-6",
+      "slideId": "s26",
+      "lang": "ko",
+      "startMs": 630360,
+      "endMs": 631820,
+      "words": [
+        {
+          "text": "정답은",
+          "startMs": 630360,
+          "endMs": 631160
+        },
+        {
+          "text": "일",
+          "startMs": 631240,
+          "endMs": 631400
+        },
+        {
+          "text": "번",
+          "startMs": 631480,
+          "endMs": 631820
+        }
+      ]
+    },
+    {
+      "id": "s26-6b",
+      "slideId": "s26",
+      "lang": "en",
+      "startMs": 631970,
+      "endMs": 632700,
+      "words": [
+        {
+          "text": "great!",
+          "startMs": 631970,
+          "endMs": 632700
+        }
+      ]
+    },
+    {
+      "id": "s26-7",
+      "slideId": "s26",
+      "lang": "ko",
+      "startMs": 633200,
+      "endMs": 641960,
+      "words": [
+        {
+          "text": "느끼다,",
+          "startMs": 633200,
+          "endMs": 634160
+        },
+        {
+          "text": "라는",
+          "startMs": 634240,
+          "endMs": 634560
+        },
+        {
+          "text": "뜻의",
+          "startMs": 634640,
+          "endMs": 634880
+        },
+        {
+          "text": "동사",
+          "startMs": 634960,
+          "endMs": 635280
+        },
+        {
+          "text": "뒤에서",
+          "startMs": 635360,
+          "endMs": 635920
+        },
+        {
+          "text": "주어를",
+          "startMs": 636000,
+          "endMs": 636320
+        },
+        {
+          "text": "설명하니까",
+          "startMs": 636400,
+          "endMs": 637280
+        },
+        {
+          "text": "형용사예요.",
+          "startMs": 637360,
+          "endMs": 638720
+        },
+        {
+          "text": "세",
+          "startMs": 638800,
+          "endMs": 638960
+        },
+        {
+          "text": "문제",
+          "startMs": 639040,
+          "endMs": 639360
+        },
+        {
+          "text": "다",
+          "startMs": 639440,
+          "endMs": 639520
+        },
+        {
+          "text": "맞혔나요?",
+          "startMs": 639680,
+          "endMs": 640560
+        },
+        {
+          "text": "정말",
+          "startMs": 640720,
+          "endMs": 641120
+        },
+        {
+          "text": "잘했어요!",
+          "startMs": 641200,
+          "endMs": 641960
+        }
+      ]
+    },
+    {
+      "id": "s27-1",
+      "slideId": "s27",
+      "lang": "ko",
+      "startMs": 642760,
+      "endMs": 644820,
+      "words": [
+        {
+          "text": "오늘",
+          "startMs": 642760,
+          "endMs": 643080
+        },
+        {
+          "text": "배운",
+          "startMs": 643160,
+          "endMs": 643320
+        },
+        {
+          "text": "내용을",
+          "startMs": 643400,
+          "endMs": 643800
+        },
+        {
+          "text": "정리해",
+          "startMs": 643960,
+          "endMs": 644200
+        },
+        {
+          "text": "볼게요.",
+          "startMs": 644280,
+          "endMs": 644820
+        }
+      ]
+    },
+    {
+      "id": "s27-2",
+      "slideId": "s27",
+      "lang": "ko",
+      "startMs": 645120,
+      "endMs": 648820,
+      "words": [
+        {
+          "text": "형용사는",
+          "startMs": 645120,
+          "endMs": 646070
+        },
+        {
+          "text": "명사가",
+          "startMs": 646310,
+          "endMs": 646630
+        },
+        {
+          "text": "어떤지",
+          "startMs": 646870,
+          "endMs": 647510
+        },
+        {
+          "text": "알려",
+          "startMs": 647670,
+          "endMs": 647870
+        },
+        {
+          "text": "주는",
+          "startMs": 647910,
+          "endMs": 648070
+        },
+        {
+          "text": "말이에요.",
+          "startMs": 648230,
+          "endMs": 648820
+        }
+      ]
+    },
+    {
+      "id": "s27-3",
+      "slideId": "s27",
+      "lang": "ko",
+      "startMs": 649120,
+      "endMs": 654310,
+      "words": [
+        {
+          "text": "명사",
+          "startMs": 649120,
+          "endMs": 649440
+        },
+        {
+          "text": "앞에서",
+          "startMs": 649600,
+          "endMs": 649920
+        },
+        {
+          "text": "꾸밀",
+          "startMs": 650000,
+          "endMs": 650240
+        },
+        {
+          "text": "때는",
+          "startMs": 650320,
+          "endMs": 650960
+        },
+        {
+          "text": "관사,",
+          "startMs": 651200,
+          "endMs": 651920
+        },
+        {
+          "text": "형용사,",
+          "startMs": 652000,
+          "endMs": 653000
+        },
+        {
+          "text": "명사",
+          "startMs": 653120,
+          "endMs": 653360
+        },
+        {
+          "text": "순서로",
+          "startMs": 653520,
+          "endMs": 653920
+        },
+        {
+          "text": "써요.",
+          "startMs": 654000,
+          "endMs": 654310
+        }
+      ]
+    },
+    {
+      "id": "s27-4",
+      "slideId": "s27",
+      "lang": "ko",
+      "startMs": 654610,
+      "endMs": 661360,
+      "words": [
+        {
+          "text": "비동사나,",
+          "startMs": 654610,
+          "endMs": 655650
+        },
+        {
+          "text": "보이다",
+          "startMs": 655730,
+          "endMs": 656050
+        },
+        {
+          "text": "같은",
+          "startMs": 656210,
+          "endMs": 656610
+        },
+        {
+          "text": "동사",
+          "startMs": 656770,
+          "endMs": 657010
+        },
+        {
+          "text": "뒤에서",
+          "startMs": 657090,
+          "endMs": 657650
+        },
+        {
+          "text": "주어를",
+          "startMs": 657730,
+          "endMs": 658050
+        },
+        {
+          "text": "설명할",
+          "startMs": 658130,
+          "endMs": 658530
+        },
+        {
+          "text": "때는",
+          "startMs": 658610,
+          "endMs": 659250
+        },
+        {
+          "text": "관사",
+          "startMs": 659330,
+          "endMs": 659730
+        },
+        {
+          "text": "없이",
+          "startMs": 660010,
+          "endMs": 660290
+        },
+        {
+          "text": "형용사만",
+          "startMs": 660370,
+          "endMs": 660930
+        },
+        {
+          "text": "써요.",
+          "startMs": 661010,
+          "endMs": 661360
+        }
+      ]
+    },
+    {
+      "id": "s27-5",
+      "slideId": "s27",
+      "lang": "ko",
+      "startMs": 661660,
+      "endMs": 669790,
+      "words": [
+        {
+          "text": "형용사에는",
+          "startMs": 661660,
+          "endMs": 662700
+        },
+        {
+          "text": "에스를",
+          "startMs": 662780,
+          "endMs": 663180
+        },
+        {
+          "text": "붙이지",
+          "startMs": 663340,
+          "endMs": 663660
+        },
+        {
+          "text": "않고,",
+          "startMs": 663740,
+          "endMs": 664700
+        },
+        {
+          "text": "잠든,",
+          "startMs": 665020,
+          "endMs": 665820
+        },
+        {
+          "text": "혼자인",
+          "startMs": 666060,
+          "endMs": 666780
+        },
+        {
+          "text": "같은",
+          "startMs": 667020,
+          "endMs": 667260
+        },
+        {
+          "text": "몇몇",
+          "startMs": 667420,
+          "endMs": 667660
+        },
+        {
+          "text": "형용사는",
+          "startMs": 667820,
+          "endMs": 668700
+        },
+        {
+          "text": "서술로만",
+          "startMs": 668860,
+          "endMs": 669340
+        },
+        {
+          "text": "써요.",
+          "startMs": 669500,
+          "endMs": 669790
+        }
+      ]
+    },
+    {
+      "id": "s28-1",
+      "slideId": "s28",
+      "lang": "ko",
+      "startMs": 670590,
+      "endMs": 679140,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 670590,
+          "endMs": 671070
+        },
+        {
+          "text": "오늘",
+          "startMs": 671310,
+          "endMs": 671550
+        },
+        {
+          "text": "배운",
+          "startMs": 671630,
+          "endMs": 671790
+        },
+        {
+          "text": "형용사를",
+          "startMs": 671870,
+          "endMs": 672670
+        },
+        {
+          "text": "실제",
+          "startMs": 672830,
+          "endMs": 673070
+        },
+        {
+          "text": "회화에서",
+          "startMs": 673150,
+          "endMs": 673790
+        },
+        {
+          "text": "써",
+          "startMs": 673830,
+          "endMs": 673870
+        },
+        {
+          "text": "볼",
+          "startMs": 673950,
+          "endMs": 674030
+        },
+        {
+          "text": "시간이에요.",
+          "startMs": 674110,
+          "endMs": 675310
+        },
+        {
+          "text": "첫",
+          "startMs": 675390,
+          "endMs": 675470
+        },
+        {
+          "text": "번째",
+          "startMs": 675550,
+          "endMs": 675790
+        },
+        {
+          "text": "패턴은",
+          "startMs": 675870,
+          "endMs": 676590
+        },
+        {
+          "text": "상대의",
+          "startMs": 676670,
+          "endMs": 677150
+        },
+        {
+          "text": "모습을",
+          "startMs": 677230,
+          "endMs": 677630
+        },
+        {
+          "text": "보고",
+          "startMs": 677710,
+          "endMs": 678110
+        },
+        {
+          "text": "말을",
+          "startMs": 678190,
+          "endMs": 678430
+        },
+        {
+          "text": "걸",
+          "startMs": 678510,
+          "endMs": 678590
+        },
+        {
+          "text": "때",
+          "startMs": 678670,
+          "endMs": 678750
+        },
+        {
+          "text": "써요.",
+          "startMs": 678830,
+          "endMs": 679140
+        }
+      ]
+    },
+    {
+      "id": "s28-2",
+      "slideId": "s28",
+      "lang": "en",
+      "startMs": 679640,
+      "endMs": 680460,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 679640,
+          "endMs": 679880
+        },
+        {
+          "text": "look.",
+          "startMs": 679960,
+          "endMs": 680460
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s28-3",
+      "slideId": "s28",
+      "lang": "ko",
+      "startMs": 680960,
+      "endMs": 687220,
+      "words": [
+        {
+          "text": "뜻은,",
+          "startMs": 680960,
+          "endMs": 681760
+        },
+        {
+          "text": "너",
+          "startMs": 681920,
+          "endMs": 682080
+        },
+        {
+          "text": "뭐뭐",
+          "startMs": 682160,
+          "endMs": 682480
+        },
+        {
+          "text": "해",
+          "startMs": 682520,
+          "endMs": 682560
+        },
+        {
+          "text": "보여.",
+          "startMs": 682640,
+          "endMs": 683520
+        },
+        {
+          "text": "빈칸에는",
+          "startMs": 683680,
+          "endMs": 684320
+        },
+        {
+          "text": "형용사를",
+          "startMs": 684400,
+          "endMs": 684880
+        },
+        {
+          "text": "넣어요.",
+          "startMs": 684960,
+          "endMs": 685760
+        },
+        {
+          "text": "서술",
+          "startMs": 685840,
+          "endMs": 686080
+        },
+        {
+          "text": "공식",
+          "startMs": 686160,
+          "endMs": 686480
+        },
+        {
+          "text": "그대로죠?",
+          "startMs": 686560,
+          "endMs": 687220
+        }
+      ]
+    },
+    {
+      "id": "s28-4",
+      "slideId": "s28",
+      "lang": "en",
+      "startMs": 687720,
+      "endMs": 688950,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 687720,
+          "endMs": 687960
+        },
+        {
+          "text": "look",
+          "startMs": 688080,
+          "endMs": 688200
+        },
+        {
+          "text": "tired.",
+          "startMs": 688240,
+          "endMs": 688950
+        }
+      ]
+    },
+    {
+      "id": "s28-5",
+      "slideId": "s28",
+      "lang": "ko",
+      "startMs": 689450,
+      "endMs": 690920,
+      "words": [
+        {
+          "text": "너",
+          "startMs": 689450,
+          "endMs": 689770
+        },
+        {
+          "text": "피곤해",
+          "startMs": 690010,
+          "endMs": 690410
+        },
+        {
+          "text": "보여.",
+          "startMs": 690490,
+          "endMs": 690920
+        }
+      ]
+    },
+    {
+      "id": "s28-6",
+      "slideId": "s28",
+      "lang": "en",
+      "startMs": 691420,
+      "endMs": 692970,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 691420,
+          "endMs": 691630
+        },
+        {
+          "text": "look",
+          "startMs": 691750,
+          "endMs": 691870
+        },
+        {
+          "text": "great",
+          "startMs": 691950,
+          "endMs": 692270
+        },
+        {
+          "text": "today!",
+          "startMs": 692350,
+          "endMs": 692970
+        }
+      ]
+    },
+    {
+      "id": "s28-7",
+      "slideId": "s28",
+      "lang": "ko",
+      "startMs": 693470,
+      "endMs": 697560,
+      "words": [
+        {
+          "text": "오늘",
+          "startMs": 693470,
+          "endMs": 693950
+        },
+        {
+          "text": "멋져",
+          "startMs": 694070,
+          "endMs": 694270
+        },
+        {
+          "text": "보인다!",
+          "startMs": 694350,
+          "endMs": 695390
+        },
+        {
+          "text": "칭찬할",
+          "startMs": 695470,
+          "endMs": 695870
+        },
+        {
+          "text": "때도",
+          "startMs": 695990,
+          "endMs": 696350
+        },
+        {
+          "text": "정말",
+          "startMs": 696510,
+          "endMs": 696750
+        },
+        {
+          "text": "많이",
+          "startMs": 696830,
+          "endMs": 697070
+        },
+        {
+          "text": "써요.",
+          "startMs": 697150,
+          "endMs": 697560
+        }
+      ]
+    },
+    {
+      "id": "s29-1",
+      "slideId": "s29",
+      "lang": "ko",
+      "startMs": 698360,
+      "endMs": 702640,
+      "words": [
+        {
+          "text": "학교에서",
+          "startMs": 698360,
+          "endMs": 699070
+        },
+        {
+          "text": "아침에",
+          "startMs": 699150,
+          "endMs": 699630
+        },
+        {
+          "text": "친구를",
+          "startMs": 699710,
+          "endMs": 700030
+        },
+        {
+          "text": "만난",
+          "startMs": 700110,
+          "endMs": 700350
+        },
+        {
+          "text": "상황이에요.",
+          "startMs": 700430,
+          "endMs": 701630
+        },
+        {
+          "text": "잘",
+          "startMs": 701710,
+          "endMs": 701870
+        },
+        {
+          "text": "들어",
+          "startMs": 701950,
+          "endMs": 702070
+        },
+        {
+          "text": "보세요.",
+          "startMs": 702110,
+          "endMs": 702640
+        }
+      ]
+    },
+    {
+      "id": "s29-2",
+      "slideId": "s29",
+      "lang": "en",
+      "startMs": 703140,
+      "endMs": 705830,
+      "words": [
+        {
+          "text": "Hey,",
+          "startMs": 703140,
+          "endMs": 703780
+        },
+        {
+          "text": "you",
+          "startMs": 703860,
+          "endMs": 703940
+        },
+        {
+          "text": "look",
+          "startMs": 704060,
+          "endMs": 704180
+        },
+        {
+          "text": "tired.",
+          "startMs": 704220,
+          "endMs": 704980
+        },
+        {
+          "text": "Are",
+          "startMs": 705060,
+          "endMs": 705140
+        },
+        {
+          "text": "you",
+          "startMs": 705220,
+          "endMs": 705300
+        },
+        {
+          "text": "okay?",
+          "startMs": 705500,
+          "endMs": 705830
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s29-3",
+      "slideId": "s29",
+      "lang": "en",
+      "startMs": 706130,
+      "endMs": 708740,
+      "words": [
+        {
+          "text": "I",
+          "startMs": 706130,
+          "endMs": 706290
+        },
+        {
+          "text": "stayed",
+          "startMs": 706370,
+          "endMs": 706530
+        },
+        {
+          "text": "up",
+          "startMs": 706610,
+          "endMs": 706770
+        },
+        {
+          "text": "late",
+          "startMs": 706850,
+          "endMs": 707170
+        },
+        {
+          "text": "studying",
+          "startMs": 707330,
+          "endMs": 707810
+        },
+        {
+          "text": "for",
+          "startMs": 707890,
+          "endMs": 707970
+        },
+        {
+          "text": "the",
+          "startMs": 708010,
+          "endMs": 708050
+        },
+        {
+          "text": "test.",
+          "startMs": 708130,
+          "endMs": 708740
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s29-4",
+      "slideId": "s29",
+      "lang": "en",
+      "startMs": 709040,
+      "endMs": 711500,
+      "words": [
+        {
+          "text": "Oh",
+          "startMs": 709040,
+          "endMs": 709280
+        },
+        {
+          "text": "no.",
+          "startMs": 709440,
+          "endMs": 709920
+        },
+        {
+          "text": "When",
+          "startMs": 710400,
+          "endMs": 710560
+        },
+        {
+          "text": "is",
+          "startMs": 710640,
+          "endMs": 710720
+        },
+        {
+          "text": "the",
+          "startMs": 710760,
+          "endMs": 710800
+        },
+        {
+          "text": "test?",
+          "startMs": 710880,
+          "endMs": 711500
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s29-5",
+      "slideId": "s29",
+      "lang": "en",
+      "startMs": 711800,
+      "endMs": 714700,
+      "words": [
+        {
+          "text": "It's",
+          "startMs": 711800,
+          "endMs": 712000
+        },
+        {
+          "text": "tomorrow.",
+          "startMs": 712040,
+          "endMs": 712840
+        },
+        {
+          "text": "I'm",
+          "startMs": 713240,
+          "endMs": 713400
+        },
+        {
+          "text": "so",
+          "startMs": 713640,
+          "endMs": 713880
+        },
+        {
+          "text": "nervous.",
+          "startMs": 713960,
+          "endMs": 714700
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s29-6",
+      "slideId": "s29",
+      "lang": "ko",
+      "startMs": 715200,
+      "endMs": 723900,
+      "words": [
+        {
+          "text": "친구",
+          "startMs": 715200,
+          "endMs": 715520
+        },
+        {
+          "text": "얼굴을",
+          "startMs": 715600,
+          "endMs": 715920
+        },
+        {
+          "text": "보자마자",
+          "startMs": 716000,
+          "endMs": 716800
+        },
+        {
+          "text": "오늘의",
+          "startMs": 716880,
+          "endMs": 717200
+        },
+        {
+          "text": "패턴으로",
+          "startMs": 717280,
+          "endMs": 717680
+        },
+        {
+          "text": "말을",
+          "startMs": 717760,
+          "endMs": 717920
+        },
+        {
+          "text": "걸었죠?",
+          "startMs": 718000,
+          "endMs": 719040
+        },
+        {
+          "text": "마지막",
+          "startMs": 719120,
+          "endMs": 719520
+        },
+        {
+          "text": "줄의,",
+          "startMs": 719600,
+          "endMs": 720320
+        },
+        {
+          "text": "떨려,",
+          "startMs": 720480,
+          "endMs": 721280
+        },
+        {
+          "text": "도",
+          "startMs": 721360,
+          "endMs": 721600
+        },
+        {
+          "text": "비동사",
+          "startMs": 721680,
+          "endMs": 722160
+        },
+        {
+          "text": "뒤에",
+          "startMs": 722240,
+          "endMs": 722720
+        },
+        {
+          "text": "온",
+          "startMs": 722800,
+          "endMs": 723040
+        },
+        {
+          "text": "형용사예요.",
+          "startMs": 723120,
+          "endMs": 723900
+        }
+      ]
+    },
+    {
+      "id": "s30-1",
+      "slideId": "s30",
+      "lang": "ko",
+      "startMs": 724700,
+      "endMs": 728520,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 724700,
+          "endMs": 725160
+        },
+        {
+          "text": "따라",
+          "startMs": 725240,
+          "endMs": 725360
+        },
+        {
+          "text": "해",
+          "startMs": 725400,
+          "endMs": 725480
+        },
+        {
+          "text": "볼까요?",
+          "startMs": 725560,
+          "endMs": 726520
+        },
+        {
+          "text": "먼저",
+          "startMs": 726600,
+          "endMs": 727160
+        },
+        {
+          "text": "천천히",
+          "startMs": 727240,
+          "endMs": 727720
+        },
+        {
+          "text": "들어",
+          "startMs": 727800,
+          "endMs": 727960
+        },
+        {
+          "text": "보세요.",
+          "startMs": 728040,
+          "endMs": 728520
+        }
+      ]
+    },
+    {
+      "id": "s30-2",
+      "slideId": "s30",
+      "lang": "en",
+      "startMs": 729020,
+      "endMs": 730400,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 729020,
+          "endMs": 729252
+        },
+        {
+          "text": "look",
+          "startMs": 729394,
+          "endMs": 729535
+        },
+        {
+          "text": "tired.",
+          "startMs": 729629,
+          "endMs": 730400
+        }
+      ],
+      "type": "repeat",
+      "speed": 0.85,
+      "pauseEndMs": 733470
+    },
+    {
+      "id": "s30-3",
+      "slideId": "s30",
+      "lang": "ko",
+      "startMs": 733970,
+      "endMs": 736060,
+      "words": [
+        {
+          "text": "이번엔",
+          "startMs": 733970,
+          "endMs": 734610
+        },
+        {
+          "text": "자연스러운",
+          "startMs": 734690,
+          "endMs": 735250
+        },
+        {
+          "text": "속도예요.",
+          "startMs": 735330,
+          "endMs": 736060
+        }
+      ]
+    },
+    {
+      "id": "s30-4",
+      "slideId": "s30",
+      "lang": "en",
+      "startMs": 736560,
+      "endMs": 737750,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 736560,
+          "endMs": 736690
+        },
+        {
+          "text": "look",
+          "startMs": 736770,
+          "endMs": 736930
+        },
+        {
+          "text": "tired.",
+          "startMs": 737010,
+          "endMs": 737750
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 740535
+    },
+    {
+      "id": "s30-5",
+      "slideId": "s30",
+      "lang": "ko",
+      "startMs": 741035,
+      "endMs": 742045,
+      "words": [
+        {
+          "text": "잘했어요!",
+          "startMs": 741035,
+          "endMs": 742045
+        }
+      ]
+    },
+    {
+      "id": "s31-1",
+      "slideId": "s31",
+      "lang": "ko",
+      "startMs": 742845,
+      "endMs": 745885,
+      "words": [
+        {
+          "text": "두",
+          "startMs": 742845,
+          "endMs": 742995
+        },
+        {
+          "text": "번째",
+          "startMs": 743075,
+          "endMs": 743315
+        },
+        {
+          "text": "패턴은",
+          "startMs": 743395,
+          "endMs": 744115
+        },
+        {
+          "text": "헤어질",
+          "startMs": 744195,
+          "endMs": 744675
+        },
+        {
+          "text": "때",
+          "startMs": 744715,
+          "endMs": 744755
+        },
+        {
+          "text": "하는",
+          "startMs": 744835,
+          "endMs": 745075
+        },
+        {
+          "text": "인사예요.",
+          "startMs": 745195,
+          "endMs": 745885
+        }
+      ]
+    },
+    {
+      "id": "s31-2",
+      "slideId": "s31",
+      "lang": "en",
+      "startMs": 746385,
+      "endMs": 747075,
+      "words": [
+        {
+          "text": "Have",
+          "startMs": 746385,
+          "endMs": 746685
+        },
+        {
+          "text": "a!",
+          "startMs": 746765,
+          "endMs": 747075
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s31-3",
+      "slideId": "s31",
+      "lang": "ko",
+      "startMs": 747575,
+      "endMs": 756545,
+      "words": [
+        {
+          "text": "뜻은,",
+          "startMs": 747575,
+          "endMs": 748375
+        },
+        {
+          "text": "뭐뭐",
+          "startMs": 748455,
+          "endMs": 748855
+        },
+        {
+          "text": "보내세요.",
+          "startMs": 748935,
+          "endMs": 749975
+        },
+        {
+          "text": "빈칸에는",
+          "startMs": 750135,
+          "endMs": 750855
+        },
+        {
+          "text": "형용사와",
+          "startMs": 750935,
+          "endMs": 751575
+        },
+        {
+          "text": "명사를",
+          "startMs": 751735,
+          "endMs": 752055
+        },
+        {
+          "text": "넣어요.",
+          "startMs": 752135,
+          "endMs": 753015
+        },
+        {
+          "text": "관사,",
+          "startMs": 753175,
+          "endMs": 753815
+        },
+        {
+          "text": "형용사,",
+          "startMs": 753895,
+          "endMs": 754615
+        },
+        {
+          "text": "명사.",
+          "startMs": 754695,
+          "endMs": 755495
+        },
+        {
+          "text": "꾸밈",
+          "startMs": 755575,
+          "endMs": 755815
+        },
+        {
+          "text": "공식이죠?",
+          "startMs": 755895,
+          "endMs": 756545
+        }
+      ]
+    },
+    {
+      "id": "s31-4",
+      "slideId": "s31",
+      "lang": "en",
+      "startMs": 757045,
+      "endMs": 758095,
+      "words": [
+        {
+          "text": "Have",
+          "startMs": 757045,
+          "endMs": 757235
+        },
+        {
+          "text": "a",
+          "startMs": 757262,
+          "endMs": 757288
+        },
+        {
+          "text": "nice",
+          "startMs": 757315,
+          "endMs": 757555
+        },
+        {
+          "text": "day!",
+          "startMs": 757635,
+          "endMs": 758095
+        }
+      ]
+    },
+    {
+      "id": "s31-5",
+      "slideId": "s31",
+      "lang": "ko",
+      "startMs": 758595,
+      "endMs": 759885,
+      "words": [
+        {
+          "text": "좋은",
+          "startMs": 758595,
+          "endMs": 758895
+        },
+        {
+          "text": "하루",
+          "startMs": 758935,
+          "endMs": 759055
+        },
+        {
+          "text": "보내세요!",
+          "startMs": 759135,
+          "endMs": 759885
+        }
+      ]
+    },
+    {
+      "id": "s31-6",
+      "slideId": "s31",
+      "lang": "en",
+      "startMs": 760385,
+      "endMs": 761775,
+      "words": [
+        {
+          "text": "Have",
+          "startMs": 760385,
+          "endMs": 760605
+        },
+        {
+          "text": "a",
+          "startMs": 760658,
+          "endMs": 760712
+        },
+        {
+          "text": "great",
+          "startMs": 760765,
+          "endMs": 761005
+        },
+        {
+          "text": "weekend!",
+          "startMs": 761085,
+          "endMs": 761775
+        }
+      ]
+    },
+    {
+      "id": "s31-7",
+      "slideId": "s31",
+      "lang": "ko",
+      "startMs": 762275,
+      "endMs": 766455,
+      "words": [
+        {
+          "text": "즐거운",
+          "startMs": 762275,
+          "endMs": 762665
+        },
+        {
+          "text": "주말",
+          "startMs": 762745,
+          "endMs": 762985
+        },
+        {
+          "text": "보내!",
+          "startMs": 763065,
+          "endMs": 763865
+        },
+        {
+          "text": "금요일에",
+          "startMs": 763945,
+          "endMs": 764345
+        },
+        {
+          "text": "헤어질",
+          "startMs": 764425,
+          "endMs": 764825
+        },
+        {
+          "text": "때",
+          "startMs": 764905,
+          "endMs": 765225
+        },
+        {
+          "text": "딱",
+          "startMs": 765345,
+          "endMs": 765465
+        },
+        {
+          "text": "좋은",
+          "startMs": 765585,
+          "endMs": 765745
+        },
+        {
+          "text": "인사예요.",
+          "startMs": 765785,
+          "endMs": 766455
+        }
+      ]
+    },
+    {
+      "id": "s32-1",
+      "slideId": "s32",
+      "lang": "ko",
+      "startMs": 767255,
+      "endMs": 770035,
+      "words": [
+        {
+          "text": "카페에서",
+          "startMs": 767255,
+          "endMs": 767965
+        },
+        {
+          "text": "주문한",
+          "startMs": 768045,
+          "endMs": 768365
+        },
+        {
+          "text": "음료를",
+          "startMs": 768445,
+          "endMs": 768845
+        },
+        {
+          "text": "받는",
+          "startMs": 768925,
+          "endMs": 769165
+        },
+        {
+          "text": "상황이에요.",
+          "startMs": 769245,
+          "endMs": 770035
+        }
+      ]
+    },
+    {
+      "id": "s32-2",
+      "slideId": "s32",
+      "lang": "en",
+      "startMs": 770535,
+      "endMs": 771825,
+      "words": [
+        {
+          "text": "Here's",
+          "startMs": 770535,
+          "endMs": 770835
+        },
+        {
+          "text": "your",
+          "startMs": 770915,
+          "endMs": 770995
+        },
+        {
+          "text": "iced",
+          "startMs": 771115,
+          "endMs": 771235
+        },
+        {
+          "text": "latte.",
+          "startMs": 771315,
+          "endMs": 771825
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s32-3",
+      "slideId": "s32",
+      "lang": "en",
+      "startMs": 772125,
+      "endMs": 773675,
+      "words": [
+        {
+          "text": "Thank",
+          "startMs": 772125,
+          "endMs": 772335
+        },
+        {
+          "text": "you",
+          "startMs": 772415,
+          "endMs": 772495
+        },
+        {
+          "text": "so",
+          "startMs": 772735,
+          "endMs": 772895
+        },
+        {
+          "text": "much!",
+          "startMs": 773055,
+          "endMs": 773675
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s32-4",
+      "slideId": "s32",
+      "lang": "en",
+      "startMs": 773975,
+      "endMs": 775845,
+      "words": [
+        {
+          "text": "No",
+          "startMs": 773975,
+          "endMs": 774125
+        },
+        {
+          "text": "problem.",
+          "startMs": 774205,
+          "endMs": 774765
+        },
+        {
+          "text": "Have",
+          "startMs": 774925,
+          "endMs": 775085
+        },
+        {
+          "text": "a",
+          "startMs": 775125,
+          "endMs": 775165
+        },
+        {
+          "text": "nice",
+          "startMs": 775285,
+          "endMs": 775405
+        },
+        {
+          "text": "day!",
+          "startMs": 775565,
+          "endMs": 775845
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s32-5",
+      "slideId": "s32",
+      "lang": "en",
+      "startMs": 776145,
+      "endMs": 777555,
+      "words": [
+        {
+          "text": "Thanks,",
+          "startMs": 776145,
+          "endMs": 776835
+        },
+        {
+          "text": "you",
+          "startMs": 776915,
+          "endMs": 776995
+        },
+        {
+          "text": "too!",
+          "startMs": 777075,
+          "endMs": 777555
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s32-6",
+      "slideId": "s32",
+      "lang": "ko",
+      "startMs": 778055,
+      "endMs": 783245,
+      "words": [
+        {
+          "text": "이",
+          "startMs": 778055,
+          "endMs": 778215
+        },
+        {
+          "text": "인사를",
+          "startMs": 778335,
+          "endMs": 778695
+        },
+        {
+          "text": "들으면",
+          "startMs": 778775,
+          "endMs": 779255
+        },
+        {
+          "text": "마지막",
+          "startMs": 779335,
+          "endMs": 779735
+        },
+        {
+          "text": "줄처럼,",
+          "startMs": 779855,
+          "endMs": 780775
+        },
+        {
+          "text": "당신도요,",
+          "startMs": 780855,
+          "endMs": 781975
+        },
+        {
+          "text": "라고",
+          "startMs": 782055,
+          "endMs": 782375
+        },
+        {
+          "text": "답하면",
+          "startMs": 782455,
+          "endMs": 782855
+        },
+        {
+          "text": "돼요.",
+          "startMs": 782935,
+          "endMs": 783245
+        }
+      ]
+    },
+    {
+      "id": "s33-1",
+      "slideId": "s33",
+      "lang": "ko",
+      "startMs": 784045,
+      "endMs": 787395,
+      "words": [
+        {
+          "text": "따라",
+          "startMs": 784045,
+          "endMs": 784235
+        },
+        {
+          "text": "해",
+          "startMs": 784275,
+          "endMs": 784355
+        },
+        {
+          "text": "볼까요?",
+          "startMs": 784435,
+          "endMs": 785315
+        },
+        {
+          "text": "먼저",
+          "startMs": 785395,
+          "endMs": 786035
+        },
+        {
+          "text": "천천히",
+          "startMs": 786155,
+          "endMs": 786595
+        },
+        {
+          "text": "들어",
+          "startMs": 786675,
+          "endMs": 786795
+        },
+        {
+          "text": "보세요.",
+          "startMs": 786835,
+          "endMs": 787395
+        }
+      ]
+    },
+    {
+      "id": "s33-2",
+      "slideId": "s33",
+      "lang": "en",
+      "startMs": 787895,
+      "endMs": 789095,
+      "words": [
+        {
+          "text": "Have",
+          "startMs": 787895,
+          "endMs": 788107
+        },
+        {
+          "text": "a",
+          "startMs": 788154,
+          "endMs": 788201
+        },
+        {
+          "text": "nice",
+          "startMs": 788343,
+          "endMs": 788484
+        },
+        {
+          "text": "day!",
+          "startMs": 788578,
+          "endMs": 789095
+        }
+      ],
+      "type": "repeat",
+      "speed": 0.85,
+      "pauseEndMs": 791895
+    },
+    {
+      "id": "s33-3",
+      "slideId": "s33",
+      "lang": "ko",
+      "startMs": 792395,
+      "endMs": 794525,
+      "words": [
+        {
+          "text": "이번엔",
+          "startMs": 792395,
+          "endMs": 793035
+        },
+        {
+          "text": "자연스러운",
+          "startMs": 793115,
+          "endMs": 793755
+        },
+        {
+          "text": "속도예요.",
+          "startMs": 793835,
+          "endMs": 794525
+        }
+      ]
+    },
+    {
+      "id": "s33-4",
+      "slideId": "s33",
+      "lang": "en",
+      "startMs": 795025,
+      "endMs": 796085,
+      "words": [
+        {
+          "text": "Have",
+          "startMs": 795025,
+          "endMs": 795165
+        },
+        {
+          "text": "a",
+          "startMs": 795245,
+          "endMs": 795285
+        },
+        {
+          "text": "nice",
+          "startMs": 795325,
+          "endMs": 795565
+        },
+        {
+          "text": "day!",
+          "startMs": 795765,
+          "endMs": 796085
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 798675
+    },
+    {
+      "id": "s33-5",
+      "slideId": "s33",
+      "lang": "ko",
+      "startMs": 799175,
+      "endMs": 800175,
+      "words": [
+        {
+          "text": "잘했어요!",
+          "startMs": 799175,
+          "endMs": 800175
+        }
+      ]
+    },
+    {
+      "id": "s34-1",
+      "slideId": "s34",
+      "lang": "ko",
+      "startMs": 800975,
+      "endMs": 805345,
+      "words": [
+        {
+          "text": "세",
+          "startMs": 800975,
+          "endMs": 801135
+        },
+        {
+          "text": "번째",
+          "startMs": 801215,
+          "endMs": 801455
+        },
+        {
+          "text": "패턴은,",
+          "startMs": 801535,
+          "endMs": 802175
+        },
+        {
+          "text": "어땠어?",
+          "startMs": 802575,
+          "endMs": 803215
+        },
+        {
+          "text": "라는",
+          "startMs": 803615,
+          "endMs": 803855
+        },
+        {
+          "text": "질문에",
+          "startMs": 803935,
+          "endMs": 804335
+        },
+        {
+          "text": "답할",
+          "startMs": 804455,
+          "endMs": 804655
+        },
+        {
+          "text": "때",
+          "startMs": 804735,
+          "endMs": 804815
+        },
+        {
+          "text": "써요.",
+          "startMs": 804895,
+          "endMs": 805345
+        }
+      ]
+    },
+    {
+      "id": "s34-2",
+      "slideId": "s34",
+      "lang": "en",
+      "startMs": 805845,
+      "endMs": 807025,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 805845,
+          "endMs": 806015
+        },
+        {
+          "text": "was",
+          "startMs": 806135,
+          "endMs": 806255
+        },
+        {
+          "text": "really.",
+          "startMs": 806415,
+          "endMs": 807025
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s34-3",
+      "slideId": "s34",
+      "lang": "ko",
+      "startMs": 807525,
+      "endMs": 814675,
+      "words": [
+        {
+          "text": "뜻은,",
+          "startMs": 807525,
+          "endMs": 808395
+        },
+        {
+          "text": "정말",
+          "startMs": 808555,
+          "endMs": 808875
+        },
+        {
+          "text": "뭐뭐",
+          "startMs": 808955,
+          "endMs": 809115
+        },
+        {
+          "text": "했어.",
+          "startMs": 809195,
+          "endMs": 810155
+        },
+        {
+          "text": "비동사의",
+          "startMs": 810235,
+          "endMs": 810795
+        },
+        {
+          "text": "과거형",
+          "startMs": 810875,
+          "endMs": 811275
+        },
+        {
+          "text": "뒤에",
+          "startMs": 811355,
+          "endMs": 811755
+        },
+        {
+          "text": "형용사가",
+          "startMs": 811915,
+          "endMs": 812315
+        },
+        {
+          "text": "왔어요.",
+          "startMs": 812435,
+          "endMs": 813195
+        },
+        {
+          "text": "이것도",
+          "startMs": 813275,
+          "endMs": 813835
+        },
+        {
+          "text": "서술이에요.",
+          "startMs": 813955,
+          "endMs": 814675
+        }
+      ]
+    },
+    {
+      "id": "s34-4",
+      "slideId": "s34",
+      "lang": "en",
+      "startMs": 815175,
+      "endMs": 816715,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 815175,
+          "endMs": 815315
+        },
+        {
+          "text": "was",
+          "startMs": 815435,
+          "endMs": 815555
+        },
+        {
+          "text": "really",
+          "startMs": 815715,
+          "endMs": 816035
+        },
+        {
+          "text": "good.",
+          "startMs": 816195,
+          "endMs": 816715
+        }
+      ]
+    },
+    {
+      "id": "s34-5",
+      "slideId": "s34",
+      "lang": "ko",
+      "startMs": 817215,
+      "endMs": 818385,
+      "words": [
+        {
+          "text": "정말",
+          "startMs": 817215,
+          "endMs": 817695
+        },
+        {
+          "text": "좋았어.",
+          "startMs": 817775,
+          "endMs": 818385
+        }
+      ]
+    },
+    {
+      "id": "s34-6",
+      "slideId": "s34",
+      "lang": "en",
+      "startMs": 818885,
+      "endMs": 820405,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 818885,
+          "endMs": 819035
+        },
+        {
+          "text": "was",
+          "startMs": 819155,
+          "endMs": 819275
+        },
+        {
+          "text": "really",
+          "startMs": 819435,
+          "endMs": 819835
+        },
+        {
+          "text": "fun.",
+          "startMs": 820035,
+          "endMs": 820405
+        }
+      ]
+    },
+    {
+      "id": "s34-7",
+      "slideId": "s34",
+      "lang": "ko",
+      "startMs": 820905,
+      "endMs": 825795,
+      "words": [
+        {
+          "text": "정말",
+          "startMs": 820905,
+          "endMs": 821385
+        },
+        {
+          "text": "재미있었어.",
+          "startMs": 821465,
+          "endMs": 822745
+        },
+        {
+          "text": "영화나",
+          "startMs": 822905,
+          "endMs": 823385
+        },
+        {
+          "text": "여행이",
+          "startMs": 823465,
+          "endMs": 823865
+        },
+        {
+          "text": "어땠는지",
+          "startMs": 824025,
+          "endMs": 824505
+        },
+        {
+          "text": "말할",
+          "startMs": 824585,
+          "endMs": 824825
+        },
+        {
+          "text": "때",
+          "startMs": 824905,
+          "endMs": 825145
+        },
+        {
+          "text": "써",
+          "startMs": 825185,
+          "endMs": 825225
+        },
+        {
+          "text": "보세요.",
+          "startMs": 825305,
+          "endMs": 825795
+        }
+      ]
+    },
+    {
+      "id": "s35-1",
+      "slideId": "s35",
+      "lang": "ko",
+      "startMs": 826595,
+      "endMs": 830245,
+      "words": [
+        {
+          "text": "월요일",
+          "startMs": 826595,
+          "endMs": 826995
+        },
+        {
+          "text": "아침,",
+          "startMs": 827115,
+          "endMs": 827875
+        },
+        {
+          "text": "직장",
+          "startMs": 827995,
+          "endMs": 828275
+        },
+        {
+          "text": "동료와",
+          "startMs": 828355,
+          "endMs": 828835
+        },
+        {
+          "text": "인사하는",
+          "startMs": 828915,
+          "endMs": 829475
+        },
+        {
+          "text": "상황이에요.",
+          "startMs": 829555,
+          "endMs": 830245
+        }
+      ]
+    },
+    {
+      "id": "s35-2",
+      "slideId": "s35",
+      "lang": "en",
+      "startMs": 830745,
+      "endMs": 832705,
+      "words": [
+        {
+          "text": "Good",
+          "startMs": 830745,
+          "endMs": 830895
+        },
+        {
+          "text": "morning!",
+          "startMs": 830975,
+          "endMs": 831455
+        },
+        {
+          "text": "How",
+          "startMs": 831775,
+          "endMs": 831855
+        },
+        {
+          "text": "was",
+          "startMs": 831935,
+          "endMs": 832015
+        },
+        {
+          "text": "your",
+          "startMs": 832055,
+          "endMs": 832095
+        },
+        {
+          "text": "weekend?",
+          "startMs": 832175,
+          "endMs": 832705
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s35-3",
+      "slideId": "s35",
+      "lang": "en",
+      "startMs": 833005,
+      "endMs": 835725,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 833005,
+          "endMs": 833155
+        },
+        {
+          "text": "was",
+          "startMs": 833275,
+          "endMs": 833395
+        },
+        {
+          "text": "really",
+          "startMs": 833555,
+          "endMs": 833955
+        },
+        {
+          "text": "good.",
+          "startMs": 834155,
+          "endMs": 834755
+        },
+        {
+          "text": "I",
+          "startMs": 834795,
+          "endMs": 834835
+        },
+        {
+          "text": "went",
+          "startMs": 834915,
+          "endMs": 835075
+        },
+        {
+          "text": "hiking.",
+          "startMs": 835155,
+          "endMs": 835725
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s35-4",
+      "slideId": "s35",
+      "lang": "en",
+      "startMs": 836025,
+      "endMs": 838025,
+      "words": [
+        {
+          "text": "Nice!",
+          "startMs": 836025,
+          "endMs": 836905
+        },
+        {
+          "text": "How",
+          "startMs": 836985,
+          "endMs": 837065
+        },
+        {
+          "text": "was",
+          "startMs": 837145,
+          "endMs": 837305
+        },
+        {
+          "text": "the",
+          "startMs": 837345,
+          "endMs": 837385
+        },
+        {
+          "text": "weather?",
+          "startMs": 837585,
+          "endMs": 838025
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s35-5",
+      "slideId": "s35",
+      "lang": "en",
+      "startMs": 838325,
+      "endMs": 839695,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 838325,
+          "endMs": 838505
+        },
+        {
+          "text": "was",
+          "startMs": 838665,
+          "endMs": 838825
+        },
+        {
+          "text": "perfect.",
+          "startMs": 839185,
+          "endMs": 839695
+        }
+      ],
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s35-6",
+      "slideId": "s35",
+      "lang": "ko",
+      "startMs": 840195,
+      "endMs": 847415,
+      "words": [
+        {
+          "text": "어땠냐는",
+          "startMs": 840195,
+          "endMs": 840905
+        },
+        {
+          "text": "질문에",
+          "startMs": 840985,
+          "endMs": 841625
+        },
+        {
+          "text": "형용사",
+          "startMs": 841705,
+          "endMs": 842105
+        },
+        {
+          "text": "하나로",
+          "startMs": 842185,
+          "endMs": 842585
+        },
+        {
+          "text": "간단하게",
+          "startMs": 842705,
+          "endMs": 843065
+        },
+        {
+          "text": "답했죠?",
+          "startMs": 843225,
+          "endMs": 844265
+        },
+        {
+          "text": "마지막",
+          "startMs": 844345,
+          "endMs": 844745
+        },
+        {
+          "text": "대답처럼",
+          "startMs": 844785,
+          "endMs": 845545
+        },
+        {
+          "text": "강조하는",
+          "startMs": 845625,
+          "endMs": 846105
+        },
+        {
+          "text": "말",
+          "startMs": 846185,
+          "endMs": 846265
+        },
+        {
+          "text": "없이",
+          "startMs": 846345,
+          "endMs": 846745
+        },
+        {
+          "text": "써도",
+          "startMs": 846825,
+          "endMs": 846985
+        },
+        {
+          "text": "돼요.",
+          "startMs": 847065,
+          "endMs": 847415
+        }
+      ]
+    },
+    {
+      "id": "s36-1",
+      "slideId": "s36",
+      "lang": "ko",
+      "startMs": 848215,
+      "endMs": 852365,
+      "words": [
+        {
+          "text": "마지막으로",
+          "startMs": 848215,
+          "endMs": 849015
+        },
+        {
+          "text": "따라",
+          "startMs": 849095,
+          "endMs": 849202
+        },
+        {
+          "text": "해",
+          "startMs": 849228,
+          "endMs": 849255
+        },
+        {
+          "text": "볼까요?",
+          "startMs": 849335,
+          "endMs": 850375
+        },
+        {
+          "text": "먼저",
+          "startMs": 850455,
+          "endMs": 851015
+        },
+        {
+          "text": "천천히",
+          "startMs": 851175,
+          "endMs": 851575
+        },
+        {
+          "text": "들어",
+          "startMs": 851655,
+          "endMs": 851815
+        },
+        {
+          "text": "보세요.",
+          "startMs": 851895,
+          "endMs": 852365
+        }
+      ]
+    },
+    {
+      "id": "s36-2",
+      "slideId": "s36",
+      "lang": "en",
+      "startMs": 852865,
+      "endMs": 854645,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 852865,
+          "endMs": 853053
+        },
+        {
+          "text": "was",
+          "startMs": 853194,
+          "endMs": 853336
+        },
+        {
+          "text": "really",
+          "startMs": 853524,
+          "endMs": 853900
+        },
+        {
+          "text": "good.",
+          "startMs": 853994,
+          "endMs": 854645
+        }
+      ],
+      "type": "repeat",
+      "speed": 0.85,
+      "pauseEndMs": 858315
+    },
+    {
+      "id": "s36-3",
+      "slideId": "s36",
+      "lang": "ko",
+      "startMs": 858815,
+      "endMs": 860965,
+      "words": [
+        {
+          "text": "이번엔",
+          "startMs": 858815,
+          "endMs": 859535
+        },
+        {
+          "text": "자연스러운",
+          "startMs": 859615,
+          "endMs": 860175
+        },
+        {
+          "text": "속도예요.",
+          "startMs": 860255,
+          "endMs": 860965
+        }
+      ]
+    },
+    {
+      "id": "s36-4",
+      "slideId": "s36",
+      "lang": "en",
+      "startMs": 861465,
+      "endMs": 863035,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 861465,
+          "endMs": 861585
+        },
+        {
+          "text": "was",
+          "startMs": 861665,
+          "endMs": 861825
+        },
+        {
+          "text": "really",
+          "startMs": 861985,
+          "endMs": 862385
+        },
+        {
+          "text": "good.",
+          "startMs": 862465,
+          "endMs": 863035
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 866390
+    },
+    {
+      "id": "s36-5",
+      "slideId": "s36",
+      "lang": "ko",
+      "startMs": 866890,
+      "endMs": 867890,
+      "words": [
+        {
+          "text": "잘했어요!",
+          "startMs": 866890,
+          "endMs": 867890
+        }
+      ]
+    },
+    {
+      "id": "s37-1",
+      "slideId": "s37",
+      "lang": "ko",
+      "startMs": 868690,
+      "endMs": 872410,
+      "words": [
+        {
+          "text": "오늘",
+          "startMs": 868690,
+          "endMs": 869010
+        },
+        {
+          "text": "배운",
+          "startMs": 869090,
+          "endMs": 869250
+        },
+        {
+          "text": "회화",
+          "startMs": 869330,
+          "endMs": 869570
+        },
+        {
+          "text": "패턴",
+          "startMs": 869650,
+          "endMs": 869970
+        },
+        {
+          "text": "세",
+          "startMs": 870050,
+          "endMs": 870210
+        },
+        {
+          "text": "개,",
+          "startMs": 870290,
+          "endMs": 870770
+        },
+        {
+          "text": "다시",
+          "startMs": 870930,
+          "endMs": 871090
+        },
+        {
+          "text": "한번",
+          "startMs": 871170,
+          "endMs": 871490
+        },
+        {
+          "text": "떠올려",
+          "startMs": 871570,
+          "endMs": 871810
+        },
+        {
+          "text": "볼까요?",
+          "startMs": 871890,
+          "endMs": 872410
+        }
+      ]
+    },
+    {
+      "id": "s37-2",
+      "slideId": "s37",
+      "lang": "en",
+      "startMs": 872910,
+      "endMs": 874090,
+      "words": [
+        {
+          "text": "You",
+          "startMs": 872910,
+          "endMs": 873050
+        },
+        {
+          "text": "look",
+          "startMs": 873130,
+          "endMs": 873290
+        },
+        {
+          "text": "tired.",
+          "startMs": 873370,
+          "endMs": 874090
+        }
+      ]
+    },
+    {
+      "id": "s37-3",
+      "slideId": "s37",
+      "lang": "en",
+      "startMs": 874390,
+      "endMs": 875470,
+      "words": [
+        {
+          "text": "Have",
+          "startMs": 874390,
+          "endMs": 874540
+        },
+        {
+          "text": "a",
+          "startMs": 874620,
+          "endMs": 874660
+        },
+        {
+          "text": "nice",
+          "startMs": 874700,
+          "endMs": 874940
+        },
+        {
+          "text": "day!",
+          "startMs": 875140,
+          "endMs": 875470
+        }
+      ]
+    },
+    {
+      "id": "s37-4",
+      "slideId": "s37",
+      "lang": "en",
+      "startMs": 875770,
+      "endMs": 877150,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 875770,
+          "endMs": 875850
+        },
+        {
+          "text": "was",
+          "startMs": 875930,
+          "endMs": 876170
+        },
+        {
+          "text": "really",
+          "startMs": 876250,
+          "endMs": 876570
+        },
+        {
+          "text": "good.",
+          "startMs": 876650,
+          "endMs": 877150
+        }
+      ]
+    },
+    {
+      "id": "s37-5",
+      "slideId": "s37",
+      "lang": "ko",
+      "startMs": 877650,
+      "endMs": 888660,
+      "words": [
+        {
+          "text": "명사",
+          "startMs": 877650,
+          "endMs": 877970
+        },
+        {
+          "text": "앞에서는",
+          "startMs": 878050,
+          "endMs": 878663
+        },
+        {
+          "text": "관사,",
+          "startMs": 878850,
+          "endMs": 879490
+        },
+        {
+          "text": "형용사,",
+          "startMs": 879650,
+          "endMs": 880370
+        },
+        {
+          "text": "명사",
+          "startMs": 880530,
+          "endMs": 880850
+        },
+        {
+          "text": "순서로.",
+          "startMs": 880930,
+          "endMs": 881890
+        },
+        {
+          "text": "비동사",
+          "startMs": 881970,
+          "endMs": 882370
+        },
+        {
+          "text": "뒤에서는",
+          "startMs": 882450,
+          "endMs": 883170
+        },
+        {
+          "text": "관사",
+          "startMs": 883410,
+          "endMs": 883650
+        },
+        {
+          "text": "없이",
+          "startMs": 883930,
+          "endMs": 884210
+        },
+        {
+          "text": "형용사만.",
+          "startMs": 884290,
+          "endMs": 885410
+        },
+        {
+          "text": "오늘",
+          "startMs": 885490,
+          "endMs": 885650
+        },
+        {
+          "text": "배운",
+          "startMs": 885730,
+          "endMs": 885970
+        },
+        {
+          "text": "그대로죠?",
+          "startMs": 886050,
+          "endMs": 887010
+        },
+        {
+          "text": "꼭",
+          "startMs": 887090,
+          "endMs": 887410
+        },
+        {
+          "text": "소리",
+          "startMs": 887490,
+          "endMs": 887650
+        },
+        {
+          "text": "내서",
+          "startMs": 887730,
+          "endMs": 887970
+        },
+        {
+          "text": "써",
+          "startMs": 888010,
+          "endMs": 888050
+        },
+        {
+          "text": "보세요.",
+          "startMs": 888130,
+          "endMs": 888660
+        }
+      ]
+    },
+    {
+      "id": "s37-6",
+      "slideId": "s37",
+      "lang": "ko",
+      "startMs": 888960,
+      "endMs": 900130,
+      "words": [
+        {
+          "text": "다음",
+          "startMs": 888960,
+          "endMs": 889280
+        },
+        {
+          "text": "강의에서는",
+          "startMs": 889360,
+          "endMs": 890160
+        },
+        {
+          "text": "형용사가",
+          "startMs": 890320,
+          "endMs": 891040
+        },
+        {
+          "text": "명사",
+          "startMs": 891280,
+          "endMs": 891520
+        },
+        {
+          "text": "뒤로",
+          "startMs": 891680,
+          "endMs": 891920
+        },
+        {
+          "text": "가는",
+          "startMs": 892000,
+          "endMs": 892320
+        },
+        {
+          "text": "특별한",
+          "startMs": 892480,
+          "endMs": 892800
+        },
+        {
+          "text": "경우를",
+          "startMs": 892960,
+          "endMs": 893200
+        },
+        {
+          "text": "배워요.",
+          "startMs": 893360,
+          "endMs": 894560
+        },
+        {
+          "text": "뭔가",
+          "startMs": 894640,
+          "endMs": 895200
+        },
+        {
+          "text": "차가운",
+          "startMs": 895360,
+          "endMs": 895760
+        },
+        {
+          "text": "것,",
+          "startMs": 895920,
+          "endMs": 896480
+        },
+        {
+          "text": "을",
+          "startMs": 896880,
+          "endMs": 896960
+        },
+        {
+          "text": "영어로",
+          "startMs": 897040,
+          "endMs": 897360
+        },
+        {
+          "text": "어떻게",
+          "startMs": 897520,
+          "endMs": 897840
+        },
+        {
+          "text": "말할까요?",
+          "startMs": 897920,
+          "endMs": 899040
+        },
+        {
+          "text": "미리",
+          "startMs": 899120,
+          "endMs": 899280
+        },
+        {
+          "text": "생각해",
+          "startMs": 899360,
+          "endMs": 899680
+        },
+        {
+          "text": "보세요.",
+          "startMs": 899760,
+          "endMs": 900130
+        }
+      ]
+    },
+    {
+      "id": "s37-7",
+      "slideId": "s37",
+      "lang": "ko",
+      "startMs": 900430,
+      "endMs": 906260,
+      "words": [
+        {
+          "text": "오늘도",
+          "startMs": 900430,
+          "endMs": 900990
+        },
+        {
+          "text": "정말",
+          "startMs": 901150,
+          "endMs": 901470
+        },
+        {
+          "text": "수고했어요.",
+          "startMs": 901550,
+          "endMs": 902830
+        },
+        {
+          "text": "구독과",
+          "startMs": 902910,
+          "endMs": 903390
+        },
+        {
+          "text": "좋아요",
+          "startMs": 903470,
+          "endMs": 903790
+        },
+        {
+          "text": "부탁드리고,",
+          "startMs": 903870,
+          "endMs": 904910
+        },
+        {
+          "text": "다음",
+          "startMs": 904990,
+          "endMs": 905230
+        },
+        {
+          "text": "강의에서",
+          "startMs": 905310,
+          "endMs": 905630
+        },
+        {
+          "text": "만나요!",
+          "startMs": 905790,
+          "endMs": 906260
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "startMs": 0,
+      "endMs": 11860
+    },
+    {
+      "id": "s2",
+      "startMs": 11860,
+      "endMs": 53890
+    },
+    {
+      "id": "s3",
+      "startMs": 53890,
+      "endMs": 74590
+    },
+    {
+      "id": "s4",
+      "startMs": 74590,
+      "endMs": 114770
+    },
+    {
+      "id": "s5",
+      "startMs": 114770,
+      "endMs": 145730
+    },
+    {
+      "id": "s6",
+      "startMs": 145730,
+      "endMs": 186160
+    },
+    {
+      "id": "s7",
+      "startMs": 186160,
+      "endMs": 222640
+    },
+    {
+      "id": "s8",
+      "startMs": 222640,
+      "endMs": 245070
+    },
+    {
+      "id": "s9",
+      "startMs": 245070,
+      "endMs": 287350
+    },
+    {
+      "id": "s10",
+      "startMs": 287350,
+      "endMs": 315760
+    },
+    {
+      "id": "s11",
+      "startMs": 315760,
+      "endMs": 344830
+    },
+    {
+      "id": "s12",
+      "startMs": 344830,
+      "endMs": 371620
+    },
+    {
+      "id": "s13",
+      "startMs": 371620,
+      "endMs": 389800
+    },
+    {
+      "id": "s14",
+      "startMs": 389800,
+      "endMs": 402990
+    },
+    {
+      "id": "s15",
+      "startMs": 402990,
+      "endMs": 416370
+    },
+    {
+      "id": "s16",
+      "startMs": 416370,
+      "endMs": 430490
+    },
+    {
+      "id": "s17",
+      "startMs": 430490,
+      "endMs": 445870
+    },
+    {
+      "id": "s18",
+      "startMs": 445870,
+      "endMs": 460770
+    },
+    {
+      "id": "s19",
+      "startMs": 460770,
+      "endMs": 473360
+    },
+    {
+      "id": "s20",
+      "startMs": 473360,
+      "endMs": 483200
+    },
+    {
+      "id": "s21",
+      "startMs": 483200,
+      "endMs": 504800
+    },
+    {
+      "id": "s22",
+      "startMs": 504800,
+      "endMs": 527280
+    },
+    {
+      "id": "s23",
+      "startMs": 527280,
+      "endMs": 547580
+    },
+    {
+      "id": "s24",
+      "startMs": 547580,
+      "endMs": 581720
+    },
+    {
+      "id": "s25",
+      "startMs": 581720,
+      "endMs": 612680
+    },
+    {
+      "id": "s26",
+      "startMs": 612680,
+      "endMs": 642360
+    },
+    {
+      "id": "s27",
+      "startMs": 642360,
+      "endMs": 670190
+    },
+    {
+      "id": "s28",
+      "startMs": 670190,
+      "endMs": 697960
+    },
+    {
+      "id": "s29",
+      "startMs": 697960,
+      "endMs": 724300
+    },
+    {
+      "id": "s30",
+      "startMs": 724300,
+      "endMs": 742445
+    },
+    {
+      "id": "s31",
+      "startMs": 742445,
+      "endMs": 766855
+    },
+    {
+      "id": "s32",
+      "startMs": 766855,
+      "endMs": 783645
+    },
+    {
+      "id": "s33",
+      "startMs": 783645,
+      "endMs": 800575
+    },
+    {
+      "id": "s34",
+      "startMs": 800575,
+      "endMs": 826195
+    },
+    {
+      "id": "s35",
+      "startMs": 826195,
+      "endMs": 847815
+    },
+    {
+      "id": "s36",
+      "startMs": 847815,
+      "endMs": 868290
+    },
+    {
+      "id": "s37",
+      "startMs": 868290,
+      "endMs": 908060
+    }
+  ],
+  "measured": true,
+  "audioFile": "narration.wav",
+  "loudnessLufs": -16.19,
+  "provider": "elevenlabs/eleven_v4"
+}

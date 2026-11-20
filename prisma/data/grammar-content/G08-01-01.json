@@ -1,0 +1,617 @@
+{
+  "code": "G08-01-01",
+  "summary": "형용사는 명사가 어떤지(크기·색깔·성격·기분·상태) 알려 주는 말이에요. 쓰임은 두 가지예요. 꾸밈은 명사 바로 앞에서 명사를 꾸미고, '관사 + 형용사 + 명사' 순서로 써요. 서술은 be동사나 look·feel·sound 뒤에서 주어를 설명하고, 뒤에 명사가 없으면 a/an을 쓰지 않아요. 형용사에는 -s를 붙이지 않고, asleep·alone·afraid·alive는 서술로만 써요.",
+  "rules": [
+    {
+      "text": "형용사는 명사가 어떤지 알려 주는 말이에요. 크기, 색깔, 성격, 기분, 상태를 나타내요.",
+      "formula": "a dog → a big dog, a cute dog"
+    },
+    {
+      "text": "형용사가 하는 일은 두 가지예요. 명사 앞에서 꾸미거나(꾸밈), 동사 뒤에서 주어를 설명해요(서술).",
+      "formula": "a big dog / The dog is big."
+    },
+    {
+      "text": "꾸밈: 형용사를 명사 바로 앞에 써요. 우리말과 순서가 같아요.",
+      "formula": "형용사 + 명사: new phone (새 휴대폰)"
+    },
+    {
+      "text": "a/an, the, my 같은 말은 형용사보다 앞에 와요.",
+      "formula": "a/an/the + 형용사 + 명사: a new phone"
+    },
+    {
+      "text": "a를 쓸지 an을 쓸지는 명사가 아니라 바로 뒤에 오는 단어의 첫소리로 정해요.",
+      "formula": "a car → an old car / an apple → a red apple"
+    },
+    {
+      "text": "셀 수 없는 명사나 복수 명사 앞에서는 a/an 없이 형용사 + 명사만 써요.",
+      "formula": "long hair / new shoes"
+    },
+    {
+      "text": "서술: be동사 뒤에서 주어가 어떤지 설명해요. 뒤에 명사가 없으면 a/an을 쓰지 않아요.",
+      "formula": "주어 + be동사 + 형용사: He is kind."
+    },
+    {
+      "text": "우리말과 달리 영어 형용사는 혼자서 문장을 끝낼 수 없어요. be동사 같은 동사가 앞에 있어야 해요.",
+      "formula": "I'm happy. (I happy. ❌)"
+    },
+    {
+      "text": "look, feel, sound 뒤에서 주어를 설명할 때도 부사가 아니라 형용사를 써요.",
+      "formula": "주어 + look/feel/sound + 형용사: You look tired."
+    },
+    {
+      "text": "형용사는 모양이 변하지 않아요. 명사가 복수여도 -s를 붙이지 않아요.",
+      "formula": "big dogs (bigs dogs ❌)"
+    },
+    {
+      "text": "asleep, alone, afraid, alive는 서술로만 써요. 명사 앞에는 쓰지 못해요.",
+      "formula": "The baby is asleep. / a sleeping baby (an asleep baby ❌)"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I need a new phone.",
+      "ko": "나 새 휴대폰이 필요해. (꾸밈: a + 형용사 + 명사)",
+      "highlight": "new"
+    },
+    {
+      "en": "It's a beautiful day.",
+      "ko": "날씨가 정말 좋네요. (꾸밈)",
+      "highlight": "beautiful"
+    },
+    {
+      "en": "She has long hair.",
+      "ko": "그 애는 머리가 길어. (꾸밈: 셀 수 없는 명사라 a 없음)",
+      "highlight": "long"
+    },
+    {
+      "en": "I love your new shoes.",
+      "ko": "네 새 신발 정말 예쁘다. (꾸밈: 복수여도 형용사는 그대로)",
+      "highlight": "new"
+    },
+    {
+      "en": "Is there an easy way?",
+      "ko": "쉬운 방법이 있어? (꾸밈: easy가 모음 소리라 an)",
+      "highlight": "an easy"
+    },
+    {
+      "en": "I'm so hungry.",
+      "ko": "나 너무 배고파. (서술: be동사 + 형용사)",
+      "highlight": "hungry"
+    },
+    {
+      "en": "This pizza is really good.",
+      "ko": "이 피자 진짜 맛있다. (서술)",
+      "highlight": "good"
+    },
+    {
+      "en": "My room isn't clean.",
+      "ko": "내 방은 깨끗하지 않아. (서술: 부정문)",
+      "highlight": "clean"
+    },
+    {
+      "en": "Are you okay?",
+      "ko": "너 괜찮아? (서술: 의문문)",
+      "highlight": "okay"
+    },
+    {
+      "en": "You look tired today.",
+      "ko": "너 오늘 피곤해 보인다. (서술: look + 형용사)",
+      "highlight": "tired"
+    },
+    {
+      "en": "The baby is asleep.",
+      "ko": "아기가 잠들었어. (서술로만 쓰는 형용사)",
+      "highlight": "asleep"
+    },
+    {
+      "en": "It was really fun.",
+      "ko": "정말 재미있었어. (서술: 과거)",
+      "highlight": "fun"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "He is a kind.",
+      "correct": "He is kind.",
+      "reason": "a는 명사 앞에 붙는 말이에요. 형용사 뒤에 명사가 없으면 a/an을 쓰지 않아요."
+    },
+    {
+      "wrong": "I happy today.",
+      "correct": "I'm happy today.",
+      "reason": "영어 형용사는 혼자서 문장을 끝낼 수 없어요. be동사와 함께 써요."
+    },
+    {
+      "wrong": "It's a interesting movie.",
+      "correct": "It's an interesting movie.",
+      "reason": "a/an은 바로 뒤 단어의 소리로 정해요. interesting이 모음 소리로 시작하니까 an이에요."
+    },
+    {
+      "wrong": "You look happily.",
+      "correct": "You look happy.",
+      "reason": "look 뒤에서 주어를 설명하는 자리예요. 부사가 아니라 형용사를 써요."
+    },
+    {
+      "wrong": "I saw two bigs dogs.",
+      "correct": "I saw two big dogs.",
+      "reason": "형용사에는 -s를 붙이지 않아요. 복수 표시는 명사에만 해요."
+    },
+    {
+      "wrong": "Look at the asleep baby.",
+      "correct": "Look at the sleeping baby.",
+      "reason": "asleep은 서술로만 쓰는 형용사예요. 명사 앞에서는 sleeping을 써요."
+    }
+  ],
+  "sourceScript": {
+    "title": "형용사의 쓰임(꾸밈·서술) — 강의 기준 원고",
+    "content": "[강의 범위]\n형용사의 뜻(명사가 어떤지 알려 주는 말), 꾸밈(명사 앞 · 관사 + 형용사 + 명사 · a/an은 바로 뒤 단어의 소리로 정함), 서술(be동사 뒤 · 뒤에 명사가 없으면 a/an 없음 · look, feel, sound 뒤에도 형용사), 형용사는 -s를 붙이지 않는다는 점, 서술로만 쓰는 형용사(asleep, alone, afraid, alive)를 익히는 입문 단원이다. 대상은 중학생~고등학생, 성인 초급. -thing·-body + 형용사(G08-01-02), 형용사의 어순(G08-01-03), 부사(G08-02), 감각동사 상세(taste, smell 등), 꾸밈으로만 쓰는 형용사(main, only), 비교급·최상급은 뒤 단원에서 다룬다.\n\n[도입]\nHe is a kind. 는 틀린 문장이다. a는 명사 앞에 붙는 말인데 kind는 형용사이고 뒤에 명사가 없다. He is kind. 가 맞다. 명사가 있으면 He is a kind boy. 처럼 a를 쓴다.\n\n[1. 왜 필요할까]\n- 명사만으로는 그 대상이 어떤지 알 수 없다. a dog → a big dog, a cute dog.\n- 형용사는 사람이나 물건의 크기, 색깔, 성격, 기분, 상태를 알려 주는 말이다.\n\n[2. 형용사가 하는 일 두 가지]\n- 꾸밈: 명사 바로 앞에서 명사를 꾸민다. a big dog\n- 서술: 동사 뒤에서 주어가 어떤지 설명한다. The dog is big.\n\n[3. 꾸밈]\n- 형용사 + 명사. 우리말과 순서가 같다. new phone(새 휴대폰).\n- a/an, the, my 같은 말은 형용사보다 앞에 온다. a new phone, my new phone.\n- a/an은 명사가 아니라 바로 뒤 단어의 첫소리로 정한다. a car → an old car, an apple → a red apple. 글자가 아니라 소리가 기준이다: an honest girl, a useful app.\n- 셀 수 없는 명사나 복수 명사 앞에서는 a/an 없이 쓴다. long hair, new shoes.\n\n[4. 서술]\n- 주어 + be동사 + 형용사. My phone is new.\n- 형용사 뒤에 명사가 없으면 a/an을 쓰지 않는다.\n- 우리말은 '행복해요'처럼 형용사만으로 문장이 끝나지만, 영어는 형용사 앞에 be동사 같은 동사가 있어야 한다. I'm happy. (I happy. 는 틀림)\n- look(보이다), feel(느끼다), sound(들리다) 뒤에서 주어를 설명할 때도 형용사를 쓴다. You look happy. 우리말로 '~하게'로 해석돼도 부사를 쓰지 않는다.\n\n[5. 형용사는 모양이 변하지 않는다]\n- 명사가 복수여도 형용사에 -s를 붙이지 않는다. big dogs (bigs dogs 는 틀림)\n- 주어가 누구든 모양이 같다. She is kind. They are kind.\n\n[6. 예외: 서술로만 쓰는 형용사]\n- asleep(잠든), alone(혼자인), afraid(무서워하는), alive(살아 있는)는 be동사 뒤 서술 자리에서만 쓴다.\n- The baby is asleep. 은 맞지만 an asleep baby 는 틀리다. 명사 앞에서는 a sleeping baby 를 쓴다.\n- 형용사가 명사 뒤에서 꾸미는 경우(something cold)는 다음 단원에서 다룬다.\n\n[흔한 실수]\n- I happy today. → I'm happy today. (형용사 앞에 be동사)\n- It's a interesting movie. → It's an interesting movie. (a/an은 바로 뒤 단어의 소리)\n- You look happily. → You look happy. (look 뒤는 형용사)\n\n[일상회화 패턴]\n- You look ~. (너 ~해 보여) — You look tired. / You look great today!\n- Have a ~! (~ 보내세요!) — Have a nice day! / Have a great weekend!\n- It was really ~. (정말 ~했어) — It was really good. / It was really fun.\n"
+  },
+  "lecture": {
+    "title": "형용사의 쓰임: 명사 앞 꾸밈과 be동사 뒤 서술 완벽 정리",
+    "youtube": "https://youtu.be/oycgXw7R9rY",
+    "durationSec": 908
+  },
+  "questions": [
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "He is ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "kind",
+          "a kind",
+          "kinds",
+          "kindness"
+        ],
+        "correct_answer": "A",
+        "explanation": "be동사 뒤에서 주어를 설명하는 자리예요. 뒤에 명사가 없으니 a 없이 형용사 kind만 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I have a ____ phone.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "newly",
+          "new",
+          "news",
+          "newness"
+        ],
+        "correct_answer": "B",
+        "explanation": "명사 phone을 앞에서 꾸미는 자리라서 형용사 new를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "It's ____ old car.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "a",
+          "two",
+          "an",
+          "many"
+        ],
+        "correct_answer": "C",
+        "explanation": "a/an은 바로 뒤 단어의 소리로 정해요. old가 모음 소리로 시작하니까 an이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "She is wearing ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "red a dress",
+          "a dress red",
+          "a reds dress",
+          "a red dress"
+        ],
+        "correct_answer": "D",
+        "explanation": "순서는 관사 + 형용사 + 명사예요. 형용사에는 -s를 붙이지 않아요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "You look ____ today.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "happy",
+          "happily",
+          "happiness",
+          "a happy"
+        ],
+        "correct_answer": "A",
+        "explanation": "look 뒤에서 주어가 어때 보이는지 설명하니까 부사가 아니라 형용사 happy를 써요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The baby is ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "an asleep",
+          "asleep",
+          "asleeps",
+          "sleep"
+        ],
+        "correct_answer": "B",
+        "explanation": "asleep은 be동사 뒤에서 주어를 설명하는 형용사예요. 뒤에 명사가 없으니 관사도 없어요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Look at the ____ baby.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "asleep",
+          "sleeps",
+          "sleeping",
+          "sleep"
+        ],
+        "correct_answer": "C",
+        "explanation": "asleep은 명사 앞에 쓰지 못해요. 명사 앞에서 꾸밀 때는 sleeping을 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "These are ____ shoes.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "news",
+          "a new",
+          "newly",
+          "new"
+        ],
+        "correct_answer": "D",
+        "explanation": "shoes가 복수라서 a를 쓰지 않고, 형용사에도 -s를 붙이지 않아요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "나 오늘 행복해.",
+        "question_text_ko": "다음 중 올바른 문장을 고르세요.",
+        "options": [
+          "I'm happy today.",
+          "I happy today.",
+          "I'm a happy today.",
+          "I happily today."
+        ],
+        "correct_answer": "A",
+        "explanation": "영어 형용사는 혼자서 문장을 끝낼 수 없어요. be동사와 함께 쓰고, 뒤에 명사가 없으니 a는 쓰지 않아요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "그건 재미있는 영화야.",
+        "question_text_ko": "다음 중 올바른 문장을 고르세요.",
+        "options": [
+          "It's a interesting movie.",
+          "It's an interesting movie.",
+          "It's interesting a movie.",
+          "It's an movie interesting."
+        ],
+        "correct_answer": "B",
+        "explanation": "관사 + 형용사 + 명사 순서예요. 바로 뒤의 interesting이 모음 소리로 시작하니까 an을 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "That sounds ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "greatly",
+          "a great",
+          "great",
+          "greats"
+        ],
+        "correct_answer": "C",
+        "explanation": "sound 뒤에서 주어가 어떻게 들리는지 설명하니까 형용사 great를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I feel ____ today.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "tiredly",
+          "a tired",
+          "tiredness",
+          "tired"
+        ],
+        "correct_answer": "D",
+        "explanation": "feel 뒤에서 주어의 상태를 설명하니까 형용사 tired를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "My brother is ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "tall",
+          "a tall",
+          "talls",
+          "tallness"
+        ],
+        "correct_answer": "A",
+        "explanation": "be동사 뒤에서 주어를 설명해요. 뒤에 명사가 없으니 a도, -s도 필요 없어요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "They are ____ students.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "smarts",
+          "smart",
+          "a smart",
+          "smartly"
+        ],
+        "correct_answer": "B",
+        "explanation": "students가 복수라서 a를 쓰지 않고, 형용사는 복수여도 모양이 그대로예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "He has ____ umbrella.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "a old",
+          "old an",
+          "an old",
+          "an olds"
+        ],
+        "correct_answer": "C",
+        "explanation": "관사 + 형용사 + 명사 순서예요. old가 모음 소리로 시작하니까 an이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "This pizza is really ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "goodness",
+          "a good",
+          "goods",
+          "good"
+        ],
+        "correct_answer": "D",
+        "explanation": "be동사 뒤에서 주어 This pizza를 설명하는 자리라서 형용사 good을 써요. really는 형용사를 강조해요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "형용사가 주어를 설명하는(서술) 문장을 고르세요.",
+        "options": [
+          "My room is clean.",
+          "I need a new phone.",
+          "It's a beautiful day.",
+          "She has long hair."
+        ],
+        "correct_answer": "A",
+        "explanation": "clean은 be동사 뒤에서 주어 My room을 설명해요. 나머지는 형용사가 명사 앞에서 꾸미고 있어요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "형용사가 명사를 앞에서 꾸미는 문장을 고르세요.",
+        "options": [
+          "You look tired.",
+          "I love your new shoes.",
+          "I'm so hungry.",
+          "The baby is asleep."
+        ],
+        "correct_answer": "B",
+        "explanation": "new가 바로 뒤의 명사 shoes를 꾸며요. 나머지는 형용사가 동사 뒤에서 주어를 설명해요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The ____ boy is my brother.",
+        "question_text_ko": "빈칸에 들어갈 수 없는 말을 고르세요.",
+        "options": [
+          "tall",
+          "kind",
+          "alone",
+          "young"
+        ],
+        "correct_answer": "C",
+        "explanation": "alone은 be동사 뒤 서술 자리에서만 쓰는 형용사라서 명사 앞에 올 수 없어요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "나는 큰 개 두 마리를 봤어.",
+        "question_text_ko": "다음 중 올바른 문장을 고르세요.",
+        "options": [
+          "I saw two bigs dogs.",
+          "I saw two dogs big.",
+          "I saw big two dogs.",
+          "I saw two big dogs."
+        ],
+        "correct_answer": "D",
+        "explanation": "형용사는 명사 바로 앞에 쓰고, 명사가 복수여도 형용사에는 -s를 붙이지 않아요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "She is ____ honest girl.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "an",
+          "a",
+          "very",
+          "two"
+        ],
+        "correct_answer": "A",
+        "explanation": "honest는 h를 소리 내지 않아서 모음 소리로 시작해요. 그래서 an을 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Have a ____ day!",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "nicely",
+          "nice",
+          "niceness",
+          "nices"
+        ],
+        "correct_answer": "B",
+        "explanation": "명사 day를 앞에서 꾸미는 자리라서 형용사 nice를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "A: How was the movie?  B: It was really ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "funs",
+          "a fun",
+          "fun",
+          "funnily"
+        ],
+        "correct_answer": "C",
+        "explanation": "be동사 과거형 was 뒤에서 주어 It을 설명하는 자리라서 형용사만 써요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I'm ____ of dogs.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "an afraid",
+          "afraids",
+          "afraidly",
+          "afraid"
+        ],
+        "correct_answer": "D",
+        "explanation": "afraid는 be동사 뒤에서 주어를 설명하는 형용사예요. 관사나 -s를 붙이지 않아요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "You look ____ today. (happy / happily)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "happy",
+        "explanation": "look 뒤에서 주어를 설명하니까 형용사 happy를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "It's ____ interesting book. (a / an)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "an",
+        "explanation": "바로 뒤의 interesting이 모음 소리로 시작하니까 an이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "They are very ____. (kind / kinds)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "kind",
+        "explanation": "주어가 복수여도 형용사에는 -s를 붙이지 않아요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "Look at the ____ baby. (asleep / sleeping)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "sleeping",
+        "explanation": "asleep은 명사 앞에 쓰지 못해요. 명사 앞에서는 sleeping을 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "That sounds ____. (great / greatly)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "great",
+        "explanation": "sound 뒤에서 주어를 설명하니까 형용사 great를 써요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "She is ____ honest person. (a / an)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "an",
+        "explanation": "honest는 h를 소리 내지 않아 모음 소리로 시작하니까 an이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "My sister is ____. (a tall / tall)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "tall",
+        "explanation": "뒤에 명사가 없으니 a 없이 형용사만 써요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "It's ____ useful app. (a / an)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "a",
+        "explanation": "useful은 글자는 u로 시작하지만 소리는 자음 소리 [j]로 시작해요. 그래서 a를 써요."
+      }
+    }
+  ]
+}

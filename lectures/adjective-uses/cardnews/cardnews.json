@@ -1,0 +1,112 @@
+{
+  "version": 1,
+  "slug": "adjective-uses",
+  "title": "형용사의 쓰임(꾸밈·서술)",
+  "cards": [
+    {
+      "type": "cover",
+      "topic": "형용사의 쓰임",
+      "hook": "He is a kind. 맞을까요?",
+      "label": "중학 영문법"
+    },
+    {
+      "type": "question",
+      "sentence": "He is a kind.",
+      "prompt": "이거 맞을까요?",
+      "hint": "kind 뒤에 명사가 없어요"
+    },
+    {
+      "type": "rule",
+      "heading": "형용사란?",
+      "lines": [
+        "**명사**가 어떤지 알려 주는 말",
+        "a dog → a **big** dog"
+      ],
+      "example": {
+        "en": "a cute dog",
+        "ko": "귀여운 강아지"
+      }
+    },
+    {
+      "type": "rule",
+      "heading": "명사 꾸미기",
+      "formula": [
+        "a/an/the",
+        "형용사",
+        "명사"
+      ],
+      "lines": [
+        "형용사는 명사 **앞**에 와요"
+      ],
+      "example": {
+        "en": "a new phone",
+        "ko": "새 휴대폰"
+      }
+    },
+    {
+      "type": "rule",
+      "heading": "주어 설명하기",
+      "formula": [
+        "주어",
+        "be동사",
+        "형용사"
+      ],
+      "lines": [
+        "뒤에 명사가 없으면 **a/an 없이**"
+      ],
+      "example": {
+        "en": "He is kind.",
+        "ko": "그는 친절해"
+      }
+    },
+    {
+      "type": "mistakes",
+      "heading": "흔한 실수 TOP 3",
+      "items": [
+        {
+          "wrong": "I happy today.",
+          "right": "I'm happy today."
+        },
+        {
+          "wrong": "It's a interesting movie.",
+          "right": "It's an interesting movie."
+        },
+        {
+          "wrong": "You look happily.",
+          "right": "You look happy."
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "question": "빈칸에 알맞은 말은?",
+      "sentence": "My brother is ___.",
+      "choices": [
+        "tall",
+        "a tall",
+        "talls"
+      ]
+    },
+    {
+      "type": "answer",
+      "answer": "tall",
+      "sentence": "My brother is tall.",
+      "explanation": "뒤에 명사가 없으면 a/an 없이 형용사만!"
+    },
+    {
+      "type": "pattern",
+      "pattern": "You look ~.",
+      "slot": "형용사",
+      "ko": "너 ~해 보여",
+      "example": {
+        "en": "You look tired.",
+        "ko": "너 피곤해 보여"
+      }
+    },
+    {
+      "type": "cta",
+      "lectureTitle": "형용사의 쓰임(꾸밈·서술)",
+      "message": "저장하고 복습하세요"
+    }
+  ]
+}
