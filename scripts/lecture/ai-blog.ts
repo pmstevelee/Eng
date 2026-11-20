@@ -5,7 +5,7 @@
 import { requestJson } from '@/lib/openai/grammar-point-draft'
 import { AI_CONTENT_MODEL } from '@/lib/openai/models'
 import type { LectureScript } from '../../src/lib/lecture-pipeline/types'
-import { WEBSITE } from '../../src/lib/lecture-pipeline/types'
+import { WEBSITE, FREE_SIGNUP } from '../../src/lib/lecture-pipeline/types'
 import {
   BLOG_LIMIT, blogPlainText, checkBlogPost, cleanTags, findCopiedSentences, parseBlogPost,
   type BlogKeywords, type KeywordCandidate,
@@ -86,7 +86,7 @@ blog-post.md 형식 (이 형식만 쓴다):
    ⑤ 일상회화 패턴 (강의의 패턴·대화를 짧게) — 강의에 패턴이 없으면 예문 더 보기
    ⑥ 퀴즈와 정리 (문제를 내고, 다음 문단에 정답과 이유 → 마무리)
 4. 유튜브 본편 위치 표시 [YOUTUBE: 본편 링크 | …]는 정확히 1번, 글 중간(공식이나 예문 설명 뒤)에 넣는다.
-5. 마무리(마지막 소제목 아래): 핵심 요약 2~3문장 → 댓글을 부르는 질문 1문장 → 마지막 줄은 위고업잉글리시 소개 한 줄 (예: "${WEBSITE.cta} ${WEBSITE.host}에서 레벨 테스트와 문법 강의를 만나 보세요.").
+5. 마무리(마지막 소제목 아래): 핵심 요약 2~3문장 → 댓글을 부르는 질문 1문장 → 위고업잉글리시 소개 한 줄 (예: "${WEBSITE.cta} ${WEBSITE.host}에서 레벨 테스트와 문법 강의를 만나 보세요.") → 마지막 줄은 무료 가입 안내 그대로: "${FREE_SIGNUP.oneLine}".
 
 분량: 본문(제목·이미지 표시 제외, 이미지 설명 포함) ${BLOG_LIMIT.bodyMin}~${BLOG_LIMIT.bodyMax}자, 목표 2,600자 안팎 (2,000자보다 짧으면 안 된다).
 키워드: 메인 키워드는 제목 포함 전체 ${BLOG_LIMIT.mainKeywordMin}~${BLOG_LIMIT.mainKeywordMax}번(목표 6번)만 쓴다. 서브 키워드는 각각 1~3번. 같은 말을 억지로 반복하지 않는다.

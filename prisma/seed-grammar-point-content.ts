@@ -258,7 +258,7 @@ async function main() {
           data: { status: 'PUBLISHED', publishedAt: new Date() },
         })
       }
-    })
+    }, { timeout: 60_000, maxWait: 10_000 })
 
     // 문제 뱅크 통계 캐시 — 바뀐 난이도만
     const difficulties = Array.from(new Set(newQuestions.map((q) => q.difficulty)))

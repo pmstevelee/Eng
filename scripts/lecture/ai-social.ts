@@ -7,7 +7,7 @@ import { AI_CONTENT_MODEL } from '@/lib/openai/models'
 import { buildShortsScript, SHORTS_LENGTH, type ShortsDraft } from '../../src/lib/lecture-pipeline/shorts'
 import type { PatternGroup } from '../../src/lib/lecture-pipeline/patterns'
 import { layoutTimeline } from '../../src/lib/lecture-pipeline/timing'
-import { parseLectureScript, WEBSITE, type LectureScript, type PatternExample, type RepeatData } from '../../src/lib/lecture-pipeline/types'
+import { parseLectureScript, WEBSITE, FREE_SIGNUP, type LectureScript, type PatternExample, type RepeatData } from '../../src/lib/lecture-pipeline/types'
 import {
   charCount, cleanHashtags, INSTAGRAM_LIMIT, parseCardNews, THREADS_LIMIT, type CardIssue, type CardNews,
 } from '../../src/lib/lecture-pipeline/cardnews'
@@ -142,6 +142,7 @@ export function buildShortsYoutubeMd(script: LectureScript, y: ShortsYoutube, n:
     y.description || `${lectureTitle}에서 배운 회화 패턴을 1분 안에 익혀요.`,
     '',
     `▶ ${WEBSITE.cta} ${WEBSITE.url}`,
+    FREE_SIGNUP.oneLine,
     '',
     tags.join(' '),
     '```',
@@ -171,8 +172,8 @@ const CARD_SYSTEM = `너는 "위고업잉글리시(WeGoUp English)" 인스타그
 10. {"type":"cta","lectureTitle": 본 강의 제목,"message":"저장하고 복습하세요"}
 
 캡션:
-- "instagram": {"body": 본문(1,000~1,800자. 첫 줄은 훅, 빈 줄로 단락 구분, 카드 핵심 요약 + 예문 + 저장·팔로우 유도 + 마무리 줄은 "더 자세한 설명은 위고업잉글리시에서! 👉 wegoupenglish.com"),"hashtags": [해시태그 22~25개, # 없이, 한국어·영어 섞어서]}
-- "threads": {"body": 대화체 짧은 글(200~380자, 친구에게 말하듯 "~죠?" "~더라고요", 마지막 질문 바로 앞 줄에 "더 자세한 설명은 위고업잉글리시에서! wegoupenglish.com" 한 줄, 마지막 문장은 반드시 질문으로 끝내 댓글 유도),"hashtags": [3~5개, # 없이]}
+- "instagram": {"body": 본문(1,000~1,800자. 첫 줄은 훅, 빈 줄로 단락 구분, 카드 핵심 요약 + 예문 + 저장·팔로우 유도 + 마무리 두 줄은 "더 자세한 설명은 위고업잉글리시에서! 👉 wegoupenglish.com" 다음 줄에 "${FREE_SIGNUP.oneLine}" 그대로),"hashtags": [해시태그 22~25개, # 없이, 한국어·영어 섞어서]}
+- "threads": {"body": 대화체 짧은 글(250~420자, 친구에게 말하듯 "~죠?" "~더라고요", 마지막 질문 바로 앞에 "더 자세한 설명은 위고업잉글리시에서! wegoupenglish.com" 한 줄과 "학생은 무료! 가입할 때 '초대 코드가 없어요'만 체크하면 돼요" 한 줄, 마지막 문장은 반드시 질문으로 끝내 댓글 유도),"hashtags": [3~5개, # 없이]}
 
 출력 JSON: { "cards": [...], "instagram": {...}, "threads": {...} }`
 

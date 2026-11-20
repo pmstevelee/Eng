@@ -4,6 +4,16 @@
 
 /** 위고업잉글리시 웹사이트 — 숏폼·카드뉴스·캡션·설명란의 마무리 안내 문구(cta)와 링크 */
 export const WEBSITE = { host: 'wegoupenglish.com', url: 'https://wegoupenglish.com', name: '위고업잉글리시 웹사이트', cta: '더 자세한 설명은 위고업잉글리시에서!' } as const
+/** 학생 무료 가입 안내 — 가입 화면 "초대 코드가 없어요" 체크 → 위고업잉글리시 초대 코드 사용 (src/app/(auth)/register/student) */
+export const FREE_SIGNUP = {
+  headline: '🎁 학생은 무료로 시작할 수 있어요 (AI 기능 제외)',
+  steps: [
+    '① wegoupenglish.com → 무료로 시작하기',
+    '② 학생 가입 화면에서 "초대 코드가 없어요" 체크',
+    '③ 위고업잉글리시 초대 코드 → "이 코드 사용" → 코드 확인',
+  ],
+  oneLine: '학생은 무료! 가입할 때 "초대 코드가 없어요"를 체크하면 위고업잉글리시 코드로 바로 시작해요 → wegoupenglish.com',
+} as const
 
 export type Lang = 'ko' | 'en'
 export type Emotion = '설명' | '강조' | '질문' | '칭찬'

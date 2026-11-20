@@ -10,7 +10,7 @@ import { prisma } from '@/lib/prisma/client'
 import { parseGrammarCommonErrors, parseGrammarExamples, parseGrammarRules } from '@/types/grammar'
 import { mapLimit } from './common'
 import type { PronunciationDict } from '../../src/lib/lecture-pipeline/normalize'
-import { formatIssues, LECTURE_SLIDE_TYPES, parseLectureScript, WEBSITE, type LectureScript, type ScriptIssue, type SlideType } from '../../src/lib/lecture-pipeline/types'
+import { formatIssues, LECTURE_SLIDE_TYPES, parseLectureScript, WEBSITE, FREE_SIGNUP, type LectureScript, type ScriptIssue, type SlideType } from '../../src/lib/lecture-pipeline/types'
 import { repairPatternSegments } from '../../src/lib/lecture-pipeline/patterns'
 import type { Chapter } from '../../src/lib/lecture-pipeline/timing'
 import { formatClock } from '../../src/lib/lecture-pipeline/timing'
@@ -493,6 +493,10 @@ export function buildYoutubeMd(script: LectureScript, meta: YoutubeMeta, chapter
     '',
     '위고업잉글리시(WeGoUp English) — 중학 영문법을 쉽고 정확하게',
     `🌐 ${WEBSITE.cta} ${WEBSITE.url}`,
+    '',
+    FREE_SIGNUP.headline,
+    ...FREE_SIGNUP.steps,
+    '',
     meta.tags.slice(0, 3).map((t) => `#${t.replace(/\s+/g, '')}`).join(' '),
     '```',
     '',
