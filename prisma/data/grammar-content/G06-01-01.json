@@ -1,0 +1,609 @@
+{
+  "code": "G06-01-01",
+  "summary": "능동태는 주어가 행동을 하는 문장, 수동태는 주어가 행동을 받는 문장이에요. 수동태는 be + p.p.(과거분사)로 만들고, be동사는 시제와 주어에 맞춰요(am/is/are, was/were). 누가 했는지는 by + 목적격으로 쓰는데, 모르거나 중요하지 않으면 by는 빼요. happen, arrive처럼 목적어가 없는 동사와 '가지다'라는 뜻의 have는 수동태로 쓰지 않아요.",
+  "rules": [
+    {
+      "text": "능동태는 주어가 행동을 직접 하는 문장이고, 수동태는 주어가 행동을 받는 문장이에요. 우리말로는 '~되다, ~당하다, ~받다'로 많이 옮겨요.",
+      "formula": "Tom cleaned the room. ↔ The room was cleaned by Tom."
+    },
+    {
+      "text": "수동태는 누가 했는지 모르거나 중요하지 않을 때, 행동을 받은 쪽이 이야기의 주인공일 때 써요.",
+      "formula": "My bike was stolen. (누가 훔쳤는지 모름)"
+    },
+    {
+      "text": "수동태 공식은 be동사 + 과거분사(p.p.)예요. 누가 했는지 말하고 싶을 때만 by를 붙여요.",
+      "formula": "주어 + be + p.p. (+ by + 목적격)"
+    },
+    {
+      "text": "be동사는 시제와 주어에 맞춰요. 현재는 am/is/are, 과거는 was/were예요. 과거분사는 현재든 과거든 같아요.",
+      "formula": "is cleaned / are cleaned / was cleaned / were cleaned"
+    },
+    {
+      "text": "과거분사는 규칙 동사면 -ed를 붙이고, 불규칙 동사는 따로 외워요. be 뒤에는 과거형이 아니라 과거분사가 와요.",
+      "formula": "clean → cleaned / write → written / break → broken / steal → stolen"
+    },
+    {
+      "text": "능동태를 수동태로 바꾸는 3단계: ① 목적어를 주어 자리로 ② 동사를 be + p.p.로 ③ 원래 주어를 by + 목적격으로.",
+      "formula": "She took these photos. → These photos were taken by her."
+    },
+    {
+      "text": "by 뒤에 대명사가 오면 목적격(me, you, him, her, it, us, them)을 써요.",
+      "formula": "by he ✗ → by him ⭕"
+    },
+    {
+      "text": "누가 했는지 모르거나, 중요하지 않거나, 말 안 해도 뻔하면 by + 행위자는 빼요. 실제 영어에서는 by 없는 수동태가 더 흔해요.",
+      "formula": "English is spoken in many countries."
+    },
+    {
+      "text": "happen, arrive, die처럼 목적어가 없는 동사는 수동태로 만들 수 없어요. 우리말로 '~되다'로 해석돼도 능동태로 써요.",
+      "formula": "The accident was happened. ✗ → The accident happened. ⭕"
+    },
+    {
+      "text": "'가지다'라는 뜻의 have는 목적어가 있어도 수동태로 쓰지 않아요.",
+      "formula": "A car is had by me. ✗ → I have a car. ⭕"
+    },
+    {
+      "text": "'태어나다'는 영어로 수동태 꼴 be born을 써요. 엄마가 나를 낳았으니 나는 행동을 받은 쪽이에요.",
+      "formula": "I born in Seoul. ✗ → I was born in Seoul. ⭕"
+    }
+  ],
+  "examples": [
+    {
+      "en": "My bike was stolen last night.",
+      "ko": "어젯밤에 내 자전거 도둑맞았어. (누가 훔쳤는지 몰라 by 없음)",
+      "highlight": "was stolen"
+    },
+    {
+      "en": "Our flight was delayed for two hours.",
+      "ko": "우리 비행기가 두 시간 지연됐어. (규칙 동사 delay → delayed)",
+      "highlight": "was delayed"
+    },
+    {
+      "en": "English is spoken in many countries.",
+      "ko": "영어는 많은 나라에서 쓰여요. (speak-spoke-spoken)",
+      "highlight": "is spoken"
+    },
+    {
+      "en": "This bread is baked fresh every morning.",
+      "ko": "이 빵은 매일 아침 갓 구워져요. (매일 반복 → 현재 수동태)",
+      "highlight": "is baked"
+    },
+    {
+      "en": "The game was canceled because of the rain.",
+      "ko": "비 때문에 경기가 취소됐어. (영국식 철자 cancelled)",
+      "highlight": "was canceled"
+    },
+    {
+      "en": "This song was written by my favorite singer.",
+      "ko": "이 노래는 내가 제일 좋아하는 가수가 썼어. (누가 했는지가 중요 → by)",
+      "highlight": "was written by"
+    },
+    {
+      "en": "We were invited to her wedding.",
+      "ko": "우리 그 친구 결혼식에 초대받았어. (주어 We → were)",
+      "highlight": "were invited"
+    },
+    {
+      "en": "Dinner is served at seven.",
+      "ko": "저녁 식사는 7시에 나와요. (안내 말, by 생략)",
+      "highlight": "is served"
+    },
+    {
+      "en": "This bridge was built in 1990.",
+      "ko": "이 다리는 1990년에 지어졌어요. (누가 지었는지 중요하지 않음)",
+      "highlight": "was built"
+    },
+    {
+      "en": "These photos were taken by her.",
+      "ko": "이 사진들은 그녀가 찍었어요. (by + 목적격 her)",
+      "highlight": "were taken by her"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I born in Seoul.",
+      "correct": "I was born in Seoul.",
+      "reason": "'태어나다'는 수동태 꼴 be born이라 be동사가 꼭 필요해요."
+    },
+    {
+      "wrong": "These cookies was made by my mom.",
+      "correct": "These cookies were made by my mom.",
+      "reason": "주어가 복수(cookies)라 be동사는 were를 써요."
+    },
+    {
+      "wrong": "The window was broke.",
+      "correct": "The window was broken.",
+      "reason": "broke는 과거형이에요. 수동태에서 be 뒤에는 과거분사 broken을 써요."
+    },
+    {
+      "wrong": "The accident was happened last night.",
+      "correct": "The accident happened last night.",
+      "reason": "happen은 목적어가 없는 동사라 수동태로 쓸 수 없어요."
+    },
+    {
+      "wrong": "The package was arrived this morning.",
+      "correct": "The package arrived this morning.",
+      "reason": "arrive도 목적어가 없는 동사라 수동태가 안 돼요."
+    },
+    {
+      "wrong": "This picture was painted by he.",
+      "correct": "This picture was painted by him.",
+      "reason": "by 뒤 대명사는 목적격(him)을 써요."
+    }
+  ],
+  "sourceScript": {
+    "title": "능동태와 수동태 — 강의 기준 원고",
+    "content": "[강의 범위]\n능동태와 수동태의 뜻, 수동태 만드는 법(be + p.p.), by + 행위자와 생략, 수동태가 안 되는 동사를 익히는 입문 단원이다. 대상은 중학생~고등학생, 성인 초급. 시제는 현재·과거 수동태만 다룬다. 진행·완료·조동사 수동태, 4·5형식 수동태, by 이외의 전치사(be interested in 등), get 수동태, 수동태 부정문·의문문은 뒤 단원에서 다룬다.\n\n[도입]\nI born in Seoul. 은 틀린 문장이다. born은 bear(낳다)의 과거분사이고, 나는 낳아진 쪽(행동을 받은 쪽)이므로 수동태 I was born in Seoul. 로 쓴다.\n\n[1. 왜 필요할까]\n- 누가 했는지 모르거나 중요하지 않을 때, 행동을 받은 쪽이 이야기의 주인공일 때 수동태를 쓴다. 예: My bike was stolen. (누가 훔쳤는지 모름)\n\n[2. 능동태와 수동태]\n- 능동태: 주어가 행동을 한다. 수동태: 주어가 행동을 받는다(~되다, ~당하다, ~받다). 같은 일을 말하지만 주인공만 다르다.\n\n[3. 바꾸는 3단계]\n- ① 목적어를 주어 자리로 ② 동사를 be + p.p.로(be는 시제·주어에 맞게) ③ 원래 주어를 by + 목적격으로.\n- Tom cleaned the room. → The room was cleaned by Tom.\n\n[4. 공식]\n- 현재: 주어 + am/is/are + p.p. — This room is cleaned every day.\n- 과거: 주어 + was/were + p.p. — This house was built in 1990.\n- 과거분사는 규칙 동사면 -ed, 불규칙 동사는 따로 외운다(make-made-made, write-wrote-written, steal-stole-stolen, speak-spoke-spoken, break-broke-broken).\n- by 뒤 대명사는 목적격: These photos were taken by her. (by she ✗)\n\n[5. by의 생략]\n- 누가 했는지 모를 때, 중요하지 않거나 뻔할 때 by + 행위자는 뺀다. 실제 영어에서는 by 없는 수동태가 더 흔하다. 예: English is spoken in many countries.\n\n[6. 수동태가 안 되는 동사]\n- 목적어가 없는 동사(happen, arrive, die 등)는 수동태로 만들 수 없다: The accident was happened. ✗ → The accident happened.\n- '가지다'라는 뜻의 have는 목적어가 있어도 수동태로 쓰지 않는다.\n\n[흔한 실수]\n- These cookies was made → were made (복수 주어)\n- The window was broke → was broken (be 뒤에는 과거분사)\n- The accident was happened → happened (목적어 없는 동사)\n\n[일상회화 패턴]\n- I was told ~. (~라고 들었어) — tell의 수동태. I was told it starts at four.\n- We're not allowed to ~. (규칙상 ~하면 안 돼) — allow의 수동태. We're not allowed to use our phones.\n- I'm supposed to ~. (~하기로 되어 있어) — suppose의 수동태 꼴이 굳어진 표현. I'm supposed to meet Jisu at six."
+  },
+  "questions": [
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "This room ____ every day.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "is cleaned",
+          "cleans",
+          "is cleaning",
+          "clean"
+        ],
+        "correct_answer": "A",
+        "explanation": "방은 청소를 받는 쪽이고 매일 반복되는 일이라 현재 수동태 is cleaned예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "My phone was ____ yesterday.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "stole",
+          "stolen",
+          "steal",
+          "steals"
+        ],
+        "correct_answer": "B",
+        "explanation": "was 뒤에는 과거분사가 와요. steal-stole-stolen이라 stolen이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "English ____ in many countries.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "speaks",
+          "is speaking",
+          "is spoken",
+          "spoke"
+        ],
+        "correct_answer": "C",
+        "explanation": "영어는 사람들이 '쓰는' 대상이라 수동태 is spoken이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "These cookies ____ by my mom.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "was made",
+          "made",
+          "were make",
+          "were made"
+        ],
+        "correct_answer": "D",
+        "explanation": "주어 cookies가 복수라 were, 그 뒤에 과거분사 made를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The game ____ because of the rain.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "was canceled",
+          "canceled",
+          "is canceling",
+          "was cancel"
+        ],
+        "correct_answer": "A",
+        "explanation": "경기는 취소를 당한 쪽이라 was + 과거분사 canceled를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I ____ in Seoul in 2010.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "born",
+          "was born",
+          "am born",
+          "was bear"
+        ],
+        "correct_answer": "B",
+        "explanation": "'태어났다'는 수동태 꼴 was born이에요. be동사가 꼭 필요해요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The package ____ this morning.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "was arrived",
+          "is arrived",
+          "arrived",
+          "were arrived"
+        ],
+        "correct_answer": "C",
+        "explanation": "arrive는 목적어가 없는 동사라 수동태가 안 돼요. 그냥 arrived예요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The accident ____ last night.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "was happened",
+          "is happened",
+          "were happened",
+          "happened"
+        ],
+        "correct_answer": "D",
+        "explanation": "happen은 목적어가 없는 동사라 수동태로 쓸 수 없어요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "This song was written by ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "her",
+          "she",
+          "hers",
+          "she's"
+        ],
+        "correct_answer": "A",
+        "explanation": "by 뒤 대명사는 목적격을 써요. she의 목적격은 her예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "These photos were taken by ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "they",
+          "them",
+          "their",
+          "theirs"
+        ],
+        "correct_answer": "B",
+        "explanation": "by 뒤에는 목적격 them을 써요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Tom cleaned the room. → The room ____ by Tom.",
+        "question_text_ko": "능동태 문장을 수동태로 바꿀 때 빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "cleaned",
+          "is cleaned",
+          "was cleaned",
+          "was clean"
+        ],
+        "correct_answer": "C",
+        "explanation": "원래 문장이 과거(cleaned)이고 주어 the room이 하나라 was cleaned예요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Many people love this song. → This song ____ by many people.",
+        "question_text_ko": "능동태 문장을 수동태로 바꿀 때 빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "was loved",
+          "loves",
+          "is love",
+          "is loved"
+        ],
+        "correct_answer": "D",
+        "explanation": "원래 문장이 현재(love)이고 주어 this song이 하나라 is loved예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "We ____ to her wedding.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "were invited",
+          "was invited",
+          "invited",
+          "are invite"
+        ],
+        "correct_answer": "A",
+        "explanation": "우리는 초대를 받은 쪽이고 주어 We가 복수라 were invited예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Dinner ____ at seven.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "serves",
+          "is served",
+          "is serve",
+          "serving"
+        ],
+        "correct_answer": "B",
+        "explanation": "저녁 식사는 차려지는 대상이라 is + 과거분사 served를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The window ____ by the strong wind.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "was broke",
+          "broken",
+          "was broken",
+          "was break"
+        ],
+        "correct_answer": "C",
+        "explanation": "be 뒤에는 과거분사가 와요. break-broke-broken이라 was broken이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Our flight ____ for two hours.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "delayed",
+          "was delay",
+          "is delaying",
+          "was delayed"
+        ],
+        "correct_answer": "D",
+        "explanation": "비행기는 지연을 당한 쪽이라 was + 과거분사 delayed를 써요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "수동태로 바꿀 수 없는 문장은?",
+        "question_text_ko": "수동태로 바꿀 수 없는 문장을 고르세요.",
+        "options": [
+          "My dog died last year.",
+          "Tom cleaned the room.",
+          "She wrote a letter.",
+          "They built this house."
+        ],
+        "correct_answer": "A",
+        "explanation": "die는 목적어가 없는 동사라 수동태로 바꿀 수 없어요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "어법상 틀린 문장은?",
+        "question_text_ko": "어법상 틀린 문장을 고르세요.",
+        "options": [
+          "The letter was written in English.",
+          "The letter was write in English.",
+          "This bread is baked every morning.",
+          "The windows were cleaned yesterday."
+        ],
+        "correct_answer": "B",
+        "explanation": "was 뒤에는 동사원형 write가 아니라 과거분사 written을 써야 해요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "어법상 틀린 문장은?",
+        "question_text_ko": "어법상 틀린 문장을 고르세요.",
+        "options": [
+          "The meeting started at three.",
+          "The door was opened by Mina.",
+          "The meeting was happened at three.",
+          "The cake was made by my dad."
+        ],
+        "correct_answer": "C",
+        "explanation": "happen은 목적어가 없는 동사라 was happened라고 쓸 수 없어요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "어법상 맞는 문장은?",
+        "question_text_ko": "어법상 맞는 문장을 고르세요.",
+        "options": [
+          "This house built in 1990.",
+          "This house was build in 1990.",
+          "This house were built in 1990.",
+          "This house was built in 1990."
+        ],
+        "correct_answer": "D",
+        "explanation": "주어 this house가 하나이고 과거라 was, 그 뒤에 과거분사 built를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The pictures ____ by my sister last week.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "were taken",
+          "was taken",
+          "took",
+          "are taken"
+        ],
+        "correct_answer": "A",
+        "explanation": "주어 pictures가 복수이고 last week라 과거, were taken이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Korean ____ in Korea.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "is speaking",
+          "is spoken",
+          "speaks",
+          "are spoken"
+        ],
+        "correct_answer": "B",
+        "explanation": "한국어는 쓰이는 대상이고 주어가 하나라 is spoken이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The rooms ____ every morning.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "is cleaned",
+          "cleans",
+          "are cleaned",
+          "are cleaning"
+        ],
+        "correct_answer": "C",
+        "explanation": "주어 rooms가 복수라 are, 그 뒤에 과거분사 cleaned를 써요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "자연스러운 문장은?",
+        "question_text_ko": "자연스러운 문장을 고르세요.",
+        "options": [
+          "A car is had by me.",
+          "A car has by me.",
+          "I am had a car.",
+          "I have a car."
+        ],
+        "correct_answer": "D",
+        "explanation": "'가지다'라는 뜻의 have는 수동태로 쓰지 않아요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "The window was ____. (break)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "broken",
+        "explanation": "be 뒤에는 과거분사가 와요. break-broke-broken."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "This book was ____ by a famous writer. (write)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "written",
+        "explanation": "수동태는 be + 과거분사. write-wrote-written."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "English is ____ all over the world. (speak)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "spoken",
+        "explanation": "수동태는 be + 과거분사. speak-spoke-spoken."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "The cake was ____ by my grandma. (make)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "made",
+        "explanation": "make의 과거분사는 made예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "My bike was ____ last night. (steal)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "stolen",
+        "explanation": "steal-stole-stolen. be 뒤에는 과거분사 stolen이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "The room is ____ every day. (clean)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "cleaned",
+        "explanation": "규칙 동사는 -ed를 붙여 과거분사를 만들어요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "The letters ____ sent yesterday. (be)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "were",
+        "explanation": "주어 letters가 복수이고 yesterday라 과거, were예요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "This picture ____ painted in 1900. (be)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "was",
+        "explanation": "주어 this picture가 하나이고 과거라 was예요."
+      }
+    }
+  ],
+  "lecture": {
+    "title": "능동태와 수동태 완전 정복: be + p.p. 공식과 헷갈리는 포인트 총정리",
+    "youtube": "https://youtu.be/gtjXisCcR4Y",
+    "durationSec": 894
+  }
+}

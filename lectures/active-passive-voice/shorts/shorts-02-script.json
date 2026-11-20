@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "slug": "active-passive-voice-shorts-02",
+  "title": "능동태와 수동태 숏폼 2 — We're not allowed to ~.",
+  "grammarPoint": {
+    "code": "G06-01-01",
+    "title": "능동태와 수동태"
+  },
+  "targetMinutes": 1,
+  "createdAt": "2026-11-11T18:57:12.473Z",
+  "format": "shorts",
+  "tempo": {
+    "koSpeedScale": 1.1,
+    "enSpeed": 1,
+    "gapScale": 0.6,
+    "leadInMs": 250,
+    "tailMs": 1200,
+    "repeatPause": {
+      "factor": 1.2,
+      "extraSec": 0
+    }
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "type": "hook",
+      "data": {
+        "question": "'~하면 안 돼' 영어로?",
+        "sub": "규칙 말할 때 쓰는 표현"
+      },
+      "chapter": "훅"
+    },
+    {
+      "id": "s2",
+      "type": "pattern",
+      "data": {
+        "pattern": "We're not allowed to ~.",
+        "ko": "~하면 안 돼 (규칙상)",
+        "slot": "동사원형"
+      },
+      "chapter": "패턴"
+    },
+    {
+      "id": "s3",
+      "type": "examples",
+      "data": {
+        "examples": [
+          {
+            "en": "We're not allowed to eat in the library.",
+            "ko": "도서관에선 음식 먹으면 안 돼"
+          },
+          {
+            "en": "You're not allowed to park here.",
+            "ko": "여기 주차하시면 안 돼요"
+          },
+          {
+            "en": "We're not allowed to use our phones.",
+            "ko": "휴대폰 쓰면 안 돼"
+          }
+        ]
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s4",
+      "type": "repeat",
+      "data": {
+        "sentence": "We're not allowed to use our phones.",
+        "ko": "휴대폰 쓰면 안 돼",
+        "stress": [
+          "not",
+          "allowed",
+          "phones"
+        ],
+        "links": [
+          {
+            "text": "allowed to",
+            "hint": "얼라우투"
+          }
+        ]
+      },
+      "chapter": "따라하기"
+    },
+    {
+      "id": "s5",
+      "type": "cta",
+      "data": {
+        "lectureTitle": "능동태와 수동태",
+        "message": "더 자세한 설명은 위고업잉글리시에서!"
+      },
+      "chapter": "위고업잉글리시 안내"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "여기서 먹으면 안 돼, 영어로 뭘까요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "오늘 배울 패턴이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "We're not allowed to ….",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "규칙 때문에 하면 안 되는 걸 말할 때 써요. 얼라우, 허락하다의 수동태라서 누가 금지했는지는 말 안 해도 돼요. 뒤에는 동사원형이 와요.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "예문 세 개, 바로 갈게요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "We're not allowed to eat in the library.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "도서관에선 음식 먹으면 안 돼.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "You're not allowed to park here.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "여기 주차하시면 안 돼요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "We're not allowed to use our phones.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "휴대폰 쓰면 안 돼.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이제 원어민 발음 듣고 따라 해 보세요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "We're not allowed to use our phones.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "규칙 말할 땐 이 패턴, 꼭 기억하세요! 더 자세한 설명은 위고업잉글리시에서!",
+      "emotion": "칭찬"
+    }
+  ]
+}

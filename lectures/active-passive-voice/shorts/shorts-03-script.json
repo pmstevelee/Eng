@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "slug": "active-passive-voice-shorts-03",
+  "title": "능동태와 수동태 숏폼 3 — I'm supposed to ~.",
+  "grammarPoint": {
+    "code": "G06-01-01",
+    "title": "능동태와 수동태"
+  },
+  "targetMinutes": 1,
+  "createdAt": "2026-11-11T18:57:21.397Z",
+  "format": "shorts",
+  "tempo": {
+    "koSpeedScale": 1.1,
+    "enSpeed": 1,
+    "gapScale": 0.6,
+    "leadInMs": 250,
+    "tailMs": 1200,
+    "repeatPause": {
+      "factor": 1.2,
+      "extraSec": 0
+    }
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "type": "hook",
+      "data": {
+        "question": "'~하기로 했어' 영어로?",
+        "sub": "3초 안에 떠올려 보세요"
+      },
+      "chapter": "훅"
+    },
+    {
+      "id": "s2",
+      "type": "pattern",
+      "data": {
+        "pattern": "I'm supposed to ~.",
+        "ko": "~하기로 되어 있어",
+        "slot": "동사원형"
+      },
+      "chapter": "패턴"
+    },
+    {
+      "id": "s3",
+      "type": "examples",
+      "data": {
+        "examples": [
+          {
+            "en": "I'm supposed to meet Jisu at six.",
+            "ko": "6시에 지수 만나기로 했어"
+          },
+          {
+            "en": "You're supposed to take off your shoes here.",
+            "ko": "여기서는 신발을 벗어야 해요"
+          },
+          {
+            "en": "He's supposed to call his mom tonight.",
+            "ko": "걔는 오늘 밤에 엄마한테 전화하기로 했어"
+          }
+        ]
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s4",
+      "type": "repeat",
+      "data": {
+        "sentence": "I'm supposed to meet Jisu at six.",
+        "ko": "6시에 지수 만나기로 했어",
+        "stress": [
+          "supposed",
+          "meet",
+          "six"
+        ],
+        "links": [
+          {
+            "text": "supposed to",
+            "hint": "서포스터"
+          }
+        ]
+      },
+      "chapter": "따라하기"
+    },
+    {
+      "id": "s5",
+      "type": "cta",
+      "data": {
+        "lectureTitle": "능동태와 수동태",
+        "message": "더 자세한 설명은 위고업잉글리시에서!"
+      },
+      "chapter": "위고업잉글리시 안내"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "친구 만나기로 했어, 영어로 뭘까요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "오늘 배울 패턴이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "I'm supposed to ….",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "약속이나 예정, 정해진 규칙을 말할 때 써요. 서포즈의 수동태 꼴이 굳어진 표현이에요. 뒤에는 동사원형이 와요.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "예문 세 개, 바로 갈게요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "I'm supposed to meet Jisu at six.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "여섯 시에 지수 만나기로 했어.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "You're supposed to take off your shoes here.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "여기서는 신발을 벗어야 해요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "He's supposed to call his mom tonight.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "걔는 오늘 밤에 엄마한테 전화하기로 했어.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이제 원어민 발음 듣고 따라 해 보세요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "I'm supposed to meet Jisu at six.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "약속 말할 땐 이 패턴, 꼭 기억하세요! 더 자세한 설명은 위고업잉글리시에서!",
+      "emotion": "칭찬"
+    }
+  ]
+}

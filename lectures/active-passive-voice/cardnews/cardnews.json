@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "slug": "active-passive-voice",
+  "title": "능동태와 수동태",
+  "cards": [
+    {
+      "type": "cover",
+      "topic": "능동태 vs 수동태",
+      "hook": "하는 쪽일까, 받는 쪽일까?",
+      "label": "중학 영문법"
+    },
+    {
+      "type": "question",
+      "sentence": "I born in Seoul.",
+      "prompt": "이거 맞을까요?",
+      "hint": "어디가 틀렸을까요?"
+    },
+    {
+      "type": "rule",
+      "heading": "능동태와 수동태",
+      "lines": [
+        "**능동태**: 주어가 행동을 해요.",
+        "**수동태**: 주어가 행동을 받아요."
+      ],
+      "example": {
+        "en": "My bike was stolen.",
+        "ko": "내 자전거 도둑맞았어"
+      }
+    },
+    {
+      "type": "rule",
+      "heading": "수동태 공식",
+      "formula": [
+        "be + p.p."
+      ],
+      "lines": [
+        "be동사는 시제·주어에 맞게 써요."
+      ],
+      "example": {
+        "en": "This room is cleaned every day.",
+        "ko": "이 방은 매일 청소돼요"
+      }
+    },
+    {
+      "type": "rule",
+      "heading": "by + 행위자",
+      "formula": [
+        "by + 목적격"
+      ],
+      "lines": [
+        "누가 했는지 중요할 때만 써요."
+      ],
+      "example": {
+        "en": "This song was written by her.",
+        "ko": "이 노래는 그녀가 썼어요"
+      }
+    },
+    {
+      "type": "mistakes",
+      "heading": "흔한 실수 TOP 3",
+      "items": [
+        {
+          "wrong": "cookies was made",
+          "right": "cookies were made"
+        },
+        {
+          "wrong": "was broke",
+          "right": "was broken"
+        },
+        {
+          "wrong": "was happened",
+          "right": "happened"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "question": "빈칸에 알맞은 말은?",
+      "sentence": "This room ___ every day.",
+      "choices": [
+        "is cleaned",
+        "cleans",
+        "is cleaning"
+      ]
+    },
+    {
+      "type": "answer",
+      "answer": "is cleaned",
+      "sentence": "This room is cleaned every day.",
+      "explanation": "수동태 공식: be + p.p. / 방이 청소를 받는 쪽이에요."
+    },
+    {
+      "type": "pattern",
+      "pattern": "I was told ~.",
+      "slot": "(that) 문장 / to + 동사원형",
+      "ko": "~라고 들었어",
+      "example": {
+        "en": "I was told it starts at four.",
+        "ko": "4시에 시작한다고 들었어"
+      }
+    },
+    {
+      "type": "cta",
+      "lectureTitle": "능동태와 수동태",
+      "message": "저장하고 복습하세요"
+    }
+  ]
+}

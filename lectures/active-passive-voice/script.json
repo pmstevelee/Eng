@@ -1,0 +1,2510 @@
+{
+  "version": 1,
+  "slug": "active-passive-voice",
+  "title": "능동태와 수동태",
+  "grammarPoint": {
+    "code": "G06-01-01",
+    "title": "능동태와 수동태"
+  },
+  "targetMinutes": 15,
+  "createdAt": "2026-11-11T15:47:14.000Z",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "title",
+      "data": {
+        "title": "능동태와 수동태",
+        "subtitle": "하는 쪽? 받는 쪽?"
+      },
+      "chapter": "오프닝"
+    },
+    {
+      "id": "s2",
+      "type": "compare",
+      "data": {
+        "heading": "나는 서울에서 태어났어",
+        "rows": [
+          {
+            "sentence": [
+              {
+                "text": "I",
+                "role": "subject"
+              },
+              {
+                "text": "born",
+                "role": "error",
+                "point": true
+              },
+              {
+                "text": "in Seoul."
+              }
+            ],
+            "correct": false,
+            "ko": "be동사가 빠졌어요"
+          },
+          {
+            "sentence": [
+              {
+                "text": "I",
+                "role": "subject"
+              },
+              {
+                "text": "was born",
+                "role": "verb",
+                "point": true
+              },
+              {
+                "text": "in Seoul."
+              }
+            ],
+            "correct": true,
+            "ko": "나는 서울에서 태어났어"
+          }
+        ]
+      },
+      "chapter": "오프닝"
+    },
+    {
+      "id": "s3",
+      "type": "goal",
+      "data": {
+        "goals": [
+          "능동태와 수동태의 차이 알기",
+          "수동태 공식 be + p.p. 쓰기",
+          "by를 쓸 때와 빼는 때 구분하기",
+          "수동태 회화 패턴 3개 말하기"
+        ]
+      },
+      "chapter": "학습목표"
+    },
+    {
+      "id": "s4",
+      "type": "concept",
+      "data": {
+        "heading": "왜 필요할까요?",
+        "lines": [
+          "**누가** 했는지 모르거나 중요하지 않을 때",
+          "**행동을 받은 쪽**이 이야기의 주인공일 때",
+          "내 자전거 **도둑맞았어** → My bike **was stolen**."
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s5",
+      "type": "concept",
+      "data": {
+        "heading": "능동태 vs 수동태",
+        "lines": [
+          "능동태: 주어가 행동을 **한다**",
+          "수동태: 주어가 행동을 **받는다** (~되다, ~당하다)",
+          "같은 일, **주인공**만 달라요"
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s6",
+      "type": "concept",
+      "data": {
+        "heading": "능동태 → 수동태 3단계",
+        "lines": [
+          "① 목적어를 **주어** 자리로",
+          "② 동사 → **be + p.p.** (be는 시제·주어에 맞게)",
+          "③ 원래 주어 → **by + 목적격** (by him, by them)"
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s7",
+      "type": "concept",
+      "data": {
+        "heading": "by는 자주 빠져요",
+        "lines": [
+          "누가 했는지 **모를 때**",
+          "누가 했는지 **중요하지 않거나 뻔할 때**",
+          "This bridge **was built** in 1990. (by 없음)"
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s8",
+      "type": "concept",
+      "data": {
+        "heading": "주의! 수동태가 안 되는 동사",
+        "lines": [
+          "목적어가 없는 동사: **happen, arrive, die**",
+          "was happened ❌ → **happened** ⭕",
+          "**have**(가지다)도 수동태로 안 써요"
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s9",
+      "type": "formula",
+      "data": {
+        "heading": "현재 수동태",
+        "blocks": [
+          {
+            "text": "주어",
+            "role": "subject",
+            "note": "행동을 받는 쪽"
+          },
+          {
+            "text": "am/is/are",
+            "role": "verb",
+            "note": "주어에 맞게"
+          },
+          {
+            "text": "p.p.",
+            "role": "verb",
+            "note": "과거분사"
+          },
+          {
+            "text": "(by + 목적격)",
+            "note": "필요할 때만"
+          }
+        ],
+        "example": [
+          {
+            "text": "This room",
+            "role": "subject"
+          },
+          {
+            "text": "is cleaned",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "every day."
+          }
+        ],
+        "exampleKo": "이 방은 매일 청소돼요"
+      },
+      "chapter": "문장 구조"
+    },
+    {
+      "id": "s10",
+      "type": "formula",
+      "data": {
+        "heading": "과거 수동태",
+        "blocks": [
+          {
+            "text": "주어",
+            "role": "subject",
+            "note": "행동을 받는 쪽"
+          },
+          {
+            "text": "was/were",
+            "role": "verb",
+            "note": "주어에 맞게"
+          },
+          {
+            "text": "p.p.",
+            "role": "verb",
+            "note": "과거분사"
+          },
+          {
+            "text": "(by + 목적격)",
+            "note": "필요할 때만"
+          }
+        ],
+        "example": [
+          {
+            "text": "This house",
+            "role": "subject"
+          },
+          {
+            "text": "was built",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "in 1990."
+          }
+        ],
+        "exampleKo": "이 집은 1990년에 지어졌어요"
+      },
+      "chapter": "문장 구조"
+    },
+    {
+      "id": "s11",
+      "type": "formula",
+      "data": {
+        "heading": "by + 행위자",
+        "blocks": [
+          {
+            "text": "주어",
+            "role": "subject"
+          },
+          {
+            "text": "be + p.p.",
+            "role": "verb"
+          },
+          {
+            "text": "by",
+            "note": "~에 의해"
+          },
+          {
+            "text": "목적격",
+            "role": "object",
+            "note": "me·him·her·us·them"
+          }
+        ],
+        "example": [
+          {
+            "text": "These photos",
+            "role": "subject"
+          },
+          {
+            "text": "were taken",
+            "role": "verb"
+          },
+          {
+            "text": "by her.",
+            "role": "object",
+            "point": true
+          }
+        ],
+        "exampleKo": "이 사진들은 그녀가 찍었어요"
+      },
+      "chapter": "문장 구조"
+    },
+    {
+      "id": "s12",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "My bike",
+            "role": "subject"
+          },
+          {
+            "text": "was stolen",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "last night."
+          }
+        ],
+        "ko": "어젯밤에 내 자전거 도둑맞았어",
+        "note": "과거 수동태 · 누가 훔쳤는지 몰라서 by 없음"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s13",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "Our flight",
+            "role": "subject"
+          },
+          {
+            "text": "was delayed",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "for two hours."
+          }
+        ],
+        "ko": "우리 비행기가 두 시간 지연됐어",
+        "note": "was + delayed · 규칙 동사는 -ed"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s14",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "English",
+            "role": "subject"
+          },
+          {
+            "text": "is spoken",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "in many countries."
+          }
+        ],
+        "ko": "영어는 많은 나라에서 쓰여요",
+        "note": "현재 수동태 · speak-spoke-spoken"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s15",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "This bread",
+            "role": "subject"
+          },
+          {
+            "text": "is baked",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "fresh every morning."
+          }
+        ],
+        "ko": "이 빵은 매일 아침 갓 구워져요",
+        "note": "현재 수동태 · 매일 반복되는 일"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s16",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "The game",
+            "role": "subject"
+          },
+          {
+            "text": "was canceled",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "because of the rain."
+          }
+        ],
+        "ko": "비 때문에 경기가 취소됐어",
+        "note": "was + canceled (영국식 cancelled)"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s17",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "This song",
+            "role": "subject"
+          },
+          {
+            "text": "was written",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "by my favorite singer.",
+            "role": "object"
+          }
+        ],
+        "ko": "이 노래는 내가 제일 좋아하는 가수가 썼어",
+        "note": "by + 행위자 · 누가 했는지가 중요할 때"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s18",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "We",
+            "role": "subject"
+          },
+          {
+            "text": "were invited",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "to her wedding."
+          }
+        ],
+        "ko": "우리 그 친구 결혼식에 초대받았어",
+        "note": "주어가 We(복수) → were"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s19",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "Dinner",
+            "role": "subject"
+          },
+          {
+            "text": "is served",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "at seven."
+          }
+        ],
+        "ko": "저녁 식사는 7시에 나와요",
+        "note": "호텔·캠프 안내 · by 생략"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s20",
+      "type": "mistake",
+      "data": {
+        "heading": "흔한 실수 ①",
+        "wrong": "These cookies was made by my mom.",
+        "right": [
+          {
+            "text": "These cookies",
+            "role": "subject"
+          },
+          {
+            "text": "were",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "made",
+            "role": "verb"
+          },
+          {
+            "text": "by my mom.",
+            "role": "object"
+          }
+        ],
+        "why": "주어가 복수 → were"
+      },
+      "chapter": "흔한 실수"
+    },
+    {
+      "id": "s21",
+      "type": "mistake",
+      "data": {
+        "heading": "흔한 실수 ②",
+        "wrong": "The window was broke.",
+        "right": [
+          {
+            "text": "The window",
+            "role": "subject"
+          },
+          {
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "text": "broken.",
+            "role": "verb",
+            "point": true
+          }
+        ],
+        "why": "be 뒤에는 과거형이 아니라 p.p."
+      },
+      "chapter": "흔한 실수"
+    },
+    {
+      "id": "s22",
+      "type": "mistake",
+      "data": {
+        "heading": "흔한 실수 ③",
+        "wrong": "The accident was happened last night.",
+        "right": [
+          {
+            "text": "The accident",
+            "role": "subject"
+          },
+          {
+            "text": "happened",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "last night."
+          }
+        ],
+        "why": "happen은 목적어가 없는 동사 → 수동태 ❌"
+      },
+      "chapter": "흔한 실수"
+    },
+    {
+      "id": "s23",
+      "type": "quiz",
+      "data": {
+        "question": "빈칸에 알맞은 말을 고르세요.",
+        "sentence": "This room ___ every day.",
+        "choices": [
+          "is cleaned",
+          "cleans",
+          "is cleaning"
+        ],
+        "answer": 0,
+        "explanation": "방은 청소를 받는 쪽 → is cleaned"
+      },
+      "chapter": "퀴즈"
+    },
+    {
+      "id": "s24",
+      "type": "quiz",
+      "data": {
+        "question": "빈칸에 알맞은 말을 고르세요.",
+        "sentence": "My phone was ___ yesterday.",
+        "choices": [
+          "steal",
+          "stole",
+          "stolen"
+        ],
+        "answer": 2,
+        "explanation": "was 뒤에는 p.p. → stolen"
+      },
+      "chapter": "퀴즈"
+    },
+    {
+      "id": "s25",
+      "type": "quiz",
+      "data": {
+        "question": "빈칸에 알맞은 말을 고르세요.",
+        "sentence": "The package ___ this morning.",
+        "choices": [
+          "was arrived",
+          "arrived",
+          "is arrived"
+        ],
+        "answer": 1,
+        "explanation": "arrive는 목적어가 없는 동사 → 수동태 ❌"
+      },
+      "chapter": "퀴즈"
+    },
+    {
+      "id": "s26",
+      "type": "summary",
+      "data": {
+        "points": [
+          "수동태 = 주어가 행동을 **받는다**",
+          "be + p.p. · be는 시제·주어에 맞게",
+          "by + 목적격 · 모르거나 중요하지 않으면 생략",
+          "happen·arrive처럼 목적어 없는 동사는 수동태 ❌"
+        ]
+      },
+      "chapter": "핵심 정리"
+    },
+    {
+      "id": "s27",
+      "type": "pattern",
+      "data": {
+        "pattern": "I was told ~.",
+        "ko": "~라고 들었어",
+        "slot": "(that) 문장 / to + 동사원형",
+        "examples": [
+          {
+            "en": "I was told it starts at four.",
+            "ko": "4시에 시작한다고 들었어"
+          },
+          {
+            "en": "I was told to wait here.",
+            "ko": "여기서 기다리라고 들었어"
+          }
+        ],
+        "tip": "누구한테 들었는지 굳이 말하지 않을 때"
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s28",
+      "type": "dialogue",
+      "data": {
+        "situation": "회사 · 회의 시간이 바뀌었을 때",
+        "lines": [
+          {
+            "speaker": "A",
+            "en": "Is the meeting still at three?",
+            "ko": "회의 아직 3시야?"
+          },
+          {
+            "speaker": "B",
+            "en": "No, I was told it starts at four.",
+            "ko": "아니, 4시에 시작한다고 들었어."
+          },
+          {
+            "speaker": "A",
+            "en": "Oh, nice. That gives me more time.",
+            "ko": "오, 잘됐다. 시간이 좀 더 생겼네."
+          },
+          {
+            "speaker": "B",
+            "en": "Same here. Let's grab a coffee.",
+            "ko": "나도. 커피 한잔하자."
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s29",
+      "type": "repeat",
+      "data": {
+        "sentence": "I was told it starts at four.",
+        "ko": "4시에 시작한다고 들었어",
+        "stress": [
+          "told",
+          "four"
+        ],
+        "links": [
+          {
+            "text": "told it",
+            "hint": "톨딧"
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s30",
+      "type": "pattern",
+      "data": {
+        "pattern": "We're not allowed to ~.",
+        "ko": "~하면 안 돼 (규칙상)",
+        "slot": "동사원형",
+        "examples": [
+          {
+            "en": "We're not allowed to eat in the library.",
+            "ko": "도서관에선 음식 먹으면 안 돼"
+          },
+          {
+            "en": "You're not allowed to park here.",
+            "ko": "여기 주차하시면 안 돼요"
+          }
+        ],
+        "tip": "규칙 때문에 못 할 때"
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s31",
+      "type": "dialogue",
+      "data": {
+        "situation": "학교 · 수업 시간",
+        "lines": [
+          {
+            "speaker": "A",
+            "en": "I'm just going to check my messages.",
+            "ko": "메시지만 잠깐 볼게."
+          },
+          {
+            "speaker": "B",
+            "en": "No way! We're not allowed to use our phones.",
+            "ko": "안 돼! 휴대폰 쓰면 안 되잖아."
+          },
+          {
+            "speaker": "A",
+            "en": "Oh, right. I forgot.",
+            "ko": "아, 맞다. 깜박했어."
+          },
+          {
+            "speaker": "B",
+            "en": "You can check it at lunch.",
+            "ko": "점심시간에 봐."
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s32",
+      "type": "repeat",
+      "data": {
+        "sentence": "We're not allowed to use our phones.",
+        "ko": "휴대폰 쓰면 안 돼",
+        "stress": [
+          "not",
+          "allowed",
+          "phones"
+        ],
+        "links": [
+          {
+            "text": "allowed to",
+            "hint": "얼라우투"
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s33",
+      "type": "pattern",
+      "data": {
+        "pattern": "I'm supposed to ~.",
+        "ko": "~하기로 되어 있어",
+        "slot": "동사원형",
+        "examples": [
+          {
+            "en": "I'm supposed to meet Jisu at six.",
+            "ko": "6시에 지수 만나기로 했어"
+          },
+          {
+            "en": "You're supposed to take off your shoes here.",
+            "ko": "여기서는 신발을 벗어야 해요"
+          }
+        ],
+        "tip": "약속·예정·규칙을 말할 때"
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s34",
+      "type": "dialogue",
+      "data": {
+        "situation": "친구와 약속 · 토요일 오후",
+        "lines": [
+          {
+            "speaker": "A",
+            "en": "Do you want to see a movie tonight?",
+            "ko": "오늘 밤에 영화 볼래?"
+          },
+          {
+            "speaker": "B",
+            "en": "Sorry, I'm supposed to meet Jisu at six.",
+            "ko": "미안, 6시에 지수 만나기로 했어."
+          },
+          {
+            "speaker": "A",
+            "en": "Oh, okay. How about tomorrow?",
+            "ko": "아, 그래. 내일은 어때?"
+          },
+          {
+            "speaker": "B",
+            "en": "Sure, tomorrow works!",
+            "ko": "좋아, 내일 괜찮아!"
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s35",
+      "type": "repeat",
+      "data": {
+        "sentence": "I'm supposed to meet Jisu at six.",
+        "ko": "6시에 지수 만나기로 했어",
+        "stress": [
+          "supposed",
+          "meet",
+          "six"
+        ],
+        "links": [
+          {
+            "text": "supposed to",
+            "hint": "서포스터"
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s36",
+      "type": "outro",
+      "data": {
+        "message": "오늘도 수고했어요!",
+        "next": "수동태의 부정문과 의문문"
+      },
+      "chapter": "다음 강의"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "안녕하세요, 위고업잉글리시예요! 오늘은 영어에서 정말 자주 쓰는 문법, 능동태와 수동태를 배워 볼 거예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "먼저 문장 하나 볼게요. 나는 서울에서 태어났어, 를 영어로 이렇게 쓰는 학생이 정말 많아요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "I born in Seoul.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "어디가 틀렸을까요? 태어났다니까 본만 쓰면 될 것 같죠?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-4",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "그런데 원어민은 이렇게 말해요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-5",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "I was born in Seoul.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s2-6",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "본은 낳다라는 동사의 과거분사예요. 엄마가 나를 낳았죠? 나는 낳아진 쪽, 행동을 받은 쪽이에요. 그래서 워즈 본, 수동태로 말해요. 오늘 이 원리를 한 번에 정리해 드릴게요.",
+      "emotion": "강조"
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "오늘의 학습목표예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "첫째, 능동태와 수동태가 어떻게 다른지 알아봐요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "둘째, 수동태 공식, be동사 더하기 p.p.로 문장을 만들어 봐요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "셋째, 바이를 언제 쓰고 언제 빼는지 구분해요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "그리고 마지막엔 수동태로 만든 회화 패턴 세 개를 직접 말해 볼 거예요.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "그럼 수동태가 왜 필요한지부터 볼까요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "아침에 나와 보니 자전거가 없어요. 누가 가져갔는지 모르죠.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s4-3",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이때 중요한 건 도둑이 아니라 내 자전거예요. 행동을 받은 쪽이 이야기의 주인공인 거죠.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s4-4",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "그래서 자전거를 주어로 세우고 이렇게 말해요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s4-5",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "My bike was stolen.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-6",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "내 자전거 도둑맞았어. 이게 바로 수동태예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "이름부터 정리해 볼게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s5-2",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "능동태는 주어가 행동을 직접 하는 문장이에요. 우리가 지금까지 써 온 문장 대부분이 능동태예요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s5-3",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "수동태는 주어가 행동을 받는 문장이에요. 우리말로는 되다, 당하다, 받다로 많이 옮겨요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s5-4",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "둘은 같은 일을 말해요. 누구를 주인공으로 세우느냐만 다를 뿐이에요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s6-1",
+      "slideId": "s6",
+      "lang": "ko",
+      "text": "그럼 능동태를 수동태로 바꿔 볼까요? 이 문장으로 해 볼게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s6-2",
+      "slideId": "s6",
+      "lang": "en",
+      "text": "Tom cleaned the room.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s6-3",
+      "slideId": "s6",
+      "lang": "ko",
+      "text": "톰이 방을 청소했어. 단계는 딱 세 개예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s6-4",
+      "slideId": "s6",
+      "lang": "ko",
+      "text": "첫째, 목적어 더 룸을 주어 자리로 보내요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s6-5",
+      "slideId": "s6",
+      "lang": "ko",
+      "text": "둘째, 동사를 be동사 더하기 p.p.로 바꿔요. 과거 문장이고 주어가 방 하나니까 워즈 클린드예요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s6-6",
+      "slideId": "s6",
+      "lang": "ko",
+      "text": "셋째, 원래 주어 톰은 바이 뒤로 보내요. 대명사라면 히가 아니라 힘처럼 목적격으로 써요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s6-7",
+      "slideId": "s6",
+      "lang": "en",
+      "text": "The room was cleaned by Tom.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s6-8",
+      "slideId": "s6",
+      "lang": "ko",
+      "text": "방은 톰이 청소했어. 같은 일인데 주인공이 방으로 바뀌었죠?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s7-1",
+      "slideId": "s7",
+      "lang": "ko",
+      "text": "그런데 바이는 꼭 써야 할까요? 아니에요. 실제 영어에서는 바이를 빼는 경우가 훨씬 많아요.",
+      "emotion": "강조"
+    },
+    {
+      "id": "s7-2",
+      "slideId": "s7",
+      "lang": "ko",
+      "text": "누가 했는지 모를 때 빼요. 아까 자전거처럼요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s7-3",
+      "slideId": "s7",
+      "lang": "ko",
+      "text": "누가 했는지 중요하지 않거나, 말 안 해도 뻔할 때도 빼요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s7-4",
+      "slideId": "s7",
+      "lang": "en",
+      "text": "This bridge was built in 1990.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s7-5",
+      "slideId": "s7",
+      "lang": "ko",
+      "text": "이 다리는 천구백구십 년에 지어졌어요. 누가 지었는지는 궁금하지 않죠? 그래서 바이 없이 끝내요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s8-1",
+      "slideId": "s8",
+      "lang": "ko",
+      "text": "마지막으로 꼭 알아야 할 예외예요. 모든 동사가 수동태가 되는 건 아니에요.",
+      "emotion": "강조"
+    },
+    {
+      "id": "s8-2",
+      "slideId": "s8",
+      "lang": "ko",
+      "text": "수동태는 목적어를 주어로 올리는 문장이죠? 그래서 해픈, 어라이브, 다이처럼 목적어가 없는 동사는 수동태를 만들 수 없어요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s8-3",
+      "slideId": "s8",
+      "lang": "ko",
+      "text": "일이 일어났다를 워즈 해픈드라고 쓰면 틀려요. 그냥 해픈드라고 써요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s8-4",
+      "slideId": "s8",
+      "lang": "ko",
+      "text": "그리고 가지다라는 뜻의 해브는 목적어가 있어도 수동태로 쓰지 않아요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s9-1",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "이제 공식으로 정리해 볼게요. 먼저 현재 수동태예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s9-2",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "맨 앞에 행동을 받는 쪽, 주어.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s9-3",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "그다음 주어에 맞는 앰, 이즈, 아.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s9-4",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "그 뒤에 과거분사가 와요. 규칙 동사는 이디를 붙이고, 메이드, 리튼, 스포큰처럼 불규칙 동사는 따로 외워야 해요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s9-5",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "누가 했는지 말하고 싶을 때만 바이를 붙여요.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s9-6",
+      "slideId": "s9",
+      "lang": "en",
+      "text": "This room is cleaned every day.",
+      "emotion": "설명",
+      "reveal": 5
+    },
+    {
+      "id": "s9-7",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "이 방은 매일 청소돼요. 매일 반복되는 일이라 현재 수동태예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s10-1",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "과거 수동태는 be동사만 과거로 바꾸면 돼요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s10-2",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "주어가 오고,",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s10-3",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "주어가 하나면 워즈, 여럿이면 워를 써요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s10-4",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "과거분사는 현재든 과거든 똑같아요. 시제는 be동사가 다 알려 줘요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s10-5",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "바이는 역시 필요할 때만이에요.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s10-6",
+      "slideId": "s10",
+      "lang": "en",
+      "text": "This house was built in 1990.",
+      "emotion": "설명",
+      "reveal": 5
+    },
+    {
+      "id": "s10-7",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "이 집은 천구백구십 년에 지어졌어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s11-1",
+      "slideId": "s11",
+      "lang": "ko",
+      "text": "마지막으로 바이를 쓸 때의 공식이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s11-2",
+      "slideId": "s11",
+      "lang": "ko",
+      "text": "먼저 주어가 오고,",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s11-3",
+      "slideId": "s11",
+      "lang": "ko",
+      "text": "be동사 더하기 p.p.,",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s11-4",
+      "slideId": "s11",
+      "lang": "ko",
+      "text": "그리고 바이.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s11-5",
+      "slideId": "s11",
+      "lang": "ko",
+      "text": "바이 뒤에 대명사가 오면 꼭 목적격이에요. 바이 히가 아니라 바이 힘, 바이 쉬가 아니라 바이 허.",
+      "emotion": "강조",
+      "reveal": 4
+    },
+    {
+      "id": "s11-6",
+      "slideId": "s11",
+      "lang": "en",
+      "text": "These photos were taken by her.",
+      "emotion": "설명",
+      "reveal": 5
+    },
+    {
+      "id": "s11-7",
+      "slideId": "s11",
+      "lang": "ko",
+      "text": "이 사진들은 그녀가 찍었어요. 누가 찍었는지가 중요하니까 바이를 붙였어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s12-1",
+      "slideId": "s12",
+      "lang": "ko",
+      "text": "이제 예문으로 연습해 볼게요. 원어민 발음을 잘 들어 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s12-2",
+      "slideId": "s12",
+      "lang": "en",
+      "text": "My bike was stolen last night.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s12-3",
+      "slideId": "s12",
+      "lang": "ko",
+      "text": "어젯밤에 내 자전거 도둑맞았어.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s12-4",
+      "slideId": "s12",
+      "lang": "ko",
+      "text": "워즈 스톨른. 스틸, 스톨, 스톨른. 훔친 사람을 모르니까 바이가 없어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s13-1",
+      "slideId": "s13",
+      "lang": "ko",
+      "text": "두 번째 예문이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s13-2",
+      "slideId": "s13",
+      "lang": "en",
+      "text": "Our flight was delayed for two hours.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s13-3",
+      "slideId": "s13",
+      "lang": "ko",
+      "text": "우리 비행기가 두 시간 지연됐어.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s13-4",
+      "slideId": "s13",
+      "lang": "ko",
+      "text": "딜레이드는 규칙 동사라 이디만 붙였어요. 공항에서 정말 자주 듣는 말이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s14-1",
+      "slideId": "s14",
+      "lang": "ko",
+      "text": "세 번째예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s14-2",
+      "slideId": "s14",
+      "lang": "en",
+      "text": "English is spoken in many countries.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s14-3",
+      "slideId": "s14",
+      "lang": "ko",
+      "text": "영어는 많은 나라에서 쓰여요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s14-4",
+      "slideId": "s14",
+      "lang": "ko",
+      "text": "이즈 스포큰. 쓰는 사람은 그냥 사람들이라 말 안 해도 뻔하죠? 그래서 바이를 뺐어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s15-1",
+      "slideId": "s15",
+      "lang": "ko",
+      "text": "네 번째예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s15-2",
+      "slideId": "s15",
+      "lang": "en",
+      "text": "This bread is baked fresh every morning.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s15-3",
+      "slideId": "s15",
+      "lang": "ko",
+      "text": "이 빵은 매일 아침 갓 구워져요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s15-4",
+      "slideId": "s15",
+      "lang": "ko",
+      "text": "빵집에서 볼 수 있는 문장이에요. 매일 반복되는 일이니까 현재 수동태, 이즈 베이크트예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s16-1",
+      "slideId": "s16",
+      "lang": "ko",
+      "text": "다섯 번째예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s16-2",
+      "slideId": "s16",
+      "lang": "en",
+      "text": "The game was canceled because of the rain.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s16-3",
+      "slideId": "s16",
+      "lang": "ko",
+      "text": "비 때문에 경기가 취소됐어.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s16-4",
+      "slideId": "s16",
+      "lang": "ko",
+      "text": "취소한 사람보다 경기가 취소됐다는 사실이 중요하죠. 영국에서는 엘을 두 번 써서 캔슬드라고 적기도 해요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s17-1",
+      "slideId": "s17",
+      "lang": "ko",
+      "text": "여섯 번째예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s17-2",
+      "slideId": "s17",
+      "lang": "en",
+      "text": "This song was written by my favorite singer.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s17-3",
+      "slideId": "s17",
+      "lang": "ko",
+      "text": "이 노래는 내가 제일 좋아하는 가수가 썼어.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s17-4",
+      "slideId": "s17",
+      "lang": "ko",
+      "text": "라이트, 로트, 리튼. 이번엔 누가 썼는지가 중요한 정보라서 바이를 붙였어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s18-1",
+      "slideId": "s18",
+      "lang": "ko",
+      "text": "일곱 번째예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s18-2",
+      "slideId": "s18",
+      "lang": "en",
+      "text": "We were invited to her wedding.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s18-3",
+      "slideId": "s18",
+      "lang": "ko",
+      "text": "우리 그 친구 결혼식에 초대받았어.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s18-4",
+      "slideId": "s18",
+      "lang": "ko",
+      "text": "주어가 위, 여럿이니까 워즈가 아니라 워예요. 초대받다는 수동태로 말하는 게 자연스러워요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s19-1",
+      "slideId": "s19",
+      "lang": "ko",
+      "text": "마지막 여덟 번째예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s19-2",
+      "slideId": "s19",
+      "lang": "en",
+      "text": "Dinner is served at seven.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s19-3",
+      "slideId": "s19",
+      "lang": "ko",
+      "text": "저녁 식사는 일곱 시에 나와요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s19-4",
+      "slideId": "s19",
+      "lang": "ko",
+      "text": "호텔이나 캠프에서 자주 듣는 안내 말이에요. 누가 차려 주는지는 뻔하니까 바이 없이 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s20-1",
+      "slideId": "s20",
+      "lang": "ko",
+      "text": "이제 한국 학생들이 자주 하는 실수 세 가지를 볼게요. 첫 번째.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s20-2",
+      "slideId": "s20",
+      "lang": "en",
+      "text": "These cookies was made by my mom.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s20-3",
+      "slideId": "s20",
+      "lang": "ko",
+      "text": "이 쿠키는 엄마가 만들었어. 어디가 틀렸을까요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s20-4",
+      "slideId": "s20",
+      "lang": "en",
+      "text": "These cookies were made by my mom.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s20-5",
+      "slideId": "s20",
+      "lang": "ko",
+      "text": "주어가 쿠키들, 여럿이니까 워를 써야 해요.",
+      "emotion": "강조",
+      "reveal": 3
+    },
+    {
+      "id": "s20-6",
+      "slideId": "s20",
+      "lang": "ko",
+      "text": "수동태를 만들 때도 be동사는 주어에 맞춰야 해요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s21-1",
+      "slideId": "s21",
+      "lang": "ko",
+      "text": "두 번째.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s21-2",
+      "slideId": "s21",
+      "lang": "en",
+      "text": "The window was broke.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s21-3",
+      "slideId": "s21",
+      "lang": "ko",
+      "text": "창문이 깨졌어. 이건 어디가 틀렸을까요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s21-4",
+      "slideId": "s21",
+      "lang": "en",
+      "text": "The window was broken.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s21-5",
+      "slideId": "s21",
+      "lang": "ko",
+      "text": "과거형은",
+      "emotion": "강조",
+      "reveal": 3,
+      "joinNext": true
+    },
+    {
+      "id": "s21-5b",
+      "slideId": "s21",
+      "lang": "en",
+      "text": "broke",
+      "emotion": "강조",
+      "joinNext": true
+    },
+    {
+      "id": "s21-5c",
+      "slideId": "s21",
+      "lang": "ko",
+      "text": ", 과거분사는",
+      "emotion": "강조",
+      "joinNext": true
+    },
+    {
+      "id": "s21-5d",
+      "slideId": "s21",
+      "lang": "en",
+      "text": "broken.",
+      "emotion": "강조",
+      "joinNext": true
+    },
+    {
+      "id": "s21-5e",
+      "slideId": "s21",
+      "lang": "ko",
+      "text": "수동태에서 be동사 뒤에는 항상 과거분사가 와요.",
+      "emotion": "강조"
+    },
+    {
+      "id": "s22-1",
+      "slideId": "s22",
+      "lang": "ko",
+      "text": "세 번째.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s22-2",
+      "slideId": "s22",
+      "lang": "en",
+      "text": "The accident was happened last night.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s22-3",
+      "slideId": "s22",
+      "lang": "ko",
+      "text": "어젯밤에 사고가 일어났어. 우리말로 일어났다, 생겼다라서 수동태처럼 느껴지죠?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s22-4",
+      "slideId": "s22",
+      "lang": "en",
+      "text": "The accident happened last night.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s22-5",
+      "slideId": "s22",
+      "lang": "ko",
+      "text": "해픈은 목적어가 없는 동사라 수동태가 될 수 없어요.",
+      "emotion": "강조",
+      "reveal": 3
+    },
+    {
+      "id": "s22-6",
+      "slideId": "s22",
+      "lang": "ko",
+      "text": "우리말로 되다라고 해석된다고 무조건 수동태는 아니에요. 동사에 목적어가 있는지 먼저 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s23-1",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": "자, 이제 퀴즈예요! 첫 번째 문제. 빈칸에 알맞은 말을 골라 보세요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s23-2",
+      "slideId": "s23",
+      "lang": "en",
+      "text": "This room ___ every day.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s23-3",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": "보기는 1번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s23-4",
+      "slideId": "s23",
+      "lang": "en",
+      "text": "is cleaned",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s23-5",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": ", 2번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s23-6",
+      "slideId": "s23",
+      "lang": "en",
+      "text": "cleans",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s23-7",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": ", 3번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s23-8",
+      "slideId": "s23",
+      "lang": "en",
+      "text": "is cleaning.",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s23-9",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": "5초 드릴게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s23-10",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": "",
+      "emotion": "설명",
+      "waitSec": 5
+    },
+    {
+      "id": "s23-11",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": "정답은 1번",
+      "emotion": "칭찬",
+      "reveal": 1,
+      "joinNext": true
+    },
+    {
+      "id": "s23-12",
+      "slideId": "s23",
+      "lang": "en",
+      "text": "is cleaned!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s23-13",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": "방이 스스로 청소를 하지는 않죠? 청소를 받는 쪽이니까 이즈 클린드, 수동태예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s24-1",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "두 번째 문제예요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s24-2",
+      "slideId": "s24",
+      "lang": "en",
+      "text": "My phone was ___ yesterday.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s24-3",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "보기는 1번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-4",
+      "slideId": "s24",
+      "lang": "en",
+      "text": "steal",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-5",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": ", 2번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-6",
+      "slideId": "s24",
+      "lang": "en",
+      "text": "stole",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-7",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": ", 3번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-8",
+      "slideId": "s24",
+      "lang": "en",
+      "text": "stolen.",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-9",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "5초 드릴게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s24-10",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "",
+      "emotion": "설명",
+      "waitSec": 5
+    },
+    {
+      "id": "s24-11",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "정답은 3번",
+      "emotion": "칭찬",
+      "reveal": 1,
+      "joinNext": true
+    },
+    {
+      "id": "s24-12",
+      "slideId": "s24",
+      "lang": "en",
+      "text": "stolen!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s24-13",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "워즈 뒤에는 과거분사가 와야 해요. 스틸, 스톨, 스톨른. 그래서 스톨른이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s25-1",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "마지막 세 번째 문제예요. 조금 어려워요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s25-2",
+      "slideId": "s25",
+      "lang": "en",
+      "text": "The package ___ this morning.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s25-3",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "보기는 1번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-4",
+      "slideId": "s25",
+      "lang": "en",
+      "text": "was arrived",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-5",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": ", 2번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-6",
+      "slideId": "s25",
+      "lang": "en",
+      "text": "arrived",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-7",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": ", 3번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-8",
+      "slideId": "s25",
+      "lang": "en",
+      "text": "is arrived.",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-9",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "5초 드릴게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s25-10",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "",
+      "emotion": "설명",
+      "waitSec": 5
+    },
+    {
+      "id": "s25-11",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "정답은 2번",
+      "emotion": "칭찬",
+      "reveal": 1,
+      "joinNext": true
+    },
+    {
+      "id": "s25-12",
+      "slideId": "s25",
+      "lang": "en",
+      "text": "arrived!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s25-13",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "어라이브는 목적어가 없는 동사라 수동태가 안 돼요. 소포가 오늘 아침에 도착했어, 그냥 어라이브드예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s26-1",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "오늘 배운 내용을 정리해 볼게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s26-2",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "수동태는 주어가 행동을 받는 문장이에요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s26-3",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "공식은 be동사 더하기 p.p.예요. be동사는 시제와 주어에 맞춰요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s26-4",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "누가 했는지는 바이 뒤에 목적격으로. 모르거나 중요하지 않으면 빼요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s26-5",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "해픈, 어라이브처럼 목적어가 없는 동사는 수동태가 안 돼요.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s27-1",
+      "slideId": "s27",
+      "lang": "ko",
+      "text": "이제 오늘 배운 수동태를 실제 회화에서 써 볼 시간이에요. 첫 번째 패턴은 들은 말을 전할 때 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s27-2",
+      "slideId": "s27",
+      "lang": "en",
+      "text": "I was told ….",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s27-3",
+      "slideId": "s27",
+      "lang": "ko",
+      "text": "뜻은 뭐라고 들었어. 텔, 말하다의 수동태라서 직역하면 나는 말해졌다, 즉 누군가 나한테 말해 줬다는 뜻이에요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s27-4",
+      "slideId": "s27",
+      "lang": "en",
+      "text": "I was told it starts at four.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s27-5",
+      "slideId": "s27",
+      "lang": "ko",
+      "text": "네 시에 시작한다고 들었어.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s27-6",
+      "slideId": "s27",
+      "lang": "en",
+      "text": "I was told to wait here.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s27-7",
+      "slideId": "s27",
+      "lang": "ko",
+      "text": "여기서 기다리라고 들었어.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s28-1",
+      "slideId": "s28",
+      "lang": "ko",
+      "text": "회사에서 회의 시간이 바뀐 상황이에요. 잘 들어 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s28-2",
+      "slideId": "s28",
+      "lang": "en",
+      "text": "Is the meeting still at three?",
+      "emotion": "설명",
+      "reveal": 1,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s28-3",
+      "slideId": "s28",
+      "lang": "en",
+      "text": "No, I was told it starts at four.",
+      "emotion": "설명",
+      "reveal": 2,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s28-4",
+      "slideId": "s28",
+      "lang": "en",
+      "text": "Oh, nice. That gives me more time.",
+      "emotion": "설명",
+      "reveal": 3,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s28-5",
+      "slideId": "s28",
+      "lang": "en",
+      "text": "Same here. Let's grab a coffee.",
+      "emotion": "설명",
+      "reveal": 4,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s28-6",
+      "slideId": "s28",
+      "lang": "ko",
+      "text": "누가 알려 줬는지 말하지 않고, 아이 워즈 톨드로 간단하게 전했죠?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s29-1",
+      "slideId": "s29",
+      "lang": "ko",
+      "text": "이제 따라 해 볼까요? 먼저 천천히 들어 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s29-2",
+      "slideId": "s29",
+      "lang": "en",
+      "text": "I was told it starts at four.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 0.85
+    },
+    {
+      "id": "s29-3",
+      "slideId": "s29",
+      "lang": "ko",
+      "text": "이번엔 자연스러운 속도예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s29-4",
+      "slideId": "s29",
+      "lang": "en",
+      "text": "I was told it starts at four.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s29-5",
+      "slideId": "s29",
+      "lang": "ko",
+      "text": "잘했어요!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s30-1",
+      "slideId": "s30",
+      "lang": "ko",
+      "text": "두 번째 패턴은 규칙 때문에 하면 안 되는 걸 말할 때 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s30-2",
+      "slideId": "s30",
+      "lang": "en",
+      "text": "We're not allowed to ….",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s30-3",
+      "slideId": "s30",
+      "lang": "ko",
+      "text": "뜻은 뭐뭐 하면 안 돼. 얼라우, 허락하다의 수동태예요. 허락을 받지 못했다, 그래서 하면 안 된다는 뜻이 돼요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s30-4",
+      "slideId": "s30",
+      "lang": "en",
+      "text": "We're not allowed to eat in the library.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s30-5",
+      "slideId": "s30",
+      "lang": "ko",
+      "text": "도서관에선 음식 먹으면 안 돼.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s30-6",
+      "slideId": "s30",
+      "lang": "en",
+      "text": "You're not allowed to park here.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s30-7",
+      "slideId": "s30",
+      "lang": "ko",
+      "text": "여기 주차하시면 안 돼요. 주어만 바꿔서 쓰면 돼요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s31-1",
+      "slideId": "s31",
+      "lang": "ko",
+      "text": "학교 수업 시간이에요. 친구가 몰래 휴대폰을 보려고 하네요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s31-2",
+      "slideId": "s31",
+      "lang": "en",
+      "text": "I'm just going to check my messages.",
+      "emotion": "설명",
+      "reveal": 1,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s31-3",
+      "slideId": "s31",
+      "lang": "en",
+      "text": "No way! We're not allowed to use our phones.",
+      "emotion": "설명",
+      "reveal": 2,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s31-4",
+      "slideId": "s31",
+      "lang": "en",
+      "text": "Oh, right. I forgot.",
+      "emotion": "설명",
+      "reveal": 3,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s31-5",
+      "slideId": "s31",
+      "lang": "en",
+      "text": "You can check it at lunch.",
+      "emotion": "설명",
+      "reveal": 4,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s31-6",
+      "slideId": "s31",
+      "lang": "ko",
+      "text": "규칙을 말할 때 누가 금지했는지는 말하지 않아도 되죠? 그래서 수동태가 딱 맞아요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s32-1",
+      "slideId": "s32",
+      "lang": "ko",
+      "text": "이제 따라 해 볼까요? 먼저 천천히 들어 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s32-2",
+      "slideId": "s32",
+      "lang": "en",
+      "text": "We're not allowed to use our phones.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 0.85
+    },
+    {
+      "id": "s32-3",
+      "slideId": "s32",
+      "lang": "ko",
+      "text": "이번엔 자연스러운 속도예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s32-4",
+      "slideId": "s32",
+      "lang": "en",
+      "text": "We're not allowed to use our phones.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s32-5",
+      "slideId": "s32",
+      "lang": "ko",
+      "text": "잘했어요!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s33-1",
+      "slideId": "s33",
+      "lang": "ko",
+      "text": "세 번째 패턴은 약속이나 예정을 말할 때 정말 많이 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s33-2",
+      "slideId": "s33",
+      "lang": "en",
+      "text": "I'm supposed to ….",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s33-3",
+      "slideId": "s33",
+      "lang": "ko",
+      "text": "뜻은 뭐뭐 하기로 되어 있어. 서포즈의 수동태 꼴이 굳어진 표현이에요. 뒤에는 동사원형이 와요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s33-4",
+      "slideId": "s33",
+      "lang": "en",
+      "text": "I'm supposed to meet Jisu at six.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s33-5",
+      "slideId": "s33",
+      "lang": "ko",
+      "text": "여섯 시에 지수 만나기로 했어.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s33-6",
+      "slideId": "s33",
+      "lang": "en",
+      "text": "You're supposed to take off your shoes here.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s33-7",
+      "slideId": "s33",
+      "lang": "ko",
+      "text": "여기서는 신발을 벗어야 해요. 이렇게 규칙을 말할 때도 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s34-1",
+      "slideId": "s34",
+      "lang": "ko",
+      "text": "토요일 오후, 친구가 영화를 보자고 하는 상황이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s34-2",
+      "slideId": "s34",
+      "lang": "en",
+      "text": "Do you want to see a movie tonight?",
+      "emotion": "설명",
+      "reveal": 1,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s34-3",
+      "slideId": "s34",
+      "lang": "en",
+      "text": "Sorry, I'm supposed to meet Jisu at six.",
+      "emotion": "설명",
+      "reveal": 2,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s34-4",
+      "slideId": "s34",
+      "lang": "en",
+      "text": "Oh, okay. How about tomorrow?",
+      "emotion": "설명",
+      "reveal": 3,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s34-5",
+      "slideId": "s34",
+      "lang": "en",
+      "text": "Sure, tomorrow works!",
+      "emotion": "설명",
+      "reveal": 4,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s34-6",
+      "slideId": "s34",
+      "lang": "ko",
+      "text": "이미 잡힌 약속이 있다는 걸 아임 서포즈드 투로 자연스럽게 말했죠?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s35-1",
+      "slideId": "s35",
+      "lang": "ko",
+      "text": "이제 따라 해 볼까요? 먼저 천천히 들어 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s35-2",
+      "slideId": "s35",
+      "lang": "en",
+      "text": "I'm supposed to meet Jisu at six.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 0.85
+    },
+    {
+      "id": "s35-3",
+      "slideId": "s35",
+      "lang": "ko",
+      "text": "이번엔 자연스러운 속도예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s35-4",
+      "slideId": "s35",
+      "lang": "en",
+      "text": "I'm supposed to meet Jisu at six.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s35-5",
+      "slideId": "s35",
+      "lang": "ko",
+      "text": "잘했어요!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s36-1",
+      "slideId": "s36",
+      "lang": "ko",
+      "text": "오늘 배운 회화 패턴 세 개, 다시 한번 떠올려 볼까요?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s36-2",
+      "slideId": "s36",
+      "lang": "en",
+      "text": "I was told it starts at four.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s36-3",
+      "slideId": "s36",
+      "lang": "en",
+      "text": "We're not allowed to use our phones.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s36-4",
+      "slideId": "s36",
+      "lang": "en",
+      "text": "I'm supposed to meet Jisu at six.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s36-5",
+      "slideId": "s36",
+      "lang": "ko",
+      "text": "세 문장 모두 be동사 더하기 p.p., 오늘 배운 수동태로 만든 거예요. 꼭 소리 내서 써 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s36-6",
+      "slideId": "s36",
+      "lang": "ko",
+      "text": "다음 강의는 수동태의 부정문과 의문문이에요. 이 쿠키 엄마가 만든 거야? 이런 질문을 수동태로 해 볼 거예요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s36-7",
+      "slideId": "s36",
+      "lang": "ko",
+      "text": "오늘도 정말 수고했어요. 구독과 좋아요 부탁드리고, 다음 강의에서 만나요!",
+      "emotion": "칭찬"
+    }
+  ]
+}
