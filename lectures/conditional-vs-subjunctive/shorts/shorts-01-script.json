@@ -1,0 +1,202 @@
+{
+  "version": 1,
+  "slug": "conditional-vs-subjunctive-shorts-01",
+  "title": "조건문과 가정법의 차이 숏폼 1 — If I were you, I'd ~.",
+  "grammarPoint": {
+    "code": "G11-01-01",
+    "title": "조건문과 가정법의 차이"
+  },
+  "targetMinutes": 1,
+  "createdAt": "2026-11-18T02:53:37.285Z",
+  "format": "shorts",
+  "tempo": {
+    "koSpeedScale": 1.1,
+    "enSpeed": 1,
+    "gapScale": 0.6,
+    "leadInMs": 250,
+    "tailMs": 1200,
+    "repeatPause": {
+      "factor": 1.2,
+      "extraSec": 0
+    }
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "type": "hook",
+      "data": {
+        "question": "'내가 너라면 ~할 거야' 영어로 바로 말할 수 있나요?",
+        "sub": "3초 만에 떠올려 보세요"
+      },
+      "chapter": "훅"
+    },
+    {
+      "id": "s2",
+      "type": "pattern",
+      "data": {
+        "pattern": "If I were you, I'd ~.",
+        "ko": "내가 너라면 ~할 거야",
+        "slot": "동사원형"
+      },
+      "chapter": "패턴"
+    },
+    {
+      "id": "s3",
+      "type": "examples",
+      "data": {
+        "examples": [
+          {
+            "en": "If I were you, I'd take the job.",
+            "ko": "내가 너라면 그 일자리 잡을 거야"
+          },
+          {
+            "en": "If I were you, I'd wait a little longer.",
+            "ko": "내가 너라면 조금 더 기다릴 거야"
+          },
+          {
+            "en": "If I were you, I'd talk to her.",
+            "ko": "내가 너라면 걔랑 얘기해 볼 거야"
+          }
+        ]
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s4",
+      "type": "repeat",
+      "data": {
+        "sentence": "If I were you, I'd take the job.",
+        "ko": "내가 너라면 그 일자리 잡을 거야",
+        "stress": [
+          "you",
+          "take",
+          "job"
+        ],
+        "links": [
+          {
+            "text": "If I",
+            "hint": "이파이"
+          }
+        ]
+      },
+      "chapter": "따라하기"
+    },
+    {
+      "id": "s5",
+      "type": "cta",
+      "data": {
+        "lectureTitle": "조건문과 가정법의 차이",
+        "message": "더 자세한 설명은 위고업잉글리시에서!"
+      },
+      "chapter": "위고업잉글리시 안내"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "'내가 너라면 ~할 거야' 영어로 바로 말할 수 있나요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "친구에게 조언할 땐 이렇게 말해요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "If I were you, I'd ….",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "내가 너라면 ~할 거야, 라는 뜻이에요. 나는 네가 될 수 없으니까 be동사는 과거형을 써요. 부드럽게 의견을 말할 때 딱이에요.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "예문 세 개, 바로 들어갈게요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "If I were you, I'd take the job.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "내가 너라면 그 일자리 잡을 거야",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "If I were you, I'd wait a little longer.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "내가 너라면 조금 더 기다릴 거야",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "If I were you, I'd talk to her.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "내가 너라면 걔랑 얘기해 볼 거야",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이제 따라 해 보세요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "If I were you, I'd take the job.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "이제 조언할 때 더 자연스럽게 말해 보세요. 더 자세한 설명은 위고업잉글리시에서!",
+      "emotion": "칭찬"
+    }
+  ]
+}

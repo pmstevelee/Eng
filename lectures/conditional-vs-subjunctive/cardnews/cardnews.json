@@ -1,0 +1,115 @@
+{
+  "version": 1,
+  "slug": "conditional-vs-subjunctive",
+  "title": "조건문과 가정법의 차이",
+  "cards": [
+    {
+      "type": "cover",
+      "topic": "조건문 vs 가정법",
+      "hook": "if절, 왜 두 가지일까요?",
+      "label": "중학 영문법"
+    },
+    {
+      "type": "question",
+      "sentence": "If I am you, I will tell her.",
+      "prompt": "이거 맞을까요?",
+      "hint": "상상일 때 동사 모양은?"
+    },
+    {
+      "type": "rule",
+      "heading": "조건문 공식",
+      "formula": [
+        "If + 현재,",
+        "주어 + will",
+        "동사원형"
+      ],
+      "lines": [
+        "**일어날 수 있는 일**에 씀"
+      ],
+      "example": {
+        "en": "If it rains, we'll stay home.",
+        "ko": "비 오면 집에 있을 거야"
+      }
+    },
+    {
+      "type": "rule",
+      "heading": "가정법 과거 공식",
+      "formula": [
+        "If + 과거,",
+        "주어 + would",
+        "동사원형"
+      ],
+      "lines": [
+        "**지금 사실과 반대**일 때"
+      ],
+      "example": {
+        "en": "If I had a car, I'd drive you.",
+        "ko": "차 있으면 태워 줄 텐데"
+      }
+    },
+    {
+      "type": "rule",
+      "heading": "be동사는 were",
+      "formula": [
+        "If + 주어 + were,",
+        "would + 동사원형"
+      ],
+      "lines": [
+        "**주어 상관없이** were"
+      ],
+      "example": {
+        "en": "If I were you, I'd call her.",
+        "ko": "내가 너라면 전화할 거야"
+      }
+    },
+    {
+      "type": "mistakes",
+      "heading": "흔한 실수 TOP 3",
+      "items": [
+        {
+          "wrong": "If it will rain",
+          "right": "If it rains"
+        },
+        {
+          "wrong": "If I have ~, I'd",
+          "right": "If I had ~, I'd"
+        },
+        {
+          "wrong": "If I would have",
+          "right": "If I had"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "question": "빈칸에 알맞은 말은?",
+      "sentence": "If it ___ tomorrow, we'll cancel the game.",
+      "choices": [
+        "rains",
+        "will rain",
+        "rained"
+      ]
+    },
+    {
+      "type": "answer",
+      "answer": "rains",
+      "sentence": "If it rains tomorrow, we'll cancel the game.",
+      "explanation": "if절은 현재시제! 미래라도 rains가 맞아요."
+    },
+    {
+      "type": "pattern",
+      "pattern": "If I were you, I'd ~.",
+      "slot": "동사원형",
+      "ko": "내가 너라면 ~할 거야",
+      "example": {
+        "en": "If I were you, I'd take the job.",
+        "ko": "내가 너라면 그 일자리 잡을 거야"
+      }
+    },
+    {
+      "type": "cta",
+      "lectureTitle": "조건문과 가정법의 차이",
+      "message": "저장하고 복습하세요"
+    }
+  ]
+}

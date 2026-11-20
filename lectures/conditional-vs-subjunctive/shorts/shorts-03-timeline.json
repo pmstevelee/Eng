@@ -1,0 +1,652 @@
+{
+  "version": 1,
+  "totalMs": 47832,
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "startMs": 250,
+      "endMs": 3450,
+      "words": [
+        {
+          "text": "하면",
+          "startMs": 250,
+          "endMs": 614
+        },
+        {
+          "text": "좋을",
+          "startMs": 723,
+          "endMs": 905
+        },
+        {
+          "text": "텐데",
+          "startMs": 1014,
+          "endMs": 1559
+        },
+        {
+          "text": "영어로",
+          "startMs": 1777,
+          "endMs": 2214
+        },
+        {
+          "text": "바로",
+          "startMs": 2286,
+          "endMs": 2505
+        },
+        {
+          "text": "말할",
+          "startMs": 2577,
+          "endMs": 2795
+        },
+        {
+          "text": "수",
+          "startMs": 2832,
+          "endMs": 2868
+        },
+        {
+          "text": "있나요?",
+          "startMs": 2977,
+          "endMs": 3450
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 3930,
+      "endMs": 6070,
+      "words": [
+        {
+          "text": "아쉬운",
+          "startMs": 3930,
+          "endMs": 4366
+        },
+        {
+          "text": "바람은",
+          "startMs": 4439,
+          "endMs": 5021
+        },
+        {
+          "text": "이렇게",
+          "startMs": 5094,
+          "endMs": 5457
+        },
+        {
+          "text": "말해요.",
+          "startMs": 5530,
+          "endMs": 6070
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 6370,
+      "endMs": 8190,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 6370,
+          "endMs": 6530
+        },
+        {
+          "text": "would",
+          "startMs": 6610,
+          "endMs": 6770
+        },
+        {
+          "text": "be",
+          "startMs": 6850,
+          "endMs": 6930
+        },
+        {
+          "text": "nice",
+          "startMs": 7090,
+          "endMs": 7570
+        },
+        {
+          "text": "if.",
+          "startMs": 7650,
+          "endMs": 8190
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 8490,
+      "endMs": 16100,
+      "words": [
+        {
+          "text": "하면",
+          "startMs": 8490,
+          "endMs": 8926
+        },
+        {
+          "text": "좋을",
+          "startMs": 9035,
+          "endMs": 9217
+        },
+        {
+          "text": "텐데,",
+          "startMs": 9363,
+          "endMs": 10090
+        },
+        {
+          "text": "라는",
+          "startMs": 10235,
+          "endMs": 10454
+        },
+        {
+          "text": "뜻이에요.",
+          "startMs": 10563,
+          "endMs": 11617
+        },
+        {
+          "text": "현실과",
+          "startMs": 11690,
+          "endMs": 12199
+        },
+        {
+          "text": "반대인",
+          "startMs": 12345,
+          "endMs": 12708
+        },
+        {
+          "text": "바람이라서",
+          "startMs": 12781,
+          "endMs": 13726
+        },
+        {
+          "text": "이프",
+          "startMs": 13799,
+          "endMs": 14163
+        },
+        {
+          "text": "뒤에는",
+          "startMs": 14235,
+          "endMs": 14745
+        },
+        {
+          "text": "과거형",
+          "startMs": 14890,
+          "endMs": 15254
+        },
+        {
+          "text": "동사가",
+          "startMs": 15363,
+          "endMs": 15617
+        },
+        {
+          "text": "와요.",
+          "startMs": 15690,
+          "endMs": 16100
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 16580,
+      "endMs": 18610,
+      "words": [
+        {
+          "text": "예문",
+          "startMs": 16580,
+          "endMs": 16944
+        },
+        {
+          "text": "세",
+          "startMs": 17089,
+          "endMs": 17162
+        },
+        {
+          "text": "개,",
+          "startMs": 17235,
+          "endMs": 17744
+        },
+        {
+          "text": "바로",
+          "startMs": 17816,
+          "endMs": 17962
+        },
+        {
+          "text": "갈게요!",
+          "startMs": 18035,
+          "endMs": 18610
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 18910,
+      "endMs": 21240,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 18910,
+          "endMs": 19030
+        },
+        {
+          "text": "would",
+          "startMs": 19110,
+          "endMs": 19190
+        },
+        {
+          "text": "be",
+          "startMs": 19270,
+          "endMs": 19350
+        },
+        {
+          "text": "nice",
+          "startMs": 19510,
+          "endMs": 19830
+        },
+        {
+          "text": "if",
+          "startMs": 19910,
+          "endMs": 19990
+        },
+        {
+          "text": "we",
+          "startMs": 20070,
+          "endMs": 20150
+        },
+        {
+          "text": "had",
+          "startMs": 20230,
+          "endMs": 20310
+        },
+        {
+          "text": "more",
+          "startMs": 20390,
+          "endMs": 20550
+        },
+        {
+          "text": "time.",
+          "startMs": 20630,
+          "endMs": 21240
+        }
+      ]
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 21540,
+      "endMs": 23710,
+      "words": [
+        {
+          "text": "시간이",
+          "startMs": 21540,
+          "endMs": 22049
+        },
+        {
+          "text": "더",
+          "startMs": 22122,
+          "endMs": 22195
+        },
+        {
+          "text": "있으면",
+          "startMs": 22267,
+          "endMs": 22631
+        },
+        {
+          "text": "좋을",
+          "startMs": 22704,
+          "endMs": 22995
+        },
+        {
+          "text": "텐데",
+          "startMs": 23140,
+          "endMs": 23710
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 24010,
+      "endMs": 26300,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 24010,
+          "endMs": 24130
+        },
+        {
+          "text": "would",
+          "startMs": 24210,
+          "endMs": 24290
+        },
+        {
+          "text": "be",
+          "startMs": 24370,
+          "endMs": 24450
+        },
+        {
+          "text": "nice",
+          "startMs": 24610,
+          "endMs": 24930
+        },
+        {
+          "text": "if",
+          "startMs": 24970,
+          "endMs": 25010
+        },
+        {
+          "text": "it",
+          "startMs": 25090,
+          "endMs": 25170
+        },
+        {
+          "text": "stopped",
+          "startMs": 25250,
+          "endMs": 25570
+        },
+        {
+          "text": "raining.",
+          "startMs": 25650,
+          "endMs": 26300
+        }
+      ]
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 26600,
+      "endMs": 28520,
+      "words": [
+        {
+          "text": "비가",
+          "startMs": 26600,
+          "endMs": 26891
+        },
+        {
+          "text": "그치면",
+          "startMs": 26964,
+          "endMs": 27473
+        },
+        {
+          "text": "좋을",
+          "startMs": 27545,
+          "endMs": 27836
+        },
+        {
+          "text": "텐데",
+          "startMs": 27982,
+          "endMs": 28520
+        }
+      ]
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 28820,
+      "endMs": 31040,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 28820,
+          "endMs": 28970
+        },
+        {
+          "text": "would",
+          "startMs": 29050,
+          "endMs": 29130
+        },
+        {
+          "text": "be",
+          "startMs": 29210,
+          "endMs": 29290
+        },
+        {
+          "text": "nice",
+          "startMs": 29370,
+          "endMs": 29690
+        },
+        {
+          "text": "if",
+          "startMs": 29770,
+          "endMs": 29850
+        },
+        {
+          "text": "I",
+          "startMs": 29930,
+          "endMs": 29970
+        },
+        {
+          "text": "lived",
+          "startMs": 30010,
+          "endMs": 30250
+        },
+        {
+          "text": "closer.",
+          "startMs": 30330,
+          "endMs": 31040
+        }
+      ]
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 31340,
+      "endMs": 33660,
+      "words": [
+        {
+          "text": "내가",
+          "startMs": 31340,
+          "endMs": 31704
+        },
+        {
+          "text": "더",
+          "startMs": 31776,
+          "endMs": 31922
+        },
+        {
+          "text": "가까이",
+          "startMs": 31995,
+          "endMs": 32358
+        },
+        {
+          "text": "살면",
+          "startMs": 32431,
+          "endMs": 32722
+        },
+        {
+          "text": "좋을",
+          "startMs": 32795,
+          "endMs": 33013
+        },
+        {
+          "text": "텐데",
+          "startMs": 33158,
+          "endMs": 33660
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 34140,
+      "endMs": 35480,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 34140,
+          "endMs": 34576
+        },
+        {
+          "text": "따라",
+          "startMs": 34649,
+          "endMs": 34795
+        },
+        {
+          "text": "해",
+          "startMs": 34831,
+          "endMs": 34867
+        },
+        {
+          "text": "보세요!",
+          "startMs": 34940,
+          "endMs": 35480
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 35780,
+      "endMs": 38040,
+      "words": [
+        {
+          "text": "It",
+          "startMs": 35780,
+          "endMs": 35940
+        },
+        {
+          "text": "would",
+          "startMs": 36020,
+          "endMs": 36100
+        },
+        {
+          "text": "be",
+          "startMs": 36180,
+          "endMs": 36260
+        },
+        {
+          "text": "nice",
+          "startMs": 36340,
+          "endMs": 36660
+        },
+        {
+          "text": "if",
+          "startMs": 36740,
+          "endMs": 36820
+        },
+        {
+          "text": "we",
+          "startMs": 36900,
+          "endMs": 36980
+        },
+        {
+          "text": "had",
+          "startMs": 37060,
+          "endMs": 37140
+        },
+        {
+          "text": "more",
+          "startMs": 37220,
+          "endMs": 37380
+        },
+        {
+          "text": "time.",
+          "startMs": 37660,
+          "endMs": 38040
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 40752
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 41232,
+      "endMs": 46632,
+      "words": [
+        {
+          "text": "현실과",
+          "startMs": 41232,
+          "endMs": 41814
+        },
+        {
+          "text": "다른",
+          "startMs": 41887,
+          "endMs": 42177
+        },
+        {
+          "text": "바람,",
+          "startMs": 42250,
+          "endMs": 42832
+        },
+        {
+          "text": "이렇게",
+          "startMs": 42905,
+          "endMs": 43196
+        },
+        {
+          "text": "말해요.",
+          "startMs": 43268,
+          "endMs": 44068
+        },
+        {
+          "text": "더",
+          "startMs": 44141,
+          "endMs": 44287
+        },
+        {
+          "text": "자세한",
+          "startMs": 44359,
+          "endMs": 44650
+        },
+        {
+          "text": "설명은",
+          "startMs": 44723,
+          "endMs": 45305
+        },
+        {
+          "text": "위고업잉글리시에서!",
+          "startMs": 45377,
+          "endMs": 46632
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "startMs": 0,
+      "endMs": 3690
+    },
+    {
+      "id": "s2",
+      "startMs": 3690,
+      "endMs": 16340
+    },
+    {
+      "id": "s3",
+      "startMs": 16340,
+      "endMs": 33900
+    },
+    {
+      "id": "s4",
+      "startMs": 33900,
+      "endMs": 40992
+    },
+    {
+      "id": "s5",
+      "startMs": 40992,
+      "endMs": 47832
+    }
+  ],
+  "measured": true,
+  "audioFile": "narration.wav",
+  "loudnessLufs": -16.06,
+  "provider": "elevenlabs/eleven_v4"
+}

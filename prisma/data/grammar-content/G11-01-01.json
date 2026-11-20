@@ -1,0 +1,623 @@
+{
+  "code": "G11-01-01",
+  "summary": "우리말은 '비가 오면'도 '내가 새라면'도 똑같이 '~라면'이지만, 영어는 동사 모양으로 둘을 나눠요. 실제로 일어날 수 있는 일은 조건문(If + 현재시제, will + 동사원형), 지금 사실과 반대이거나 거의 일어나지 않을 일은 가정법 과거(If + 과거동사, would·could + 동사원형)로 말해요. 가정법 과거는 모양만 과거고 뜻은 '지금'이라 '~라면 ~할 텐데'로 해석해요. 조건을 나타내는 if절에는 미래라도 will을 쓰지 않고, 가정법의 be동사는 주어와 상관없이 were를 써요.",
+  "rules": [
+    {
+      "text": "우리말 '~라면'은 하나지만, 영어는 일어날 수 있는 일과 사실이 아닌 상상을 동사 모양으로 구분해요.",
+      "formula": "내일 비가 오면(가능) / 내가 새라면(상상)"
+    },
+    {
+      "text": "조건문은 실제로 일어날 수 있는 일을 말해요. if절은 현재시제, 결과는 will + 동사원형이에요.",
+      "formula": "If + 주어 + 현재시제, 주어 + will + 동사원형"
+    },
+    {
+      "text": "조건을 나타내는 if절에는 미래 일이라도 will을 쓰지 않고 현재시제를 써요.",
+      "formula": "If it rains tomorrow, ~ (If it will rain ✗)"
+    },
+    {
+      "text": "단, if가 '~인지'라는 뜻일 때는 조건이 아니라서 미래 일에 will을 쓸 수 있어요.",
+      "formula": "I don't know if it will rain tomorrow."
+    },
+    {
+      "text": "조건문의 결과 쪽에는 will 말고 can 같은 조동사나 명령문도 올 수 있어요.",
+      "formula": "If you need help, just let me know."
+    },
+    {
+      "text": "가정법 과거는 지금 사실과 반대이거나 거의 일어나지 않을 일을 상상할 때 써요.",
+      "formula": "If + 주어 + 과거동사, 주어 + would / could / might + 동사원형"
+    },
+    {
+      "text": "가정법 과거는 모양만 과거고 뜻은 '지금'이에요. '~라면 ~할 텐데'로 해석해요.",
+      "formula": "If I had a car = (지금) 차가 있다면"
+    },
+    {
+      "text": "would는 '~할 텐데', could는 '~할 수 있을 텐데', might는 '~할지도 모를 텐데'라는 뜻이에요.",
+      "formula": "would / could / might + 동사원형"
+    },
+    {
+      "text": "가정법의 be동사는 원칙적으로 주어와 상관없이 were를 써요. 회화에서는 was도 쓰지만 If I were you는 굳어진 표현이에요.",
+      "formula": "If I were you, I'd ~"
+    },
+    {
+      "text": "같은 상황이라도 말하는 사람이 가능하다고 보면 조건문, 거의 불가능하다고 보면 가정법을 써요.",
+      "formula": "If I win ~, I'll ~ / If I won ~, I'd ~"
+    },
+    {
+      "text": "가정법 문장을 사실 문장으로 바꾸면 과거는 현재로, 긍정은 부정으로 바뀌어요.",
+      "formula": "If I had time, I could help you. = I don't have time, so I can't help you."
+    },
+    {
+      "text": "if절은 문장 뒤로 갈 수도 있어요. 이때는 보통 쉼표를 쓰지 않아요.",
+      "formula": "I'd drive you home if I had a car."
+    }
+  ],
+  "examples": [
+    {
+      "en": "If it rains tomorrow, we'll stay home.",
+      "ko": "내일 비 오면 우리 집에 있을 거야. (조건문 · if절은 현재시제)",
+      "highlight": "rains"
+    },
+    {
+      "en": "If you need help, just let me know.",
+      "ko": "도움 필요하면 그냥 말해. (조건문 · 결과가 명령문)",
+      "highlight": "need"
+    },
+    {
+      "en": "If you leave now, you'll catch the bus.",
+      "ko": "지금 나가면 버스 탈 수 있을 거야. (조건문 · 충분히 가능한 일)",
+      "highlight": "leave"
+    },
+    {
+      "en": "I don't know if it will rain tomorrow.",
+      "ko": "내일 비가 올지 모르겠어. ('~인지'의 if라 will 가능)",
+      "highlight": "will rain"
+    },
+    {
+      "en": "If I had a car, I'd drive you home.",
+      "ko": "나한테 차가 있으면 집까지 태워 줄 텐데. (가정법 · 사실: 차가 없다)",
+      "highlight": "had"
+    },
+    {
+      "en": "If I were you, I'd talk to her.",
+      "ko": "내가 너라면 걔랑 얘기해 볼 거야. (가정법 · be동사는 were)",
+      "highlight": "were"
+    },
+    {
+      "en": "If I knew her number, I'd call her.",
+      "ko": "걔 번호를 알면 전화할 텐데. (가정법 · 사실: 번호를 모른다)",
+      "highlight": "knew"
+    },
+    {
+      "en": "What would you do if you won the lottery?",
+      "ko": "복권에 당첨되면 뭐 할 거야? (가정법 · if절이 뒤)",
+      "highlight": "won"
+    },
+    {
+      "en": "If I lived closer, I could visit you more often.",
+      "ko": "내가 더 가까이 살면 더 자주 놀러 갈 수 있을 텐데. (가정법 · could)",
+      "highlight": "could"
+    },
+    {
+      "en": "If I win the lottery, I'll buy a house.",
+      "ko": "복권에 당첨되면 집을 살 거야. (당첨될 수도 있다고 생각)",
+      "highlight": "win"
+    },
+    {
+      "en": "If I won the lottery, I'd buy a house.",
+      "ko": "복권에 당첨된다면 집을 살 텐데. (거의 불가능하다고 생각)",
+      "highlight": "won"
+    },
+    {
+      "en": "It would be nice if we had more time.",
+      "ko": "시간이 더 있으면 좋을 텐데. (현실과 반대인 바람)",
+      "highlight": "had"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "If it will rain tomorrow, we will cancel the picnic.",
+      "correct": "If it rains tomorrow, we will cancel the picnic.",
+      "reason": "조건을 나타내는 if절에는 미래 일이라도 현재시제를 써요. will은 결과 쪽에만 써요."
+    },
+    {
+      "wrong": "If I have a car, I would drive you home.",
+      "correct": "If I had a car, I would drive you home.",
+      "reason": "현재 + will, 과거 + would로 짝을 맞춰요. 사실이 아닌 상상이면 if절도 과거형이에요."
+    },
+    {
+      "wrong": "If I would have more time, I would travel more.",
+      "correct": "If I had more time, I would travel more.",
+      "reason": "would는 결과 쪽에만 써요. if절에는 조동사 없이 과거형 동사를 써요."
+    },
+    {
+      "wrong": "If I am you, I will tell her the truth.",
+      "correct": "If I were you, I'd tell her the truth.",
+      "reason": "나는 네가 될 수 없으니 사실이 아닌 상상이에요. 가정법이라 be동사는 were, 결과는 would예요."
+    },
+    {
+      "wrong": "If I had money, I would buy it. → 돈이 있었다면 샀을 텐데",
+      "correct": "If I had money, I would buy it. → 돈이 있다면 살 텐데",
+      "reason": "가정법 과거는 모양만 과거고 뜻은 지금이에요. '~했다면 ~했을 텐데'는 가정법 과거완료예요."
+    },
+    {
+      "wrong": "If I knew her number, I will call her.",
+      "correct": "If I knew her number, I would call her.",
+      "reason": "if절이 과거형(knew)인 가정법이면 결과 쪽도 would로 맞춰요."
+    }
+  ],
+  "sourceScript": {
+    "title": "조건문과 가정법의 차이 — 강의 기준 원고",
+    "content": "[강의 범위]\n조건문과 가정법(과거)의 차이를 처음 정리하는 단원이다. 우리말 '~라면' 하나가 영어에서 두 가지로 나뉜다는 점, 조건문(If + 현재시제, will + 동사원형), 가정법 과거(If + 과거동사, would·could + 동사원형), 가정법 과거는 모양은 과거지만 뜻은 지금이라는 점, 같은 상황도 말하는 사람이 가능성을 어떻게 보느냐에 따라 고른다는 점, 가정법 문장을 사실 문장으로 바꾸기, 가정법의 be동사 were, 조건의 if절에 will을 쓰지 않는다는 규칙을 다룬다. 대상은 중학생~고등학생, 성인 초급. 가정법 과거의 자세한 쓰임(G11-01-02), 가정법 과거완료(G11-01-03), 혼합가정법, I wish·as if, 도치, unless, 0형 조건문은 다루지 않는다.\n\n[도입]\nIf I am you, I will tell her the truth. 는 어색한 문장이다. 나는 절대 상대가 될 수 없으니 사실이 아닌 상상이고, 이럴 때 영어는 동사 모양을 바꾼다. → If I were you, I'd tell her the truth.\n\n[1. 왜 두 가지인가]\n- '내일 비가 오면'은 진짜 일어날 수 있는 일, '내가 새라면'은 사실이 아닌 상상이다.\n- 우리말은 둘 다 '~라면'이지만 영어는 이 차이를 동사 모양으로 보여 준다.\n\n[2. 조건문 = 일어날 수 있는 일]\n- If it rains tomorrow, we'll stay home. 비가 올 수도, 안 올 수도 있다.\n- 공식: If + 주어 + 현재시제, 주어 + will + 동사원형.\n- 조건을 나타내는 if절에는 미래 일이라도 현재시제를 쓴다(will을 넣지 않는다).\n- 예외: if가 '~인지'라는 뜻이면 조건이 아니므로 will을 쓸 수 있다. I don't know if it will rain tomorrow.\n- 결과 쪽에는 can이나 명령문도 올 수 있다. If you need help, just let me know.\n\n[3. 가정법 과거 = 지금 사실과 반대]\n- If I had a car, I'd drive you home. 사실: 지금 차가 없다.\n- 공식: If + 주어 + 과거동사, 주어 + would / could / might + 동사원형. I'd = I would.\n- 모양은 과거지만 뜻은 지금. 동사를 한 칸 과거로 보내는 것은 '현실과 거리가 멀다'는 신호다. 해석은 '~라면 ~할 텐데'.\n- would '~할 텐데', could '~할 수 있을 텐데', might '~할지도 모를 텐데'.\n- be동사는 원칙적으로 주어와 상관없이 were. 회화에서는 I·he 뒤에 was도 많이 쓰지만 If I were you는 굳어진 표현이라 were가 자연스럽다.\n- if절이 뒤로 가면 보통 쉼표를 쓰지 않는다. I'd drive you home if I had a car.\n\n[4. 같은 상황, 다른 생각]\n- If I win the lottery, I'll buy a house. (당첨될 수도 있다고 생각)\n- If I won the lottery, I'd buy a house. (거의 불가능하다고 생각하며 상상)\n- 둘 다 맞는 문장이다. 말하는 사람이 가능성을 어떻게 보느냐로 고른다.\n\n[5. 사실 문장으로 바꾸기]\n- If I had time, I could help you. = I don't have time, so I can't help you.\n- 과거 → 현재, 긍정 ↔ 부정.\n\n[6. 흔한 실수]\n- If it will rain tomorrow ✗ → If it rains tomorrow\n- If I have a car, I would ✗ → If I had a car, I would (짝 맞추기)\n- If I would have more time ✗ → If I had more time (would는 결과 쪽에만)\n- 가정법 과거를 '~했다면 ~했을 텐데'로 해석 ✗ → '~라면 ~할 텐데' (지난 일은 가정법 과거완료)\n\n[7. 회화 패턴]\n- If I were you, I'd ~. 내가 너라면 ~할 거야 (조언)\n- Let me know if you ~. ~하면 알려 줘 (조건문, if 뒤 현재시제)\n- It would be nice if ~. ~하면 좋을 텐데 (현실과 반대인 바람, if 뒤 과거형)"
+  },
+  "questions": [
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If it ____ tomorrow, we'll stay home.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "rains",
+          "will rain",
+          "rained",
+          "raining"
+        ],
+        "correct_answer": "A",
+        "explanation": "실제로 일어날 수 있는 일이라 조건문이에요. 조건의 if절은 미래 일이라도 현재시제(rains)를 써요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If I ____ you, I'd take the job.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "am",
+          "were",
+          "will be",
+          "being"
+        ],
+        "correct_answer": "B",
+        "explanation": "나는 네가 될 수 없으니 가정법이에요. be동사는 주어와 상관없이 were를 써요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If I had a car, I ____ drive you home.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "will",
+          "am",
+          "would",
+          "did"
+        ],
+        "correct_answer": "C",
+        "explanation": "if절이 과거형(had)인 가정법이라 결과 쪽은 would + 동사원형이에요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If you ____ now, you'll catch the bus.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "will leave",
+          "left",
+          "leaving",
+          "leave"
+        ],
+        "correct_answer": "D",
+        "explanation": "충분히 가능한 일이라 조건문이고, if절은 현재시제예요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If I knew her number, I ____ her.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "would call",
+          "will call",
+          "call",
+          "called"
+        ],
+        "correct_answer": "A",
+        "explanation": "사실은 번호를 모르는 상상(가정법)이라 would + 동사원형이에요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If she ____ more time, she would learn Spanish.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "has",
+          "had",
+          "will have",
+          "have"
+        ],
+        "correct_answer": "B",
+        "explanation": "결과 쪽이 would라서 가정법 과거예요. if절은 과거형 had예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "What would you do if you ____ the lottery?",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "win",
+          "will win",
+          "won",
+          "winning"
+        ],
+        "correct_answer": "C",
+        "explanation": "would로 상상해 보라고 묻는 가정법이라 if절은 과거형 won이에요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If you need help, ____ me know.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "you would let",
+          "letting",
+          "to let",
+          "just let"
+        ],
+        "correct_answer": "D",
+        "explanation": "조건문의 결과 쪽에는 명령문도 올 수 있어요. just let me know = 그냥 말해."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "다음 중 실제로 일어날 수 있는 일을 말하는 문장은?",
+        "question_text_ko": "알맞은 문장을 고르세요.",
+        "options": [
+          "If it rains tomorrow, we'll stay home.",
+          "If I were a bird, I would fly to you.",
+          "If I had wings, I could fly.",
+          "If I were you, I'd call her."
+        ],
+        "correct_answer": "A",
+        "explanation": "If + 현재, will은 조건문(일어날 수 있는 일)이에요. 나머지는 사실과 반대인 상상이에요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "다음 중 어법상 올바른 문장은?",
+        "question_text_ko": "알맞은 문장을 고르세요.",
+        "options": [
+          "If I would have more time, I would travel more.",
+          "If I had more time, I would travel more.",
+          "If I have more time, I would travel more.",
+          "If I had more time, I will travel more."
+        ],
+        "correct_answer": "B",
+        "explanation": "가정법 과거는 If + 과거동사, would + 동사원형으로 짝을 맞춰요. would는 결과 쪽에만 써요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "\"If I had a car, I'd drive you home.\"에 숨은 사실은?",
+        "question_text_ko": "알맞은 것을 고르세요.",
+        "options": [
+          "I had a car yesterday.",
+          "I will have a car.",
+          "I don't have a car.",
+          "I have a car."
+        ],
+        "correct_answer": "C",
+        "explanation": "가정법 과거는 지금 사실과 반대예요. 차가 있다면 → 사실은 지금 차가 없어요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "\"If I had time, I could help you.\"와 뜻이 같은 문장은?",
+        "question_text_ko": "알맞은 것을 고르세요.",
+        "options": [
+          "I had time, so I helped you.",
+          "I have time, so I can help you.",
+          "I didn't have time, so I couldn't help you.",
+          "I don't have time, so I can't help you."
+        ],
+        "correct_answer": "D",
+        "explanation": "가정법 과거를 사실로 바꾸면 과거 → 현재, 긍정 ↔ 부정이에요. 과거 사실(didn't)이 아니라 지금 이야기예요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "'내가 너라면 걔한테 사실대로 말할 거야'를 바르게 옮긴 문장은?",
+        "question_text_ko": "알맞은 문장을 고르세요.",
+        "options": [
+          "If I were you, I'd tell her the truth.",
+          "If I am you, I will tell her the truth.",
+          "If I am you, I'd tell her the truth.",
+          "If I were you, I'll tell her the truth."
+        ],
+        "correct_answer": "A",
+        "explanation": "나는 네가 될 수 없으니 가정법: If I were you, 결과는 would(I'd)예요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If he ____ closer, he could visit us more often.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "lives",
+          "lived",
+          "will live",
+          "living"
+        ],
+        "correct_answer": "B",
+        "explanation": "결과 쪽이 could라서 가정법 과거예요. if절은 과거형 lived예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I don't know if it ____ tomorrow.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "rained",
+          "raining",
+          "will rain",
+          "to rain"
+        ],
+        "correct_answer": "C",
+        "explanation": "여기서 if는 '~인지'라는 뜻이라 조건이 아니에요. 그래서 미래 일에 will을 써요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If we ____ early, we'll get good seats.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "will leave",
+          "left",
+          "would leave",
+          "leave"
+        ],
+        "correct_answer": "D",
+        "explanation": "가능한 일이라 조건문, 조건의 if절은 현재시제예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "It would be nice if we ____ more time.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "had",
+          "have",
+          "will have",
+          "has"
+        ],
+        "correct_answer": "A",
+        "explanation": "현실(시간이 없다)과 반대인 바람이라 가정법, if 뒤는 과거형이에요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If I ____ rich, I would buy a big house.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "am",
+          "were",
+          "will be",
+          "be"
+        ],
+        "correct_answer": "B",
+        "explanation": "결과가 would인 가정법이에요. be동사는 주어와 상관없이 were예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "\"If I knew the answer, I would tell you.\"의 알맞은 해석은?",
+        "question_text_ko": "알맞은 해석을 고르세요.",
+        "options": [
+          "내가 답을 알았다면 너에게 말해 줬을 텐데.",
+          "내가 답을 알아서 너에게 말해 줬어.",
+          "내가 답을 안다면 너에게 말해 줄 텐데.",
+          "내가 답을 알게 되면 너에게 꼭 말할게."
+        ],
+        "correct_answer": "C",
+        "explanation": "가정법 과거는 모양만 과거, 뜻은 지금이에요. '~라면 ~할 텐데'로 해석해요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Let me know if you ____ late.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "will be running",
+          "were running",
+          "ran",
+          "are running"
+        ],
+        "correct_answer": "D",
+        "explanation": "앞으로의 일이지만 조건의 if절이라 현재(진행)형을 써요. Let me know if you're running late."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "다음 중 어법상 어색한 문장은?",
+        "question_text_ko": "어색한 문장을 고르세요.",
+        "options": [
+          "If it will snow tomorrow, we will build a snowman.",
+          "If it snows tomorrow, we will build a snowman.",
+          "If I were taller, I could reach it.",
+          "If you need anything, call me."
+        ],
+        "correct_answer": "A",
+        "explanation": "조건의 if절에는 will을 쓰지 않아요. If it snows tomorrow가 맞아요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If I ____ his address, I would send him a card.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "know",
+          "knew",
+          "will know",
+          "known"
+        ],
+        "correct_answer": "B",
+        "explanation": "결과가 would인 가정법 과거라 if절은 과거형 knew예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "복권 당첨이 거의 불가능하다고 생각하며 상상하는 문장은?",
+        "question_text_ko": "알맞은 문장을 고르세요.",
+        "options": [
+          "If I win the lottery, I'll travel the world.",
+          "If I will win the lottery, I'll travel the world.",
+          "If I won the lottery, I'd travel the world.",
+          "If I won the lottery, I'll travel the world."
+        ],
+        "correct_answer": "C",
+        "explanation": "거의 불가능하다고 보면 가정법 과거(If + 과거, would)예요. If I win은 당첨될 수도 있다고 보는 조건문이에요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "If she studied harder, she ____ pass the test.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "can",
+          "will",
+          "does",
+          "could"
+        ],
+        "correct_answer": "D",
+        "explanation": "if절이 과거형인 가정법이라 결과는 could(~할 수 있을 텐데) + 동사원형이에요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "If it ____ (rain) tomorrow, we will cancel the picnic.",
+        "question_text_ko": "괄호 안의 말을 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "rains",
+        "explanation": "조건의 if절은 미래 일이라도 현재시제예요. 주어 it이라 rains."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "If I ____ (be) you, I would apologize.",
+        "question_text_ko": "괄호 안의 말을 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "were",
+        "explanation": "가정법의 be동사는 주어와 상관없이 were예요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "If I ____ (have) a car, I would drive you home.",
+        "question_text_ko": "괄호 안의 말을 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "had",
+        "explanation": "결과가 would인 가정법 과거라 if절은 과거형 had예요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "If you ____ (leave) now, you will catch the bus.",
+        "question_text_ko": "괄호 안의 말을 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "leave",
+        "explanation": "가능한 일이라 조건문, if절은 현재시제 leave예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "If I ____ (know) her number, I would call her.",
+        "question_text_ko": "괄호 안의 말을 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "knew",
+        "explanation": "사실은 모르는 상상이라 가정법 과거, know의 과거형 knew예요."
+      }
+    },
+    {
+      "difficulty": 6,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "If I had more money, I ____ buy a new phone. (will / would)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "would",
+        "explanation": "if절이 과거형(had)인 가정법이라 결과는 would예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "If she ____ (need) help, she will ask you.",
+        "question_text_ko": "괄호 안의 말을 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "needs",
+        "explanation": "결과가 will인 조건문이라 if절은 현재시제, 주어 she라 needs예요."
+      }
+    },
+    {
+      "difficulty": 7,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "If we lived near the sea, we ____ go swimming every day. (can / could)",
+        "question_text_ko": "괄호 안에서 알맞은 말을 골라 빈칸에 쓰세요.",
+        "correct_answer": "could",
+        "explanation": "if절이 과거형(lived)인 가정법이라 결과는 could(~할 수 있을 텐데)예요."
+      }
+    }
+  ],
+  "lecture": {
+    "title": "조건문과 가정법의 차이 완벽 정리 | If I were you, will·would 구별법",
+    "youtube": "https://youtu.be/Q-xhpwAZ5C8",
+    "durationSec": 897
+  }
+}

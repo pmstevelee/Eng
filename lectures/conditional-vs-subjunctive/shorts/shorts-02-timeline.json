@@ -1,0 +1,692 @@
+{
+  "version": 1,
+  "totalMs": 47614,
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "startMs": 250,
+      "endMs": 3330,
+      "words": [
+        {
+          "text": "하면",
+          "startMs": 250,
+          "endMs": 541
+        },
+        {
+          "text": "알려",
+          "startMs": 686,
+          "endMs": 905
+        },
+        {
+          "text": "줘",
+          "startMs": 977,
+          "endMs": 1195
+        },
+        {
+          "text": "영어로",
+          "startMs": 1632,
+          "endMs": 2068
+        },
+        {
+          "text": "바로",
+          "startMs": 2214,
+          "endMs": 2359
+        },
+        {
+          "text": "말할",
+          "startMs": 2432,
+          "endMs": 2650
+        },
+        {
+          "text": "수",
+          "startMs": 2723,
+          "endMs": 2759
+        },
+        {
+          "text": "있나요?",
+          "startMs": 2795,
+          "endMs": 3330
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 3810,
+      "endMs": 7640,
+      "words": [
+        {
+          "text": "친구에게",
+          "startMs": 3810,
+          "endMs": 4392
+        },
+        {
+          "text": "하면",
+          "startMs": 4646,
+          "endMs": 4901
+        },
+        {
+          "text": "알려",
+          "startMs": 4974,
+          "endMs": 5265
+        },
+        {
+          "text": "줘라고",
+          "startMs": 5337,
+          "endMs": 6065
+        },
+        {
+          "text": "할",
+          "startMs": 6137,
+          "endMs": 6283
+        },
+        {
+          "text": "땐",
+          "startMs": 6355,
+          "endMs": 6719
+        },
+        {
+          "text": "이렇게",
+          "startMs": 6755,
+          "endMs": 7083
+        },
+        {
+          "text": "말해요.",
+          "startMs": 7155,
+          "endMs": 7640
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 7940,
+      "endMs": 9280,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 7940,
+          "endMs": 8170
+        },
+        {
+          "text": "me",
+          "startMs": 8210,
+          "endMs": 8250
+        },
+        {
+          "text": "know",
+          "startMs": 8330,
+          "endMs": 8490
+        },
+        {
+          "text": "if",
+          "startMs": 8570,
+          "endMs": 8730
+        },
+        {
+          "text": "you.",
+          "startMs": 8810,
+          "endMs": 9280
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 9580,
+      "endMs": 17120,
+      "words": [
+        {
+          "text": "앞으로",
+          "startMs": 9580,
+          "endMs": 10016
+        },
+        {
+          "text": "일어날",
+          "startMs": 10089,
+          "endMs": 10380
+        },
+        {
+          "text": "수",
+          "startMs": 10453,
+          "endMs": 10525
+        },
+        {
+          "text": "있는",
+          "startMs": 10635,
+          "endMs": 10744
+        },
+        {
+          "text": "일이라도,",
+          "startMs": 10816,
+          "endMs": 11762
+        },
+        {
+          "text": "이프",
+          "startMs": 11835,
+          "endMs": 12125
+        },
+        {
+          "text": "뒤에는",
+          "startMs": 12198,
+          "endMs": 12707
+        },
+        {
+          "text": "현재시제를",
+          "startMs": 12828,
+          "endMs": 13435
+        },
+        {
+          "text": "써요.",
+          "startMs": 13507,
+          "endMs": 14235
+        },
+        {
+          "text": "약속이나",
+          "startMs": 14380,
+          "endMs": 14889
+        },
+        {
+          "text": "부탁할",
+          "startMs": 14962,
+          "endMs": 15471
+        },
+        {
+          "text": "때",
+          "startMs": 15653,
+          "endMs": 15835
+        },
+        {
+          "text": "정말",
+          "startMs": 15907,
+          "endMs": 16344
+        },
+        {
+          "text": "자주",
+          "startMs": 16416,
+          "endMs": 16635
+        },
+        {
+          "text": "써요.",
+          "startMs": 16707,
+          "endMs": 17120
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 17600,
+      "endMs": 19570,
+      "words": [
+        {
+          "text": "예문",
+          "startMs": 17600,
+          "endMs": 17964
+        },
+        {
+          "text": "세",
+          "startMs": 18036,
+          "endMs": 18182
+        },
+        {
+          "text": "개,",
+          "startMs": 18255,
+          "endMs": 18691
+        },
+        {
+          "text": "바로",
+          "startMs": 18764,
+          "endMs": 18909
+        },
+        {
+          "text": "갈게요!",
+          "startMs": 18982,
+          "endMs": 19570
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 19870,
+      "endMs": 21520,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 19870,
+          "endMs": 20030
+        },
+        {
+          "text": "me",
+          "startMs": 20110,
+          "endMs": 20190
+        },
+        {
+          "text": "know",
+          "startMs": 20270,
+          "endMs": 20350
+        },
+        {
+          "text": "if",
+          "startMs": 20430,
+          "endMs": 20510
+        },
+        {
+          "text": "you",
+          "startMs": 20550,
+          "endMs": 20590
+        },
+        {
+          "text": "need",
+          "startMs": 20670,
+          "endMs": 20830
+        },
+        {
+          "text": "anything.",
+          "startMs": 21110,
+          "endMs": 21520
+        }
+      ]
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 21820,
+      "endMs": 23350,
+      "words": [
+        {
+          "text": "필요한",
+          "startMs": 21820,
+          "endMs": 22184
+        },
+        {
+          "text": "거",
+          "startMs": 22256,
+          "endMs": 22329
+        },
+        {
+          "text": "있으면",
+          "startMs": 22402,
+          "endMs": 22765
+        },
+        {
+          "text": "말해",
+          "startMs": 22911,
+          "endMs": 23350
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 23650,
+      "endMs": 25370,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 23650,
+          "endMs": 23890
+        },
+        {
+          "text": "me",
+          "startMs": 23930,
+          "endMs": 23970
+        },
+        {
+          "text": "know",
+          "startMs": 24050,
+          "endMs": 24210
+        },
+        {
+          "text": "if",
+          "startMs": 24290,
+          "endMs": 24370
+        },
+        {
+          "text": "you're",
+          "startMs": 24410,
+          "endMs": 24530
+        },
+        {
+          "text": "running",
+          "startMs": 24650,
+          "endMs": 24770
+        },
+        {
+          "text": "late.",
+          "startMs": 24850,
+          "endMs": 25370
+        }
+      ]
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 25670,
+      "endMs": 27510,
+      "words": [
+        {
+          "text": "늦을",
+          "startMs": 25670,
+          "endMs": 25961
+        },
+        {
+          "text": "것",
+          "startMs": 26034,
+          "endMs": 26106
+        },
+        {
+          "text": "같으면",
+          "startMs": 26179,
+          "endMs": 26761
+        },
+        {
+          "text": "알려",
+          "startMs": 26834,
+          "endMs": 27125
+        },
+        {
+          "text": "줘",
+          "startMs": 27234,
+          "endMs": 27510
+        }
+      ]
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 27810,
+      "endMs": 29500,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 27810,
+          "endMs": 27990
+        },
+        {
+          "text": "me",
+          "startMs": 28030,
+          "endMs": 28070
+        },
+        {
+          "text": "know",
+          "startMs": 28150,
+          "endMs": 28310
+        },
+        {
+          "text": "if",
+          "startMs": 28390,
+          "endMs": 28470
+        },
+        {
+          "text": "you",
+          "startMs": 28510,
+          "endMs": 28550
+        },
+        {
+          "text": "change",
+          "startMs": 28630,
+          "endMs": 28870
+        },
+        {
+          "text": "your",
+          "startMs": 28910,
+          "endMs": 28950
+        },
+        {
+          "text": "mind.",
+          "startMs": 29030,
+          "endMs": 29500
+        }
+      ]
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 29800,
+      "endMs": 31440,
+      "words": [
+        {
+          "text": "생각",
+          "startMs": 29800,
+          "endMs": 30091
+        },
+        {
+          "text": "바뀌면",
+          "startMs": 30236,
+          "endMs": 30745
+        },
+        {
+          "text": "알려",
+          "startMs": 30891,
+          "endMs": 31109
+        },
+        {
+          "text": "줘",
+          "startMs": 31218,
+          "endMs": 31440
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 31920,
+      "endMs": 33270,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 31920,
+          "endMs": 32356
+        },
+        {
+          "text": "따라",
+          "startMs": 32429,
+          "endMs": 32575
+        },
+        {
+          "text": "해",
+          "startMs": 32611,
+          "endMs": 32647
+        },
+        {
+          "text": "보세요!",
+          "startMs": 32720,
+          "endMs": 33270
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 33570,
+      "endMs": 35190,
+      "words": [
+        {
+          "text": "Let",
+          "startMs": 33570,
+          "endMs": 33810
+        },
+        {
+          "text": "me",
+          "startMs": 33850,
+          "endMs": 33890
+        },
+        {
+          "text": "know",
+          "startMs": 33970,
+          "endMs": 34050
+        },
+        {
+          "text": "if",
+          "startMs": 34130,
+          "endMs": 34210
+        },
+        {
+          "text": "you",
+          "startMs": 34250,
+          "endMs": 34290
+        },
+        {
+          "text": "need",
+          "startMs": 34370,
+          "endMs": 34530
+        },
+        {
+          "text": "anything.",
+          "startMs": 34810,
+          "endMs": 35190
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 37134
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 37614,
+      "endMs": 46414,
+      "words": [
+        {
+          "text": "친구랑",
+          "startMs": 37614,
+          "endMs": 38050
+        },
+        {
+          "text": "약속",
+          "startMs": 38159,
+          "endMs": 38341
+        },
+        {
+          "text": "잡을",
+          "startMs": 38414,
+          "endMs": 38705
+        },
+        {
+          "text": "때",
+          "startMs": 38887,
+          "endMs": 39069
+        },
+        {
+          "text": "이",
+          "startMs": 39141,
+          "endMs": 39287
+        },
+        {
+          "text": "패턴",
+          "startMs": 39359,
+          "endMs": 39796
+        },
+        {
+          "text": "꼭",
+          "startMs": 39905,
+          "endMs": 40014
+        },
+        {
+          "text": "한번",
+          "startMs": 40087,
+          "endMs": 40305
+        },
+        {
+          "text": "써",
+          "startMs": 40378,
+          "endMs": 40450
+        },
+        {
+          "text": "보세요.",
+          "startMs": 40523,
+          "endMs": 41250
+        },
+        {
+          "text": "자주",
+          "startMs": 41323,
+          "endMs": 41614
+        },
+        {
+          "text": "쓰면",
+          "startMs": 41687,
+          "endMs": 42050
+        },
+        {
+          "text": "정말",
+          "startMs": 42232,
+          "endMs": 42559
+        },
+        {
+          "text": "자연스러워져요.",
+          "startMs": 42632,
+          "endMs": 43869
+        },
+        {
+          "text": "더",
+          "startMs": 43941,
+          "endMs": 44087
+        },
+        {
+          "text": "자세한",
+          "startMs": 44159,
+          "endMs": 44450
+        },
+        {
+          "text": "설명은",
+          "startMs": 44559,
+          "endMs": 45105
+        },
+        {
+          "text": "위고업잉글리시에서!",
+          "startMs": 45178,
+          "endMs": 46414
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "startMs": 0,
+      "endMs": 3570
+    },
+    {
+      "id": "s2",
+      "startMs": 3570,
+      "endMs": 17360
+    },
+    {
+      "id": "s3",
+      "startMs": 17360,
+      "endMs": 31680
+    },
+    {
+      "id": "s4",
+      "startMs": 31680,
+      "endMs": 37374
+    },
+    {
+      "id": "s5",
+      "startMs": 37374,
+      "endMs": 47614
+    }
+  ],
+  "measured": true,
+  "audioFile": "narration.wav",
+  "loudnessLufs": -16.02,
+  "provider": "elevenlabs/eleven_v4"
+}
