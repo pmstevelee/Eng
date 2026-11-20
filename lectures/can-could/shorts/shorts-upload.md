@@ -5,7 +5,7 @@
 
 ---
 
-## 1편 · `shorts-01.mp4` (48초) — Can I get ~?
+## 1편 · `shorts-01.mp4` (51초) — Can I get ~?
 
 **제목** (27자)
 ```
@@ -32,7 +32,7 @@
 
 ---
 
-## 2편 · `shorts-02.mp4` (50초) — Could you ~?
+## 2편 · `shorts-02.mp4` (52초) — Could you ~?
 
 **제목** (31자)
 ```
@@ -59,7 +59,7 @@ Could you → '쿠쥬'처럼 이어서 말해 보세요 🎤
 
 ---
 
-## 3편 · `shorts-03.mp4` (55초) — I can't wait to ~!
+## 3편 · `shorts-03.mp4` (58초) — I can't wait to ~!
 
 **제목** (38자)
 ```
@@ -83,3 +83,16 @@ Could you → '쿠쥬'처럼 이어서 말해 보세요 🎤
 ```
 #shorts #영어회화 #Icantwaitto #감정표현 #생활영어 #영어패턴 #중학영어 #영어공부 #위고업잉글리시
 ```
+
+---
+
+## 업로드 결과 (2026-11-17, sooyoung 음성판)
+
+| 편 | 주소 |
+|---|---|
+| 1편 Can I get ~? | https://youtube.com/shorts/k6DomneB0gg |
+| 2편 Could you ~? | https://youtube.com/shorts/74vy6gGT5no |
+| 3편 I can't wait to ~! | https://youtube.com/shorts/PtRePfP81j8 |
+
+- 공개 · 아동용 아님 · 동영상 언어 한국어 · 태그 8개씩 · AI 사용 "예"(복제 음성 내레이션)
+- "관련 동영상"(본편 RAdyj1nzLu8 연결)은 채널 일회성 인증이 필요해 못 함 — 인증 후 Studio 동영상 세부정보 오른쪽 아래 "관련 동영상"에서 연결

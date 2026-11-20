@@ -29,3 +29,7 @@ anyone은 사람이라서 who로 이어요. 관계대명사의 개념은 본편 
 
 - YouTube Studio에서 "관련 동영상"에 본 강의를 연결하면 숏폼에서 본 강의로 바로 넘어갈 수 있어요.
 - 세로(9:16) 짧은 영상이라 자동으로 Shorts로 올라가요.
+
+## 업로드 기록
+
+- 2026-11-17 공개 게시 (sooyoung 음성판): https://youtube.com/shorts/HBofl5kz6Uk

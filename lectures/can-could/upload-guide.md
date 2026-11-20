@@ -5,9 +5,9 @@
 | 채널 | 파일 | 함께 쓸 글 |
 |---|---|---|
 | YouTube 본편 | `output.mp4` (14:43, 1440p) · `thumbnail.png` · `subtitles.srt` | `youtube.md` (제목 후보 3개 · 설명 · 챕터 · 태그) |
-| YouTube 숏폼 1 | `shorts/shorts-01.mp4` (48초) — Can I get ~? | `shorts/shorts-upload.md` 1편 |
-| YouTube 숏폼 2 | `shorts/shorts-02.mp4` (50초) — Could you ~? | `shorts/shorts-upload.md` 2편 |
-| YouTube 숏폼 3 | `shorts/shorts-03.mp4` (55초) — I can't wait to ~! | `shorts/shorts-upload.md` 3편 |
+| YouTube 숏폼 1 | `shorts/shorts-01.mp4` (51초) — Can I get ~? | `shorts/shorts-upload.md` 1편 |
+| YouTube 숏폼 2 | `shorts/shorts-02.mp4` (52초) — Could you ~? | `shorts/shorts-upload.md` 2편 |
+| YouTube 숏폼 3 | `shorts/shorts-03.mp4` (58초) — I can't wait to ~! | `shorts/shorts-upload.md` 3편 |
 | 인스타그램 | `cardnews/card-01.png` ~ `card-10.png` (1080×1350, 순서대로) | `cardnews/instagram-caption.md` |
 | 쓰레드 | 같은 카드 이미지 | `cardnews/threads-post.md` |
 

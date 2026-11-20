@@ -1,43 +1,43 @@
 {
   "version": 1,
-  "totalMs": 55126,
+  "totalMs": 57476,
   "segments": [
     {
       "id": "s1-1",
       "slideId": "s1",
       "lang": "ko",
       "startMs": 250,
-      "endMs": 3070,
+      "endMs": 3150,
       "words": [
         {
           "text": "빨리",
           "startMs": 250,
-          "endMs": 531
+          "endMs": 541
         },
         {
           "text": "하고",
-          "startMs": 640,
-          "endMs": 749
+          "startMs": 650,
+          "endMs": 759
         },
         {
           "text": "싶어!",
-          "startMs": 858,
-          "endMs": 1622
+          "startMs": 868,
+          "endMs": 1632
         },
         {
           "text": "영어로",
-          "startMs": 1767,
-          "endMs": 2204
+          "startMs": 1777,
+          "endMs": 2214
         },
         {
           "text": "바로",
-          "startMs": 2276,
-          "endMs": 2495
+          "startMs": 2286,
+          "endMs": 2505
         },
         {
           "text": "나오나요?",
-          "startMs": 2567,
-          "endMs": 3070
+          "startMs": 2577,
+          "endMs": 3150
         }
       ]
     },
@@ -45,28 +45,28 @@
       "id": "s2-1",
       "slideId": "s2",
       "lang": "ko",
-      "startMs": 3550,
-      "endMs": 5400,
+      "startMs": 3630,
+      "endMs": 5640,
       "words": [
         {
           "text": "오늘",
-          "startMs": 3550,
-          "endMs": 3841
+          "startMs": 3630,
+          "endMs": 3921
         },
         {
           "text": "배울",
-          "startMs": 3914,
-          "endMs": 4059
+          "startMs": 3994,
+          "endMs": 4212
         },
         {
           "text": "패턴은",
-          "startMs": 4205,
-          "endMs": 4641
+          "startMs": 4285,
+          "endMs": 4794
         },
         {
           "text": "이거예요.",
-          "startMs": 4786,
-          "endMs": 5400
+          "startMs": 4939,
+          "endMs": 5640
         }
       ]
     },
@@ -74,28 +74,28 @@
       "id": "s2-2",
       "slideId": "s2",
       "lang": "en",
-      "startMs": 5700,
-      "endMs": 7280,
+      "startMs": 5940,
+      "endMs": 7520,
       "words": [
         {
           "text": "I",
-          "startMs": 5700,
-          "endMs": 5940
+          "startMs": 5940,
+          "endMs": 6180
         },
         {
           "text": "can't",
-          "startMs": 6020,
-          "endMs": 6340
+          "startMs": 6260,
+          "endMs": 6580
         },
         {
           "text": "wait",
-          "startMs": 6420,
-          "endMs": 6740
+          "startMs": 6660,
+          "endMs": 6980
         },
         {
           "text": "to!",
-          "startMs": 6940,
-          "endMs": 7280
+          "startMs": 7180,
+          "endMs": 7520
         }
       ],
       "type": "pattern"
@@ -104,83 +104,83 @@
       "id": "s2-3",
       "slideId": "s2",
       "lang": "ko",
-      "startMs": 7580,
-      "endMs": 14680,
+      "startMs": 7820,
+      "endMs": 15580,
       "words": [
         {
           "text": "너무",
-          "startMs": 7580,
-          "endMs": 7944
+          "startMs": 7820,
+          "endMs": 8184
         },
         {
           "text": "기대돼서",
-          "startMs": 8016,
-          "endMs": 8598
+          "startMs": 8256,
+          "endMs": 8911
         },
         {
           "text": "기다릴",
-          "startMs": 8671,
-          "endMs": 8962
+          "startMs": 8984,
+          "endMs": 9347
         },
         {
           "text": "수가",
-          "startMs": 9035,
-          "endMs": 9180
+          "startMs": 9420,
+          "endMs": 9565
         },
         {
           "text": "없을",
-          "startMs": 9253,
-          "endMs": 9616
+          "startMs": 9638,
+          "endMs": 10002
         },
         {
           "text": "때",
-          "startMs": 9689,
-          "endMs": 9762
+          "startMs": 10075,
+          "endMs": 10147
         },
         {
           "text": "쓰는",
-          "startMs": 9835,
-          "endMs": 9980
+          "startMs": 10220,
+          "endMs": 10365
         },
         {
           "text": "말이에요.",
-          "startMs": 10053,
-          "endMs": 11071
+          "startMs": 10438,
+          "endMs": 11529
         },
         {
           "text": "친구와의",
-          "startMs": 11216,
-          "endMs": 11580
+          "startMs": 11602,
+          "endMs": 12111
         },
         {
           "text": "약속,",
-          "startMs": 11725,
-          "endMs": 12307
+          "startMs": 12184,
+          "endMs": 12911
         },
         {
           "text": "여행,",
-          "startMs": 12380,
-          "endMs": 12889
+          "startMs": 12984,
+          "endMs": 13565
         },
         {
           "text": "콘서트",
-          "startMs": 12962,
-          "endMs": 13325
+          "startMs": 13675,
+          "endMs": 14002
         },
         {
           "text": "얘기할",
-          "startMs": 13398,
-          "endMs": 13689
+          "startMs": 14075,
+          "endMs": 14511
         },
         {
           "text": "때",
-          "startMs": 13762,
-          "endMs": 13980
+          "startMs": 14656,
+          "endMs": 14802
         },
         {
           "text": "딱이에요.",
-          "startMs": 14053,
-          "endMs": 14680
+          "startMs": 14875,
+          "endMs": 15580
         }
       ]
     },
@@ -188,13 +188,13 @@
       "id": "s2-3b",
       "slideId": "s2",
       "lang": "en",
-      "startMs": 14770,
-      "endMs": 15320,
+      "startMs": 15670,
+      "endMs": 16220,
       "words": [
         {
           "text": "to",
-          "startMs": 14770,
-          "endMs": 15320
+          "startMs": 15670,
+          "endMs": 16220
         }
       ]
     },
@@ -202,23 +202,23 @@
       "id": "s2-3c",
       "slideId": "s2",
       "lang": "ko",
-      "startMs": 15410,
-      "endMs": 17280,
+      "startMs": 16310,
+      "endMs": 18290,
       "words": [
         {
           "text": "뒤에는",
-          "startMs": 15410,
-          "endMs": 16055
+          "startMs": 16310,
+          "endMs": 16955
         },
         {
           "text": "동사원형을",
-          "startMs": 16200,
-          "endMs": 16782
+          "startMs": 17027,
+          "endMs": 17755
         },
         {
           "text": "써요.",
-          "startMs": 16927,
-          "endMs": 17280
+          "startMs": 17827,
+          "endMs": 18290
         }
       ]
     },
@@ -226,33 +226,33 @@
       "id": "s3-1",
       "slideId": "s3",
       "lang": "ko",
-      "startMs": 17760,
-      "endMs": 19640,
+      "startMs": 18770,
+      "endMs": 20770,
       "words": [
         {
           "text": "예문",
-          "startMs": 17760,
-          "endMs": 18124
+          "startMs": 18770,
+          "endMs": 19134
         },
         {
           "text": "세",
-          "startMs": 18196,
-          "endMs": 18269
+          "startMs": 19279,
+          "endMs": 19352
         },
         {
           "text": "개,",
-          "startMs": 18342,
-          "endMs": 18851
+          "startMs": 19425,
+          "endMs": 19934
         },
         {
           "text": "바로",
-          "startMs": 18924,
-          "endMs": 19069
+          "startMs": 20006,
+          "endMs": 20152
         },
         {
           "text": "갈게요!",
-          "startMs": 19142,
-          "endMs": 19640
+          "startMs": 20225,
+          "endMs": 20770
         }
       ]
     },
@@ -260,38 +260,38 @@
       "id": "s3-2",
       "slideId": "s3",
       "lang": "en",
-      "startMs": 19940,
-      "endMs": 21790,
+      "startMs": 21070,
+      "endMs": 22920,
       "words": [
         {
           "text": "I",
-          "startMs": 19940,
-          "endMs": 20100
+          "startMs": 21070,
+          "endMs": 21230
         },
         {
           "text": "can't",
-          "startMs": 20180,
-          "endMs": 20500
+          "startMs": 21310,
+          "endMs": 21630
         },
         {
           "text": "wait",
-          "startMs": 20660,
-          "endMs": 20900
+          "startMs": 21790,
+          "endMs": 22030
         },
         {
           "text": "to",
-          "startMs": 20980,
-          "endMs": 21060
+          "startMs": 22110,
+          "endMs": 22190
         },
         {
           "text": "see",
-          "startMs": 21140,
-          "endMs": 21300
+          "startMs": 22270,
+          "endMs": 22430
         },
         {
           "text": "you!",
-          "startMs": 21380,
-          "endMs": 21790
+          "startMs": 22510,
+          "endMs": 22920
         }
       ]
     },
@@ -299,23 +299,23 @@
       "id": "s3-3",
       "slideId": "s3",
       "lang": "ko",
-      "startMs": 22090,
-      "endMs": 23380,
+      "startMs": 23220,
+      "endMs": 24580,
       "words": [
         {
           "text": "빨리",
-          "startMs": 22090,
-          "endMs": 22371
+          "startMs": 23220,
+          "endMs": 23511
         },
         {
           "text": "보고",
-          "startMs": 22444,
-          "endMs": 22662
+          "startMs": 23584,
+          "endMs": 23802
         },
         {
           "text": "싶어!",
-          "startMs": 22771,
-          "endMs": 23380
+          "startMs": 23947,
+          "endMs": 24580
         }
       ]
     },
@@ -323,43 +323,43 @@
       "id": "s3-4",
       "slideId": "s3",
       "lang": "en",
-      "startMs": 23680,
-      "endMs": 26170,
+      "startMs": 24880,
+      "endMs": 27370,
       "words": [
         {
           "text": "I",
-          "startMs": 23680,
-          "endMs": 23920
-        },
-        {
-          "text": "can't",
-          "startMs": 24000,
-          "endMs": 24400
-        },
-        {
-          "text": "wait",
-          "startMs": 24480,
-          "endMs": 24720
-        },
-        {
-          "text": "to",
-          "startMs": 24800,
-          "endMs": 24880
-        },
-        {
-          "text": "go",
-          "startMs": 24960,
-          "endMs": 25040
-        },
-        {
-          "text": "on",
-          "startMs": 25080,
+          "startMs": 24880,
           "endMs": 25120
         },
         {
-          "text": "vacation!",
+          "text": "can't",
           "startMs": 25200,
-          "endMs": 26170
+          "endMs": 25600
+        },
+        {
+          "text": "wait",
+          "startMs": 25680,
+          "endMs": 25920
+        },
+        {
+          "text": "to",
+          "startMs": 26000,
+          "endMs": 26080
+        },
+        {
+          "text": "go",
+          "startMs": 26160,
+          "endMs": 26240
+        },
+        {
+          "text": "on",
+          "startMs": 26280,
+          "endMs": 26320
+        },
+        {
+          "text": "vacation!",
+          "startMs": 26400,
+          "endMs": 27370
         }
       ]
     },
@@ -367,33 +367,33 @@
       "id": "s3-5",
       "slideId": "s3",
       "lang": "ko",
-      "startMs": 26470,
-      "endMs": 28450,
+      "startMs": 27670,
+      "endMs": 29830,
       "words": [
         {
           "text": "휴가",
-          "startMs": 26470,
-          "endMs": 26751
+          "startMs": 27670,
+          "endMs": 27961
         },
         {
           "text": "가는",
-          "startMs": 26824,
-          "endMs": 27042
+          "startMs": 28034,
+          "endMs": 28252
         },
         {
           "text": "게",
-          "startMs": 27187,
-          "endMs": 27333
+          "startMs": 28325,
+          "endMs": 28543
         },
         {
           "text": "너무",
-          "startMs": 27478,
-          "endMs": 27696
+          "startMs": 28688,
+          "endMs": 28906
         },
         {
           "text": "기다려져!",
-          "startMs": 27769,
-          "endMs": 28450
+          "startMs": 28979,
+          "endMs": 29830
         }
       ]
     },
@@ -401,48 +401,48 @@
       "id": "s3-6",
       "slideId": "s3",
       "lang": "en",
-      "startMs": 28750,
-      "endMs": 31210,
+      "startMs": 30130,
+      "endMs": 32590,
       "words": [
         {
           "text": "I",
-          "startMs": 28750,
-          "endMs": 28910
+          "startMs": 30130,
+          "endMs": 30290
         },
         {
           "text": "can't",
-          "startMs": 28990,
-          "endMs": 29310
+          "startMs": 30370,
+          "endMs": 30690
         },
         {
           "text": "wait",
-          "startMs": 29390,
-          "endMs": 29630
+          "startMs": 30770,
+          "endMs": 31010
         },
         {
           "text": "to",
-          "startMs": 29710,
-          "endMs": 29790
+          "startMs": 31090,
+          "endMs": 31170
         },
         {
           "text": "try",
-          "startMs": 29910,
-          "endMs": 30030
+          "startMs": 31290,
+          "endMs": 31410
         },
         {
           "text": "that",
-          "startMs": 30110,
-          "endMs": 30190
+          "startMs": 31490,
+          "endMs": 31570
         },
         {
           "text": "new",
-          "startMs": 30270,
-          "endMs": 30350
+          "startMs": 31650,
+          "endMs": 31730
         },
         {
           "text": "restaurant!",
-          "startMs": 30430,
-          "endMs": 31210
+          "startMs": 31810,
+          "endMs": 32590
         }
       ]
     },
@@ -450,43 +450,43 @@
       "id": "s3-7",
       "slideId": "s3",
       "lang": "ko",
-      "startMs": 31510,
-      "endMs": 33840,
+      "startMs": 32890,
+      "endMs": 35370,
       "words": [
         {
           "text": "그",
-          "startMs": 31510,
-          "endMs": 31655
+          "startMs": 32890,
+          "endMs": 33035
         },
         {
           "text": "새",
-          "startMs": 31946,
-          "endMs": 32092
+          "startMs": 33254,
+          "endMs": 33472
         },
         {
           "text": "식당",
-          "startMs": 32201,
-          "endMs": 32528
+          "startMs": 33581,
+          "endMs": 33981
         },
         {
           "text": "빨리",
-          "startMs": 32746,
-          "endMs": 32965
+          "startMs": 34126,
+          "endMs": 34417
         },
         {
           "text": "가",
-          "startMs": 33037,
-          "endMs": 33110
+          "startMs": 34490,
+          "endMs": 34563
         },
         {
           "text": "보고",
-          "startMs": 33219,
-          "endMs": 33328
+          "startMs": 34635,
+          "endMs": 34781
         },
         {
           "text": "싶어!",
-          "startMs": 33437,
-          "endMs": 33840
+          "startMs": 34890,
+          "endMs": 35370
         }
       ]
     },
@@ -494,38 +494,38 @@
       "id": "s4-1",
       "slideId": "s4",
       "lang": "ko",
-      "startMs": 34320,
-      "endMs": 37070,
+      "startMs": 35850,
+      "endMs": 38870,
       "words": [
         {
           "text": "이제",
-          "startMs": 34320,
-          "endMs": 34684
+          "startMs": 35850,
+          "endMs": 36214
         },
         {
           "text": "따라",
-          "startMs": 34756,
-          "endMs": 34865
+          "startMs": 36286,
+          "endMs": 36432
         },
         {
           "text": "해",
-          "startMs": 34902,
-          "endMs": 34975
+          "startMs": 36505,
+          "endMs": 36541
         },
         {
           "text": "보세요!",
-          "startMs": 35047,
-          "endMs": 35847
+          "startMs": 36577,
+          "endMs": 37450
         },
         {
           "text": "먼저",
-          "startMs": 35920,
-          "endMs": 36429
+          "startMs": 37595,
+          "endMs": 38105
         },
         {
           "text": "천천히.",
-          "startMs": 36538,
-          "endMs": 37070
+          "startMs": 38323,
+          "endMs": 38870
         }
       ]
     },
@@ -533,60 +533,60 @@
       "id": "s4-2",
       "slideId": "s4",
       "lang": "en",
-      "startMs": 37370,
-      "endMs": 39490,
+      "startMs": 39170,
+      "endMs": 41290,
       "words": [
         {
           "text": "I",
-          "startMs": 37370,
-          "endMs": 37558
+          "startMs": 39170,
+          "endMs": 39358
         },
         {
           "text": "can't",
-          "startMs": 37652,
-          "endMs": 38029
+          "startMs": 39452,
+          "endMs": 39829
         },
         {
           "text": "wait",
-          "startMs": 38123,
-          "endMs": 38405
+          "startMs": 39923,
+          "endMs": 40205
         },
         {
           "text": "to",
-          "startMs": 38499,
-          "endMs": 38688
+          "startMs": 40299,
+          "endMs": 40488
         },
         {
           "text": "see",
-          "startMs": 38829,
-          "endMs": 38970
+          "startMs": 40629,
+          "endMs": 40770
         },
         {
           "text": "you!",
-          "startMs": 39158,
-          "endMs": 39490
+          "startMs": 40958,
+          "endMs": 41290
         }
       ],
       "type": "repeat",
       "speed": 0.85,
-      "pauseEndMs": 42034
+      "pauseEndMs": 43834
     },
     {
       "id": "s4-3",
       "slideId": "s4",
       "lang": "ko",
-      "startMs": 42334,
-      "endMs": 43734,
+      "startMs": 44134,
+      "endMs": 45634,
       "words": [
         {
           "text": "이번엔",
-          "startMs": 42334,
-          "endMs": 42916
+          "startMs": 44134,
+          "endMs": 44716
         },
         {
           "text": "자연스럽게!",
-          "startMs": 42989,
-          "endMs": 43734
+          "startMs": 44789,
+          "endMs": 45634
         }
       ]
     },
@@ -594,105 +594,105 @@
       "id": "s4-4",
       "slideId": "s4",
       "lang": "en",
-      "startMs": 44034,
-      "endMs": 45794,
+      "startMs": 45934,
+      "endMs": 47694,
       "words": [
         {
           "text": "I",
-          "startMs": 44034,
-          "endMs": 44194
+          "startMs": 45934,
+          "endMs": 46094
         },
         {
           "text": "can't",
-          "startMs": 44274,
-          "endMs": 44594
+          "startMs": 46174,
+          "endMs": 46494
         },
         {
           "text": "wait",
-          "startMs": 44674,
-          "endMs": 44914
+          "startMs": 46574,
+          "endMs": 46814
         },
         {
           "text": "to",
-          "startMs": 44994,
-          "endMs": 45074
+          "startMs": 46894,
+          "endMs": 46974
         },
         {
           "text": "see",
-          "startMs": 45154,
-          "endMs": 45314
+          "startMs": 47054,
+          "endMs": 47214
         },
         {
           "text": "you!",
-          "startMs": 45394,
-          "endMs": 45794
+          "startMs": 47294,
+          "endMs": 47694
         }
       ],
       "type": "repeat",
       "speed": 1,
-      "pauseEndMs": 47906
+      "pauseEndMs": 49806
     },
     {
       "id": "s5-1",
       "slideId": "s5",
       "lang": "ko",
-      "startMs": 48386,
-      "endMs": 53926,
+      "startMs": 50286,
+      "endMs": 56276,
       "words": [
         {
           "text": "기대되는",
-          "startMs": 48386,
-          "endMs": 48895
+          "startMs": 50286,
+          "endMs": 50795
         },
         {
           "text": "일,",
-          "startMs": 48968,
-          "endMs": 49404
+          "startMs": 50941,
+          "endMs": 51377
         },
         {
           "text": "오늘",
-          "startMs": 49477,
-          "endMs": 49695
+          "startMs": 51450,
+          "endMs": 51668
         },
         {
           "text": "패턴으로",
-          "startMs": 49768,
-          "endMs": 50277
+          "startMs": 51741,
+          "endMs": 52322
         },
         {
           "text": "바로",
-          "startMs": 50350,
-          "endMs": 50568
+          "startMs": 52468,
+          "endMs": 52613
         },
         {
           "text": "말해",
-          "startMs": 50641,
-          "endMs": 50750
+          "startMs": 52686,
+          "endMs": 52868
         },
         {
           "text": "보세요.",
-          "startMs": 50786,
-          "endMs": 51513
+          "startMs": 52904,
+          "endMs": 53704
         },
         {
           "text": "더",
-          "startMs": 51586,
-          "endMs": 51659
+          "startMs": 53777,
+          "endMs": 53922
         },
         {
           "text": "자세한",
-          "startMs": 51731,
-          "endMs": 52022
+          "startMs": 53995,
+          "endMs": 54286
         },
         {
           "text": "설명은",
-          "startMs": 52095,
-          "endMs": 52677
+          "startMs": 54359,
+          "endMs": 54941
         },
         {
           "text": "위고업잉글리시에서!",
-          "startMs": 52750,
-          "endMs": 53926
+          "startMs": 55013,
+          "endMs": 56276
         }
       ]
     }
@@ -701,31 +701,31 @@
     {
       "id": "s1",
       "startMs": 0,
-      "endMs": 3310
+      "endMs": 3390
     },
     {
       "id": "s2",
-      "startMs": 3310,
-      "endMs": 17520
+      "startMs": 3390,
+      "endMs": 18530
     },
     {
       "id": "s3",
-      "startMs": 17520,
-      "endMs": 34080
+      "startMs": 18530,
+      "endMs": 35610
     },
     {
       "id": "s4",
-      "startMs": 34080,
-      "endMs": 48146
+      "startMs": 35610,
+      "endMs": 50046
     },
     {
       "id": "s5",
-      "startMs": 48146,
-      "endMs": 55126
+      "startMs": 50046,
+      "endMs": 57476
     }
   ],
   "measured": true,
   "audioFile": "narration.wav",
-  "loudnessLufs": -16.18,
+  "loudnessLufs": -16.1,
   "provider": "elevenlabs/eleven_v4"
 }
