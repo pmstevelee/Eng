@@ -1,0 +1,587 @@
+{
+  "version": 1,
+  "totalMs": 51145,
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "startMs": 250,
+      "endMs": 2680,
+      "words": [
+        {
+          "text": "신나겠다!",
+          "startMs": 250,
+          "endMs": 1341
+        },
+        {
+          "text": "영어로",
+          "startMs": 1486,
+          "endMs": 1850
+        },
+        {
+          "text": "바로",
+          "startMs": 1923,
+          "endMs": 2068
+        },
+        {
+          "text": "나오나요?",
+          "startMs": 2141,
+          "endMs": 2680
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 3160,
+      "endMs": 5150,
+      "words": [
+        {
+          "text": "이럴",
+          "startMs": 3160,
+          "endMs": 3451
+        },
+        {
+          "text": "땐",
+          "startMs": 3669,
+          "endMs": 3887
+        },
+        {
+          "text": "이",
+          "startMs": 3960,
+          "endMs": 4105
+        },
+        {
+          "text": "패턴",
+          "startMs": 4215,
+          "endMs": 4396
+        },
+        {
+          "text": "하나면",
+          "startMs": 4469,
+          "endMs": 4760
+        },
+        {
+          "text": "돼요.",
+          "startMs": 4833,
+          "endMs": 5150
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 5450,
+      "endMs": 6550,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 5450,
+          "endMs": 5750
+        },
+        {
+          "text": "sounds!",
+          "startMs": 5830,
+          "endMs": 6550
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 6850,
+      "endMs": 19460,
+      "words": [
+        {
+          "text": "뜻은,",
+          "startMs": 6850,
+          "endMs": 7495
+        },
+        {
+          "text": "그거",
+          "startMs": 7640,
+          "endMs": 8004
+        },
+        {
+          "text": "뭐뭐",
+          "startMs": 8076,
+          "endMs": 8295
+        },
+        {
+          "text": "하겠다.",
+          "startMs": 8549,
+          "endMs": 9313
+        },
+        {
+          "text": "상대의",
+          "startMs": 9385,
+          "endMs": 9822
+        },
+        {
+          "text": "계획이나",
+          "startMs": 9967,
+          "endMs": 10476
+        },
+        {
+          "text": "제안에",
+          "startMs": 10549,
+          "endMs": 10840
+        },
+        {
+          "text": "반응할",
+          "startMs": 10913,
+          "endMs": 11276
+        },
+        {
+          "text": "때",
+          "startMs": 11349,
+          "endMs": 11640
+        },
+        {
+          "text": "정말",
+          "startMs": 11785,
+          "endMs": 12004
+        },
+        {
+          "text": "자주",
+          "startMs": 12076,
+          "endMs": 12295
+        },
+        {
+          "text": "써요.",
+          "startMs": 12367,
+          "endMs": 13167
+        },
+        {
+          "text": "빈칸에는",
+          "startMs": 13240,
+          "endMs": 13895
+        },
+        {
+          "text": "감정을",
+          "startMs": 13967,
+          "endMs": 14367
+        },
+        {
+          "text": "일으키는",
+          "startMs": 14404,
+          "endMs": 14840
+        },
+        {
+          "text": "현재분사,",
+          "startMs": 14913,
+          "endMs": 15713
+        },
+        {
+          "text": "아이엔지를",
+          "startMs": 15785,
+          "endMs": 16295
+        },
+        {
+          "text": "넣어요.",
+          "startMs": 16367,
+          "endMs": 17095
+        },
+        {
+          "text": "계획이",
+          "startMs": 17240,
+          "endMs": 17749
+        },
+        {
+          "text": "나를",
+          "startMs": 17822,
+          "endMs": 18040
+        },
+        {
+          "text": "신나게",
+          "startMs": 18149,
+          "endMs": 18404
+        },
+        {
+          "text": "만드는",
+          "startMs": 18476,
+          "endMs": 18767
+        },
+        {
+          "text": "쪽이니까요.",
+          "startMs": 18840,
+          "endMs": 19460
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 19940,
+      "endMs": 21827,
+      "words": [
+        {
+          "text": "예문",
+          "startMs": 19940,
+          "endMs": 20304
+        },
+        {
+          "text": "세",
+          "startMs": 20376,
+          "endMs": 20449
+        },
+        {
+          "text": "개,",
+          "startMs": 20522,
+          "endMs": 21031
+        },
+        {
+          "text": "바로",
+          "startMs": 21104,
+          "endMs": 21249
+        },
+        {
+          "text": "갈게요!",
+          "startMs": 21322,
+          "endMs": 21827
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 22127,
+      "endMs": 23587,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 22127,
+          "endMs": 22377
+        },
+        {
+          "text": "sounds",
+          "startMs": 22497,
+          "endMs": 22617
+        },
+        {
+          "text": "exciting!",
+          "startMs": 22697,
+          "endMs": 23587
+        }
+      ]
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 23887,
+      "endMs": 25177,
+      "words": [
+        {
+          "text": "그거",
+          "startMs": 23887,
+          "endMs": 24178
+        },
+        {
+          "text": "신나겠다!",
+          "startMs": 24323,
+          "endMs": 25177
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 25477,
+      "endMs": 26927,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 25477,
+          "endMs": 25747
+        },
+        {
+          "text": "sounds",
+          "startMs": 25907,
+          "endMs": 26067
+        },
+        {
+          "text": "interesting.",
+          "startMs": 26147,
+          "endMs": 26927
+        }
+      ]
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 27227,
+      "endMs": 28517,
+      "words": [
+        {
+          "text": "그거",
+          "startMs": 27227,
+          "endMs": 27736
+        },
+        {
+          "text": "흥미로운데!",
+          "startMs": 27845,
+          "endMs": 28517
+        }
+      ]
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 28817,
+      "endMs": 30607,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 28817,
+          "endMs": 29077
+        },
+        {
+          "text": "sounds",
+          "startMs": 29237,
+          "endMs": 29397
+        },
+        {
+          "text": "amazing!",
+          "startMs": 29477,
+          "endMs": 30607
+        }
+      ]
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 30907,
+      "endMs": 32567,
+      "words": [
+        {
+          "text": "그거",
+          "startMs": 30907,
+          "endMs": 31271
+        },
+        {
+          "text": "진짜",
+          "startMs": 31416,
+          "endMs": 31707
+        },
+        {
+          "text": "멋지다!",
+          "startMs": 31852,
+          "endMs": 32567
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 33047,
+      "endMs": 34277,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 33047,
+          "endMs": 33411
+        },
+        {
+          "text": "따라",
+          "startMs": 33483,
+          "endMs": 33665
+        },
+        {
+          "text": "해",
+          "startMs": 33702,
+          "endMs": 33774
+        },
+        {
+          "text": "보세요!",
+          "startMs": 33847,
+          "endMs": 34277
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 34577,
+      "endMs": 36067,
+      "words": [
+        {
+          "text": "That",
+          "startMs": 34577,
+          "endMs": 34827
+        },
+        {
+          "text": "sounds",
+          "startMs": 34947,
+          "endMs": 35067
+        },
+        {
+          "text": "exciting!",
+          "startMs": 35147,
+          "endMs": 36067
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 37855
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 38335,
+      "endMs": 49945,
+      "words": [
+        {
+          "text": "신나겠다,",
+          "startMs": 38335,
+          "endMs": 39353
+        },
+        {
+          "text": "재밌겠다,",
+          "startMs": 39426,
+          "endMs": 40299
+        },
+        {
+          "text": "멋지다.",
+          "startMs": 40444,
+          "endMs": 41390
+        },
+        {
+          "text": "빈칸만",
+          "startMs": 41499,
+          "endMs": 41826
+        },
+        {
+          "text": "바꾸면",
+          "startMs": 41971,
+          "endMs": 42408
+        },
+        {
+          "text": "다",
+          "startMs": 42480,
+          "endMs": 42626
+        },
+        {
+          "text": "말할",
+          "startMs": 42699,
+          "endMs": 42917
+        },
+        {
+          "text": "수",
+          "startMs": 42953,
+          "endMs": 42990
+        },
+        {
+          "text": "있어요.",
+          "startMs": 43062,
+          "endMs": 43862
+        },
+        {
+          "text": "친구가",
+          "startMs": 43935,
+          "endMs": 44371
+        },
+        {
+          "text": "계획을",
+          "startMs": 44444,
+          "endMs": 44735
+        },
+        {
+          "text": "말하면",
+          "startMs": 44808,
+          "endMs": 45317
+        },
+        {
+          "text": "오늘",
+          "startMs": 45390,
+          "endMs": 45608
+        },
+        {
+          "text": "패턴으로",
+          "startMs": 45680,
+          "endMs": 46190
+        },
+        {
+          "text": "바로",
+          "startMs": 46262,
+          "endMs": 46480
+        },
+        {
+          "text": "반응해",
+          "startMs": 46553,
+          "endMs": 46771
+        },
+        {
+          "text": "보세요.",
+          "startMs": 46844,
+          "endMs": 47571
+        },
+        {
+          "text": "더",
+          "startMs": 47644,
+          "endMs": 47790
+        },
+        {
+          "text": "자세한",
+          "startMs": 47862,
+          "endMs": 48153
+        },
+        {
+          "text": "설명은",
+          "startMs": 48226,
+          "endMs": 48735
+        },
+        {
+          "text": "위고업잉글리시에서!",
+          "startMs": 48808,
+          "endMs": 49945
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "startMs": 0,
+      "endMs": 2920
+    },
+    {
+      "id": "s2",
+      "startMs": 2920,
+      "endMs": 19700
+    },
+    {
+      "id": "s3",
+      "startMs": 19700,
+      "endMs": 32807
+    },
+    {
+      "id": "s4",
+      "startMs": 32807,
+      "endMs": 38095
+    },
+    {
+      "id": "s5",
+      "startMs": 38095,
+      "endMs": 51145
+    }
+  ],
+  "measured": true,
+  "audioFile": "narration.wav",
+  "loudnessLufs": -16.12,
+  "provider": "elevenlabs/eleven_v4"
+}

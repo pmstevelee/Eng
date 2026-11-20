@@ -1,0 +1,596 @@
+{
+  "code": "G07-05-01",
+  "summary": "분사는 동사를 형용사처럼 쓰는 모양이에요. 현재분사(동사원형 + -ing)는 '~하는, ~하고 있는'으로 명사가 행동을 직접 할 때, 과거분사(p.p.)는 '~된, ~당한'으로 명사가 행동을 받을 때 써요. 분사는 명사 앞에서 명사를 꾸미거나 be동사 뒤에서 주어를 설명해요. 감정을 일으키는 쪽은 -ing, 느끼는 쪽은 -ed예요.",
+  "rules": [
+    {
+      "text": "분사는 동사를 형용사처럼 바꾼 모양이에요. 동사로 명사를 꾸미고 싶을 때 써요.",
+      "formula": "a sleeping baby (자고 있는 아기)"
+    },
+    {
+      "text": "분사는 두 가지예요. 이름과 달리 현재·과거 시제가 아니라 뜻으로 구분해요.",
+      "formula": "현재분사 = 동사원형 + -ing / 과거분사 = p.p."
+    },
+    {
+      "text": "현재분사는 '~하는, ~하고 있는'이에요. 꾸밈을 받는 명사가 행동을 직접 해요.",
+      "formula": "a barking dog (짖고 있는 개)"
+    },
+    {
+      "text": "과거분사는 '~된, ~당한'이에요. 꾸밈을 받는 명사가 행동을 받아요.",
+      "formula": "a broken window (깨진 창문)"
+    },
+    {
+      "text": "과거분사는 규칙 동사면 -ed를 붙이고, 불규칙 동사는 따로 외워요. 과거형과 헷갈리지 않게 주의해요.",
+      "formula": "break-broke-broken / steal-stole-stolen / take-took-taken"
+    },
+    {
+      "text": "fall처럼 목적어가 없는 동사의 과거분사는 수동이 아니라 '이미 ~한'(완료)이라는 뜻이에요.",
+      "formula": "fallen leaves (떨어진 나뭇잎)"
+    },
+    {
+      "text": "분사 하나가 명사를 꾸밀 때는 명사 앞에 써요.",
+      "formula": "현재분사/과거분사 + 명사 — I bought a used car."
+    },
+    {
+      "text": "분사는 be동사 뒤에서 주어의 상태를 설명하기도 해요.",
+      "formula": "주어 + be동사 + 분사 — The window is broken."
+    },
+    {
+      "text": "감정을 나타낼 때, 감정을 일으키는 쪽은 -ing, 감정을 느끼는 쪽은 -ed를 써요.",
+      "formula": "The game was exciting. / I'm excited."
+    }
+  ],
+  "examples": [
+    {
+      "en": "Don't wake the sleeping baby.",
+      "ko": "자고 있는 아기 깨우지 마. (아기가 직접 자요)",
+      "highlight": "sleeping"
+    },
+    {
+      "en": "Be careful with the boiling water.",
+      "ko": "끓는 물 조심해. (물이 지금 끓고 있어요)",
+      "highlight": "boiling"
+    },
+    {
+      "en": "I stepped on some broken glass.",
+      "ko": "깨진 유리를 밟았어. (유리가 깨짐을 당했어요)",
+      "highlight": "broken"
+    },
+    {
+      "en": "Let's order fried chicken tonight.",
+      "ko": "오늘 저녁에 치킨 시켜 먹자. (튀겨진 치킨)",
+      "highlight": "fried"
+    },
+    {
+      "en": "Can I get an iced coffee, please?",
+      "ko": "아이스커피 한 잔 주시겠어요?",
+      "highlight": "iced"
+    },
+    {
+      "en": "The game was really exciting.",
+      "ko": "경기 진짜 재미있었어. (경기가 신나게 만들어요)",
+      "highlight": "exciting"
+    },
+    {
+      "en": "I'm so excited about the trip.",
+      "ko": "여행 갈 생각에 너무 신나. (내가 신남을 느껴요)",
+      "highlight": "excited"
+    },
+    {
+      "en": "Is this seat taken?",
+      "ko": "이 자리 주인 있어요?",
+      "highlight": "taken"
+    },
+    {
+      "en": "I'm not interested in soccer.",
+      "ko": "나는 축구에 관심 없어.",
+      "highlight": "interested"
+    },
+    {
+      "en": "Was the movie boring?",
+      "ko": "그 영화 지루했어?",
+      "highlight": "boring"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I'm very interesting in K-pop.",
+      "correct": "I'm very interested in K-pop.",
+      "reason": "내가 관심을 느끼는 쪽이라 -ed를 써요. interesting은 흥미를 일으키는 것에 써요."
+    },
+    {
+      "wrong": "I had a boiling egg for breakfast.",
+      "correct": "I had a boiled egg for breakfast.",
+      "reason": "달걀은 이미 삶아진 것이라 과거분사 boiled예요."
+    },
+    {
+      "wrong": "The police found the stole car.",
+      "correct": "The police found the stolen car.",
+      "reason": "과거형 stole은 명사를 꾸밀 수 없어요. 과거분사 stolen을 써요."
+    },
+    {
+      "wrong": "I'm boring. (심심하다는 뜻으로)",
+      "correct": "I'm bored.",
+      "reason": "I'm boring.은 '나는 지루한 사람이야'라는 뜻이에요. 심심할 땐 bored예요."
+    },
+    {
+      "wrong": "Look at the sleep baby.",
+      "correct": "Look at the sleeping baby.",
+      "reason": "동사원형은 명사를 꾸밀 수 없어요. 분사로 바꿔요."
+    }
+  ],
+  "sourceScript": {
+    "title": "현재분사와 과거분사 — 강의 기준 원고",
+    "content": "[강의 범위]\n분사의 뜻(동사를 형용사처럼 쓰는 모양), 현재분사(-ing, 능동·진행), 과거분사(p.p., 수동·완료), 명사 앞에서 꾸미기, be동사 뒤에서 주어 설명하기, 감정 분사의 기본 원리를 익히는 입문 단원이다. 대상은 중학생~고등학생, 성인 초급. 명사 뒤에서 꾸미는 분사(G07-05-02), 감정 분사 상세(G07-05-03), have + 목적어 + p.p.(G07-05-04), 분사구문, 동명사와의 구분은 뒤 단원에서 다룬다.\n\n[도입]\nI'm boring. 은 문법은 맞지만 뜻이 \"나는 지루한 사람이야\"가 된다. 심심하다고 말하려면 I'm bored. 로 쓴다. -ing와 -ed 차이로 뜻이 완전히 달라진다.\n\n[1. 왜 필요할까]\n- 동사로 명사를 꾸미고 싶을 때 쓴다. '자고 있는 아기'는 a sleep baby가 아니라 a sleeping baby.\n\n[2. 분사는 두 가지]\n- 현재분사 = 동사원형 + -ing, 과거분사 = p.p.(규칙 동사는 -ed, 불규칙 동사는 따로 외운다: break-broke-broken, steal-stole-stolen, take-took-taken, fall-fell-fallen).\n- 이름과 달리 현재·과거 시제를 뜻하지 않는다. 뜻(능동/수동)으로 구분한다.\n\n[3. 현재분사]\n- ~하는, ~하고 있는. 꾸밈을 받는 명사가 행동을 직접 한다(능동·진행). a barking dog(짖고 있는 개), boiling water(끓고 있는 물).\n\n[4. 과거분사]\n- ~된, ~당한. 꾸밈을 받는 명사가 행동을 받는다(수동). a broken window(깨진 창문), fried chicken(튀겨진 치킨), a used car(중고차), iced coffee.\n\n[5. 예외]\n- fall처럼 목적어가 없는 동사의 과거분사는 수동이 아니라 완료(이미 ~한)를 나타낸다. fallen leaves(떨어진 나뭇잎).\n\n[6. 분사가 하는 일]\n- 명사 앞에서 명사를 꾸민다: Look at the sleeping baby. / I bought a used car.\n- be동사 뒤에서 주어를 설명한다: The window is broken. / Is this seat taken?\n- 진행형(be + -ing), 수동태(be + p.p.), 완료(have + p.p.)를 만드는 재료이기도 하다.\n\n[7. 감정 분사의 기본]\n- 감정을 일으키는 쪽은 -ing, 감정을 느끼는 쪽은 -ed. The game was really exciting. / I'm so excited about the trip.\n\n[흔한 실수]\n- I'm very interesting in K-pop. → interested (내가 느끼는 쪽)\n- I had a boiling egg for breakfast. → boiled (이미 삶아진 달걀)\n- The police found the stole car. → stolen (과거형은 명사를 꾸밀 수 없다)\n\n[일상회화 패턴]\n- That sounds ~! (그거 ~하겠다) — That sounds exciting!\n- I'm so ~. (나 너무 ~해) — I'm so confused.\n- Are you done with ~? (~ 다 했어?/다 썼어?) — Are you done with this plate?\n"
+  },
+  "lecture": {
+    "title": "현재분사와 과거분사 완전 정복: -ing와 p.p. 구별법, boring vs bored 차이",
+    "youtube": "https://youtu.be/MxdlMGxQduE",
+    "durationSec": 896
+  },
+  "questions": [
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Look at the ____ baby.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "sleeping",
+          "slept",
+          "sleeps",
+          "sleep"
+        ],
+        "correct_answer": "A",
+        "explanation": "아기가 직접 자고 있으니까 현재분사 sleeping이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I stepped on some ____ glass.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "broke",
+          "breaking",
+          "broken",
+          "break"
+        ],
+        "correct_answer": "C",
+        "explanation": "유리는 깨짐을 당한 쪽이라 과거분사 broken이에요. broke는 과거형이라 명사를 꾸밀 수 없어요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Be careful with the ____ water.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "boil",
+          "boiling",
+          "boils",
+          "to boil"
+        ],
+        "correct_answer": "B",
+        "explanation": "물이 지금 끓고 있으니까 현재분사 boiling이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Let's order ____ chicken tonight.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "fry",
+          "fries",
+          "to fry",
+          "fried"
+        ],
+        "correct_answer": "D",
+        "explanation": "치킨은 튀겨진 것이라 과거분사 fried예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Can I get an ____ coffee, please?",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "icing",
+          "ices",
+          "iced",
+          "to ice"
+        ],
+        "correct_answer": "C",
+        "explanation": "얼음을 넣어 차갑게 '된' 커피라 과거분사 iced예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The game was really ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "exciting",
+          "excited",
+          "excite",
+          "excites"
+        ],
+        "correct_answer": "A",
+        "explanation": "경기가 신나는 감정을 일으키는 쪽이라 현재분사 exciting이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I'm so ____ about the trip.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "exciting",
+          "excite",
+          "excites",
+          "excited"
+        ],
+        "correct_answer": "D",
+        "explanation": "내가 신나는 감정을 느끼는 쪽이라 과거분사 excited예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Is this seat ____?",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "took",
+          "taken",
+          "taking",
+          "take"
+        ],
+        "correct_answer": "B",
+        "explanation": "자리는 누군가에게 차지된 것이라 과거분사 taken이에요. be동사 뒤에 과거형 took은 올 수 없어요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The police found the ____ car.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "stolen",
+          "stole",
+          "stealing",
+          "steal"
+        ],
+        "correct_answer": "A",
+        "explanation": "차는 도난당한 쪽이라 과거분사 stolen이에요. stole은 과거형이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I had a ____ egg for breakfast.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "boiling",
+          "boil",
+          "boiled",
+          "boils"
+        ],
+        "correct_answer": "C",
+        "explanation": "달걀은 이미 삶아진 것이라 과거분사 boiled예요. boiling egg는 지금 끓고 있는 달걀이 돼요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The ____ dog kept me awake all night.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "barked",
+          "barking",
+          "bark",
+          "barks"
+        ],
+        "correct_answer": "B",
+        "explanation": "개가 직접 짖고 있으니까 현재분사 barking이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I'm ____ in K-pop.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "interesting",
+          "interest",
+          "interests",
+          "interested"
+        ],
+        "correct_answer": "D",
+        "explanation": "내가 관심을 느끼는 쪽이라 과거분사 interested예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "This book is really ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "interested",
+          "interest",
+          "interesting",
+          "interests"
+        ],
+        "correct_answer": "C",
+        "explanation": "책이 흥미를 일으키는 쪽이라 현재분사 interesting이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "a barking dog",
+        "question_text_ko": "barking의 뜻으로 알맞은 것을 고르세요.",
+        "options": [
+          "짖고 있는",
+          "짖음을 당한",
+          "짖었다",
+          "짖을 것이다"
+        ],
+        "correct_answer": "A",
+        "explanation": "현재분사는 명사가 행동을 직접 하고 있다는 뜻(~하는, ~하고 있는)이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The window is ____. We need to fix it.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "breaking",
+          "broke",
+          "break",
+          "broken"
+        ],
+        "correct_answer": "D",
+        "explanation": "창문이 깨진 상태를 말하니까 과거분사 broken이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "He bought a ____ car because it was cheaper.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "using",
+          "used",
+          "use",
+          "uses"
+        ],
+        "correct_answer": "B",
+        "explanation": "차는 누군가에게 사용된 것이라 과거분사 used예요. a used car는 중고차예요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "fallen leaves",
+        "question_text_ko": "fallen leaves의 뜻으로 알맞은 것을 고르세요.",
+        "options": [
+          "떨어진 나뭇잎",
+          "떨어지고 있는 나뭇잎",
+          "나뭇잎을 떨어뜨리다",
+          "나뭇잎이 떨어질 것이다"
+        ],
+        "correct_answer": "A",
+        "explanation": "fall처럼 목적어가 없는 동사의 과거분사는 수동이 아니라 완료(이미 ~한)를 나타내요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The movie was so ____ that I fell asleep.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "bored",
+          "bore",
+          "boring",
+          "bores"
+        ],
+        "correct_answer": "C",
+        "explanation": "영화가 지루함을 일으키는 쪽이라 현재분사 boring이에요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I was ____ during the long meeting.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "boring",
+          "bored",
+          "bore",
+          "bores"
+        ],
+        "correct_answer": "B",
+        "explanation": "내가 지루함을 느끼는 쪽이라 과거분사 bored예요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "She picked up the ____ leaves in the yard.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "fell",
+          "falls",
+          "fall",
+          "fallen"
+        ],
+        "correct_answer": "D",
+        "explanation": "이미 떨어진 나뭇잎이라 과거분사 fallen이에요. fell은 과거형이라 명사를 꾸밀 수 없어요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "We were ____ at the news.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "surprising",
+          "surprise",
+          "surprised",
+          "surprises"
+        ],
+        "correct_answer": "C",
+        "explanation": "우리가 놀라움을 느끼는 쪽이라 과거분사 surprised예요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The news was ____.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "surprising",
+          "surprised",
+          "surprise",
+          "surprises"
+        ],
+        "correct_answer": "A",
+        "explanation": "소식이 놀라움을 일으키는 쪽이라 현재분사 surprising이에요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Which sentence is wrong?",
+        "question_text_ko": "어법상 틀린 문장을 고르세요.",
+        "options": [
+          "The story was interesting.",
+          "She has a broken phone.",
+          "Look at the smiling girl.",
+          "I'm very interesting in science."
+        ],
+        "correct_answer": "D",
+        "explanation": "내가 관심을 느끼는 쪽이라 interested로 써야 해요. I'm very interested in science."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Which sentence is correct?",
+        "question_text_ko": "어법상 맞는 문장을 고르세요.",
+        "options": [
+          "I found a hide door.",
+          "I found a hidden door.",
+          "I found a hid door.",
+          "I found a hiding door."
+        ],
+        "correct_answer": "B",
+        "explanation": "문은 숨겨진 쪽이라 과거분사 hidden이에요. hide-hid-hidden에서 hid는 과거형이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "Don't wake the ____ baby. (sleep)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "sleeping",
+        "explanation": "아기가 직접 자고 있으니까 현재분사 sleeping이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "I need to fix this ____ chair. (break)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "broken",
+        "explanation": "의자는 부서짐을 당한 쪽이라 과거분사 broken이에요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "Let's eat ____ chicken. (fry)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "fried",
+        "explanation": "치킨은 튀겨진 것이라 과거분사 fried예요. y를 i로 바꾸고 -ed를 붙여요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "The ____ baby is so cute. (smile)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "smiling",
+        "explanation": "아기가 직접 웃고 있으니까 현재분사 smiling이에요. e를 빼고 -ing를 붙여요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "Is this seat ____? (take)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "taken",
+        "explanation": "자리는 차지된 것이라 과거분사 taken이에요. take-took-taken."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "My ____ bike was found in the park. (steal)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "stolen",
+        "explanation": "자전거는 도난당한 쪽이라 과거분사 stolen이에요. steal-stole-stolen."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "I'm ____ in music. (interest)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "interested",
+        "explanation": "내가 관심을 느끼는 쪽이라 과거분사 interested예요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "The soccer game was really ____. (excite)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "exciting",
+        "explanation": "경기가 신나는 감정을 일으키는 쪽이라 현재분사 exciting이에요."
+      }
+    }
+  ]
+}

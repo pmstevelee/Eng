@@ -1,0 +1,195 @@
+{
+  "version": 1,
+  "slug": "present-past-participles-shorts-02",
+  "title": "현재분사와 과거분사 숏폼 2 — I'm so ~.",
+  "grammarPoint": {
+    "code": "G07-05-01",
+    "title": "현재분사와 과거분사"
+  },
+  "targetMinutes": 1,
+  "createdAt": "2026-11-11T22:34:57.365Z",
+  "format": "shorts",
+  "tempo": {
+    "koSpeedScale": 1.1,
+    "enSpeed": 1,
+    "gapScale": 0.6,
+    "leadInMs": 250,
+    "tailMs": 1200,
+    "repeatPause": {
+      "factor": 1.2,
+      "extraSec": 0
+    }
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "type": "hook",
+      "data": {
+        "question": "'나 너무 헷갈려' 영어로 바로 나오나요?",
+        "sub": "한 번 떠올려 보세요"
+      },
+      "chapter": "훅"
+    },
+    {
+      "id": "s2",
+      "type": "pattern",
+      "data": {
+        "pattern": "I'm so ~.",
+        "ko": "나 너무 ~해",
+        "slot": "과거분사 (감정·상태)"
+      },
+      "chapter": "패턴"
+    },
+    {
+      "id": "s3",
+      "type": "examples",
+      "data": {
+        "examples": [
+          {
+            "en": "I'm so tired today.",
+            "ko": "나 오늘 너무 피곤해"
+          },
+          {
+            "en": "I'm so confused.",
+            "ko": "나 너무 헷갈려"
+          },
+          {
+            "en": "I'm so surprised!",
+            "ko": "나 진짜 깜짝 놀랐어!"
+          }
+        ]
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s4",
+      "type": "repeat",
+      "data": {
+        "sentence": "I'm so confused.",
+        "ko": "나 너무 헷갈려",
+        "stress": [
+          "so",
+          "confused"
+        ]
+      },
+      "chapter": "따라하기"
+    },
+    {
+      "id": "s5",
+      "type": "cta",
+      "data": {
+        "lectureTitle": "현재분사와 과거분사",
+        "message": "더 자세한 설명은 위고업잉글리시에서!"
+      },
+      "chapter": "위고업잉글리시 안내"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "나 너무 헷갈려! 영어로 바로 나오나요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "내 기분을 말할 땐 이 패턴이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "I'm so ….",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "뜻은, 나 너무 뭐뭐 해. 피곤할 때, 헷갈릴 때, 놀랐을 때 다 쓸 수 있어요. 내가 감정을 느끼는 쪽이니까 빈칸에는 과거분사를 넣어요. 여기에 -ing를 넣으면 뜻이 달라지니까 조심하세요.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "예문 세 개로 연습해 볼게요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "I'm so tired today.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "나 오늘 너무 피곤해",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "I'm so confused.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "나 너무 헷갈려",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "I'm so surprised!",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "나 진짜 깜짝 놀랐어!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이제 따라 해 보세요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "I'm so confused.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "피곤해, 헷갈려, 놀랐어. 빈칸만 바꾸면 돼요. 오늘 내 기분, 이 패턴으로 한번 말해 보세요. 더 자세한 설명은 위고업잉글리시에서!",
+      "emotion": "칭찬"
+    }
+  ]
+}

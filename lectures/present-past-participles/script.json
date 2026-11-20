@@ -1,0 +1,2478 @@
+{
+  "version": 1,
+  "slug": "present-past-participles",
+  "title": "현재분사와 과거분사",
+  "grammarPoint": {
+    "code": "G07-05-01",
+    "title": "현재분사와 과거분사"
+  },
+  "targetMinutes": 15,
+  "createdAt": "2026-11-12T00:00:00.000Z",
+  "slides": [
+    {
+      "id": "s1",
+      "type": "title",
+      "data": {
+        "title": "현재분사와 과거분사",
+        "subtitle": "-ing일까? p.p.일까?"
+      },
+      "chapter": "오프닝"
+    },
+    {
+      "id": "s2",
+      "type": "compare",
+      "data": {
+        "heading": "나 심심해",
+        "rows": [
+          {
+            "sentence": [
+              {
+                "text": "I'm",
+                "role": "subject"
+              },
+              {
+                "text": "boring.",
+                "role": "error",
+                "point": true
+              }
+            ],
+            "correct": false,
+            "ko": "나는 지루한 사람이야 (뜻이 달라요)"
+          },
+          {
+            "sentence": [
+              {
+                "text": "I'm",
+                "role": "subject"
+              },
+              {
+                "text": "bored.",
+                "role": "verb",
+                "point": true
+              }
+            ],
+            "correct": true,
+            "ko": "나 심심해"
+          }
+        ]
+      },
+      "chapter": "오프닝"
+    },
+    {
+      "id": "s3",
+      "type": "goal",
+      "data": {
+        "goals": [
+          "분사가 무엇인지 알기",
+          "현재분사 -ing와 과거분사 p.p. 구분하기",
+          "분사가 문장에서 하는 일 알기",
+          "분사 회화 패턴 3개 말하기"
+        ]
+      },
+      "chapter": "학습목표"
+    },
+    {
+      "id": "s4",
+      "type": "concept",
+      "data": {
+        "heading": "분사는 왜 필요할까요?",
+        "lines": [
+          "동사로 **명사를 꾸미고** 싶을 때 써요",
+          "자고 있는 아기 → a **sleeping** baby",
+          "분사 = 동사를 **형용사처럼** 쓰는 모양"
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s5",
+      "type": "concept",
+      "data": {
+        "heading": "분사는 두 가지예요",
+        "lines": [
+          "현재분사 = 동사원형 + **-ing**",
+          "과거분사 = **p.p.** (-ed 또는 불규칙)",
+          "시제가 아니라 **뜻**으로 구분해요"
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s6",
+      "type": "concept",
+      "data": {
+        "heading": "현재분사 -ing",
+        "lines": [
+          "뜻: **~하는, ~하고 있는**",
+          "명사가 행동을 **직접 해요** (능동·진행)",
+          "a **barking** dog 짖고 있는 개"
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s7",
+      "type": "concept",
+      "data": {
+        "heading": "과거분사 p.p.",
+        "lines": [
+          "뜻: **~된, ~당한**",
+          "명사가 행동을 **받아요** (수동)",
+          "a **broken** window 깨진 창문"
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s8",
+      "type": "concept",
+      "data": {
+        "heading": "예외: 완료의 과거분사",
+        "lines": [
+          "목적어가 없는 동사의 p.p.는 **완료**",
+          "**fallen** leaves 떨어진 나뭇잎",
+          "당한 게 아니라 **이미 끝난** 일"
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s9",
+      "type": "concept",
+      "data": {
+        "heading": "분사가 하는 일",
+        "lines": [
+          "① 명사를 꾸며요: a **crying** baby",
+          "② 주어를 설명해요: The door is **locked**.",
+          "③ 동사를 도와요: 진행형 · 수동태 · 완료"
+        ]
+      },
+      "chapter": "핵심 개념"
+    },
+    {
+      "id": "s10",
+      "type": "formula",
+      "data": {
+        "heading": "현재분사 + 명사",
+        "blocks": [
+          {
+            "text": "동사원형 + -ing",
+            "role": "verb",
+            "note": "현재분사"
+          },
+          {
+            "text": "명사",
+            "role": "subject",
+            "note": "행동을 하는 쪽"
+          }
+        ],
+        "example": [
+          {
+            "text": "Look at the"
+          },
+          {
+            "text": "sleeping",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "baby.",
+            "role": "subject"
+          }
+        ],
+        "exampleKo": "저 자고 있는 아기 좀 봐"
+      },
+      "chapter": "문장 구조"
+    },
+    {
+      "id": "s11",
+      "type": "formula",
+      "data": {
+        "heading": "과거분사 + 명사",
+        "blocks": [
+          {
+            "text": "과거분사",
+            "role": "verb",
+            "note": "-ed / 불규칙"
+          },
+          {
+            "text": "명사",
+            "role": "object",
+            "note": "행동을 받는 쪽"
+          }
+        ],
+        "example": [
+          {
+            "text": "I bought a"
+          },
+          {
+            "text": "used",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "car.",
+            "role": "object"
+          }
+        ],
+        "exampleKo": "나 중고차 샀어"
+      },
+      "chapter": "문장 구조"
+    },
+    {
+      "id": "s12",
+      "type": "formula",
+      "data": {
+        "heading": "주어 + be동사 + 분사",
+        "blocks": [
+          {
+            "text": "주어",
+            "role": "subject"
+          },
+          {
+            "text": "be동사",
+            "role": "verb",
+            "note": "am/is/are · was/were"
+          },
+          {
+            "text": "분사",
+            "role": "correct",
+            "note": "-ing / p.p."
+          }
+        ],
+        "example": [
+          {
+            "text": "The window",
+            "role": "subject"
+          },
+          {
+            "text": "is",
+            "role": "verb"
+          },
+          {
+            "text": "broken.",
+            "role": "correct",
+            "point": true
+          }
+        ],
+        "exampleKo": "창문이 깨져 있어"
+      },
+      "chapter": "문장 구조"
+    },
+    {
+      "id": "s13",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "Don't wake the"
+          },
+          {
+            "text": "sleeping",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "baby."
+          }
+        ],
+        "ko": "자고 있는 아기 깨우지 마",
+        "note": "현재분사 · 아기가 직접 자는 중"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s14",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "Be careful with the"
+          },
+          {
+            "text": "boiling",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "water."
+          }
+        ],
+        "ko": "끓는 물 조심해",
+        "note": "현재분사 · 물이 지금 끓는 중"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s15",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "I stepped on some"
+          },
+          {
+            "text": "broken",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "glass."
+          }
+        ],
+        "ko": "깨진 유리를 밟았어",
+        "note": "과거분사 · 유리는 깨진 쪽"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s16",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "Let's order"
+          },
+          {
+            "text": "fried",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "chicken tonight."
+          }
+        ],
+        "ko": "오늘 저녁에 프라이드치킨 시키자",
+        "note": "fry → fried · 튀겨진 닭"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s17",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "Can I get an"
+          },
+          {
+            "text": "iced",
+            "role": "verb",
+            "point": true
+          },
+          {
+            "text": "coffee, please?"
+          }
+        ],
+        "ko": "아이스커피 한 잔 주시겠어요?",
+        "note": "ice → iced · 얼음으로 차갑게 한"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s18",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "The game",
+            "role": "subject"
+          },
+          {
+            "text": "was",
+            "role": "verb"
+          },
+          {
+            "text": "really"
+          },
+          {
+            "text": "exciting.",
+            "role": "correct",
+            "point": true
+          }
+        ],
+        "ko": "경기 진짜 흥미진진했어",
+        "note": "경기가 신나게 만드는 쪽 → -ing"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s19",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "I'm",
+            "role": "subject"
+          },
+          {
+            "text": "so"
+          },
+          {
+            "text": "excited",
+            "role": "correct",
+            "point": true
+          },
+          {
+            "text": "about the trip."
+          }
+        ],
+        "ko": "나 여행 때문에 너무 신나",
+        "note": "내가 감정을 느끼는 쪽 → p.p."
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s20",
+      "type": "example",
+      "data": {
+        "sentence": [
+          {
+            "text": "Is",
+            "role": "verb"
+          },
+          {
+            "text": "this seat",
+            "role": "subject"
+          },
+          {
+            "text": "taken?",
+            "role": "correct",
+            "point": true
+          }
+        ],
+        "ko": "이 자리 주인 있나요?",
+        "note": "take → taken · 이미 차지된 자리"
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s21",
+      "type": "mistake",
+      "data": {
+        "heading": "흔한 실수 ①",
+        "wrong": "I'm very interesting in K-pop.",
+        "right": [
+          {
+            "text": "I'm",
+            "role": "subject"
+          },
+          {
+            "text": "very"
+          },
+          {
+            "text": "interested",
+            "role": "correct",
+            "point": true
+          },
+          {
+            "text": "in K-pop."
+          }
+        ],
+        "why": "감정을 느끼는 사람 → 과거분사"
+      },
+      "chapter": "흔한 실수"
+    },
+    {
+      "id": "s22",
+      "type": "mistake",
+      "data": {
+        "heading": "흔한 실수 ②",
+        "wrong": "I had a boiling egg for breakfast.",
+        "right": [
+          {
+            "text": "I had a"
+          },
+          {
+            "text": "boiled",
+            "role": "correct",
+            "point": true
+          },
+          {
+            "text": "egg for breakfast."
+          }
+        ],
+        "why": "달걀은 삶아진 쪽 → 과거분사"
+      },
+      "chapter": "흔한 실수"
+    },
+    {
+      "id": "s23",
+      "type": "mistake",
+      "data": {
+        "heading": "흔한 실수 ③",
+        "wrong": "The police found the stole car.",
+        "right": [
+          {
+            "text": "The police found the"
+          },
+          {
+            "text": "stolen",
+            "role": "correct",
+            "point": true
+          },
+          {
+            "text": "car."
+          }
+        ],
+        "why": "과거형 ❌ → 과거분사 (steal-stole-stolen)"
+      },
+      "chapter": "흔한 실수"
+    },
+    {
+      "id": "s24",
+      "type": "quiz",
+      "data": {
+        "question": "빈칸에 알맞은 말을 고르세요.",
+        "sentence": "The ___ baby is so cute.",
+        "choices": [
+          "smiling",
+          "smiled",
+          "smile"
+        ],
+        "answer": 0,
+        "explanation": "아기가 직접 웃는 쪽 → smiling"
+      },
+      "chapter": "퀴즈"
+    },
+    {
+      "id": "s25",
+      "type": "quiz",
+      "data": {
+        "question": "빈칸에 알맞은 말을 고르세요.",
+        "sentence": "I need to fix this ___ chair.",
+        "choices": [
+          "breaking",
+          "broke",
+          "broken"
+        ],
+        "answer": 2,
+        "explanation": "의자는 부서진 쪽 → broken"
+      },
+      "chapter": "퀴즈"
+    },
+    {
+      "id": "s26",
+      "type": "quiz",
+      "data": {
+        "question": "빈칸에 알맞은 말을 고르세요.",
+        "sentence": "This book is really ___.",
+        "choices": [
+          "interested",
+          "interesting",
+          "interest"
+        ],
+        "answer": 1,
+        "explanation": "책은 흥미를 일으키는 쪽 → interesting"
+      },
+      "chapter": "퀴즈"
+    },
+    {
+      "id": "s27",
+      "type": "summary",
+      "data": {
+        "points": [
+          "분사 = 동사를 **형용사처럼** 쓰는 모양",
+          "현재분사 -ing: **~하는** (능동·진행)",
+          "과거분사 p.p.: **~된** (수동·완료)",
+          "감정: 일으키면 -ing, 느끼면 p.p."
+        ]
+      },
+      "chapter": "핵심 정리"
+    },
+    {
+      "id": "s28",
+      "type": "pattern",
+      "data": {
+        "pattern": "That sounds ~!",
+        "ko": "그거 ~하겠다!",
+        "slot": "현재분사 (-ing)",
+        "examples": [
+          {
+            "en": "That sounds exciting!",
+            "ko": "그거 신나겠다!"
+          },
+          {
+            "en": "That sounds interesting.",
+            "ko": "그거 흥미로운데"
+          }
+        ],
+        "tip": "상대의 계획이나 제안에 반응할 때"
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s29",
+      "type": "dialogue",
+      "data": {
+        "situation": "친구와 약속 · 주말 캠핑 계획",
+        "lines": [
+          {
+            "speaker": "A",
+            "en": "We're going camping this weekend.",
+            "ko": "우리 이번 주말에 캠핑 가."
+          },
+          {
+            "speaker": "B",
+            "en": "That sounds exciting! Can I come?",
+            "ko": "신나겠다! 나도 가도 돼?"
+          },
+          {
+            "speaker": "A",
+            "en": "Of course! We leave Saturday morning.",
+            "ko": "당연하지! 토요일 아침에 출발해."
+          },
+          {
+            "speaker": "B",
+            "en": "Perfect. I'll bring some snacks.",
+            "ko": "좋아. 내가 간식 좀 가져갈게."
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s30",
+      "type": "repeat",
+      "data": {
+        "sentence": "That sounds exciting!",
+        "ko": "그거 신나겠다!",
+        "stress": [
+          "exciting"
+        ],
+        "links": [
+          {
+            "text": "That sounds",
+            "hint": "댓싸운즈"
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s31",
+      "type": "pattern",
+      "data": {
+        "pattern": "I'm so ~.",
+        "ko": "나 너무 ~해",
+        "slot": "과거분사 (감정·상태)",
+        "examples": [
+          {
+            "en": "I'm so tired today.",
+            "ko": "나 오늘 너무 피곤해"
+          },
+          {
+            "en": "I'm so confused.",
+            "ko": "나 너무 헷갈려"
+          }
+        ],
+        "tip": "내 기분이나 상태를 말할 때"
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s32",
+      "type": "dialogue",
+      "data": {
+        "situation": "학교 · 수학 숙제 이야기",
+        "lines": [
+          {
+            "speaker": "A",
+            "en": "Did you finish the math homework?",
+            "ko": "수학 숙제 다 했어?"
+          },
+          {
+            "speaker": "B",
+            "en": "Not yet. I'm so confused.",
+            "ko": "아직. 나 너무 헷갈려."
+          },
+          {
+            "speaker": "A",
+            "en": "Me too. Number five makes no sense.",
+            "ko": "나도. 5번은 진짜 이해가 안 돼."
+          },
+          {
+            "speaker": "B",
+            "en": "Let's ask the teacher tomorrow.",
+            "ko": "내일 선생님께 여쭤보자."
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s33",
+      "type": "repeat",
+      "data": {
+        "sentence": "I'm so confused.",
+        "ko": "나 너무 헷갈려",
+        "stress": [
+          "so",
+          "confused"
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s34",
+      "type": "pattern",
+      "data": {
+        "pattern": "Are you done with ~?",
+        "ko": "~ 다 했어? / 다 썼어?",
+        "slot": "명사",
+        "examples": [
+          {
+            "en": "Are you done with your homework?",
+            "ko": "숙제 다 했어?"
+          },
+          {
+            "en": "Are you done with the charger?",
+            "ko": "충전기 다 썼어?"
+          }
+        ],
+        "tip": "done = do의 과거분사 · 끝난 상태"
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s35",
+      "type": "dialogue",
+      "data": {
+        "situation": "카페 · 직원이 빈 접시를 치울 때",
+        "lines": [
+          {
+            "speaker": "A",
+            "en": "Excuse me, are you done with this plate?",
+            "ko": "실례합니다, 이 접시 다 드셨나요?"
+          },
+          {
+            "speaker": "B",
+            "en": "Yes, I'm done. Thank you.",
+            "ko": "네, 다 먹었어요. 감사합니다."
+          },
+          {
+            "speaker": "A",
+            "en": "Can I get you anything else?",
+            "ko": "더 필요한 거 있으세요?"
+          },
+          {
+            "speaker": "B",
+            "en": "No, I'm good. Thanks.",
+            "ko": "아니요, 괜찮아요. 고마워요."
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s36",
+      "type": "repeat",
+      "data": {
+        "sentence": "Are you done with this plate?",
+        "ko": "이 접시 다 드셨나요?",
+        "stress": [
+          "done",
+          "plate"
+        ],
+        "links": [
+          {
+            "text": "with this",
+            "hint": "윋디스"
+          }
+        ]
+      },
+      "chapter": "일상회화 패턴"
+    },
+    {
+      "id": "s37",
+      "type": "outro",
+      "data": {
+        "message": "오늘도 수고했어요!",
+        "next": "명사를 꾸미는 분사"
+      },
+      "chapter": "다음 강의"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "안녕하세요, 위고업잉글리시예요! 오늘은 볼 때마다 헷갈리는 두 가지, 현재분사와 과거분사를 확실하게 구분해 볼 거예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "먼저 문장 하나 볼게요. 나 심심해, 를 영어로 이렇게 말하는 학생이 정말 많아요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "I'm boring.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "맞는 것 같죠? 그런데 이 말을 들은 원어민은 깜짝 놀라요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-4",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "이 문장은, 나는 지루한 사람이야, 라는 뜻이거든요. 문법은 맞지만 뜻이 완전히 달라져요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-5",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "심심하다고 말하려면 이렇게 해야 해요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-6",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "I'm bored.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s2-7",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "보링과 보어드. 끝이 -ing냐 -ed냐에 따라 뜻이 바뀌어요. 이 둘이 바로 오늘의 주인공, 현재분사와 과거분사예요. 오늘 이 차이를 한 번에 정리해 드릴게요.",
+      "emotion": "강조"
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "오늘의 학습목표예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "첫째, 분사가 무엇인지 알아봐요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "둘째, 현재분사와 과거분사를 뜻으로 구분해요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "셋째, 분사가 문장에서 어떤 일을 하는지 살펴봐요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "그리고 마지막엔 분사가 들어간 회화 패턴 세 개를 직접 말해 볼 거예요.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "그럼 분사가 왜 필요한지부터 볼까요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "자고 있는 아기, 깨진 창문. 우리말은 자다, 깨다 같은 동사로 명사를 자유롭게 꾸미죠?",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s4-3",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "그런데 영어는 동사를 그대로 명사 앞에 둘 수 없어요. 슬립 베이비, 이렇게는 말할 수 없어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-4",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "그래서 동사의 모양을 살짝 바꿔요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s4-5",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "a sleeping baby",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-6",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "자고 있는 아기. 슬립에 -ing를 붙였더니 아기를 꾸밀 수 있게 됐어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-7",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이렇게 동사를 형용사처럼 쓰려고 모양을 바꾼 것, 그게 바로 분사예요.",
+      "emotion": "강조",
+      "reveal": 3
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "분사는 딱 두 가지예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s5-2",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "하나는 현재분사. 동사원형에 -ing를 붙여요. 슬리핑, 크라잉처럼요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s5-3",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "다른 하나는 과거분사예요. 동사 변화표의 세 번째 칸, 기억나죠? 브레이크, 브로크, 브로큰에서 마지막 브로큰이 과거분사예요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s5-4",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "규칙 동사는 -ed를 붙이고, 불규칙 동사는 따로 외워야 해요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s5-5",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "여기서 주의할 점! 이름에 현재, 과거가 들어 있지만 시제를 뜻하는 게 아니에요. 두 분사는 뜻으로 구분해요.",
+      "emotion": "강조",
+      "reveal": 3
+    },
+    {
+      "id": "s6-1",
+      "slideId": "s6",
+      "lang": "ko",
+      "text": "먼저 현재분사부터 볼게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s6-2",
+      "slideId": "s6",
+      "lang": "ko",
+      "text": "현재분사는, 뭐뭐 하는, 뭐뭐 하고 있는, 이라는 뜻이에요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s6-3",
+      "slideId": "s6",
+      "lang": "ko",
+      "text": "꾸밈을 받는 명사가 그 행동을 직접 하고 있어요. 어려운 말로 능동, 진행이라고 해요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s6-4",
+      "slideId": "s6",
+      "lang": "en",
+      "text": "a barking dog",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s6-5",
+      "slideId": "s6",
+      "lang": "ko",
+      "text": "짖고 있는 개. 개가 직접 짖고 있죠? 그래서 -ing예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s7-1",
+      "slideId": "s7",
+      "lang": "ko",
+      "text": "이번엔 과거분사예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s7-2",
+      "slideId": "s7",
+      "lang": "ko",
+      "text": "과거분사는, 뭐뭐 된, 뭐뭐 당한, 이라는 뜻이에요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s7-3",
+      "slideId": "s7",
+      "lang": "ko",
+      "text": "꾸밈을 받는 명사가 행동을 받은 쪽이에요. 지난 시간에 배운 수동태와 같은 느낌이죠?",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s7-4",
+      "slideId": "s7",
+      "lang": "en",
+      "text": "a broken window",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s7-5",
+      "slideId": "s7",
+      "lang": "ko",
+      "text": "깨진 창문. 창문이 스스로 깬 게 아니라 누군가에 의해 깨졌어요. 그래서 과거분사 브로큰을 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s8-1",
+      "slideId": "s8",
+      "lang": "ko",
+      "text": "그런데 예외가 하나 있어요. 꼭 짚고 갈게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s8-2",
+      "slideId": "s8",
+      "lang": "ko",
+      "text": "폴, 떨어지다처럼 목적어가 없는 동사는 과거분사가 수동이 아니라 완료를 뜻해요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s8-3",
+      "slideId": "s8",
+      "lang": "en",
+      "text": "fallen leaves",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s8-4",
+      "slideId": "s8",
+      "lang": "ko",
+      "text": "떨어진 나뭇잎, 낙엽이에요. 나뭇잎이 떨어짐을 당한 게 아니라 이미 다 떨어진 거죠.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s8-5",
+      "slideId": "s8",
+      "lang": "ko",
+      "text": "이렇게 이미 끝난 일을 나타내는 과거분사도 있다는 것, 기억해 두세요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s9-1",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "그럼 분사는 문장에서 어떤 일을 할까요? 세 가지예요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s9-2",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "첫째, 명사 앞에서 명사를 꾸며요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s9-3",
+      "slideId": "s9",
+      "lang": "en",
+      "text": "a crying baby",
+      "emotion": "설명"
+    },
+    {
+      "id": "s9-4",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "우는 아기.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s9-5",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "둘째, be동사 뒤에서 주어가 어떤 상태인지 설명해요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s9-6",
+      "slideId": "s9",
+      "lang": "en",
+      "text": "The door is locked.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s9-7",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "문이 잠겨 있어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s9-8",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "셋째, 동사를 도와서 진행형, 수동태, 완료 시제를 만들어요. 이미 배운 문법에도 분사가 숨어 있었던 거예요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s9-9",
+      "slideId": "s9",
+      "lang": "ko",
+      "text": "오늘은 첫째와 둘째, 형용사처럼 쓰는 분사에 집중할게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s10-1",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "이제 문장 구조를 공식으로 정리해 볼게요. 첫 번째 공식이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s10-2",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "동사원형에 -ing를 붙인 현재분사를 먼저 쓰고,",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s10-3",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "그 뒤에 명사를 써요. 이 명사가 행동을 직접 하는 쪽이에요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s10-4",
+      "slideId": "s10",
+      "lang": "en",
+      "text": "Look at the sleeping baby.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s10-5",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "저 자고 있는 아기 좀 봐. 슬리핑이 바로 뒤의 베이비를 꾸미고 있죠?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s10-6",
+      "slideId": "s10",
+      "lang": "ko",
+      "text": "참고로 메이크처럼 알파벳 이로 끝나는 동사는, 그 이를 빼고 -ing를 붙여서 메이킹이라고 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s11-1",
+      "slideId": "s11",
+      "lang": "ko",
+      "text": "두 번째 공식이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s11-2",
+      "slideId": "s11",
+      "lang": "ko",
+      "text": "이번엔 과거분사를 먼저 쓰고,",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s11-3",
+      "slideId": "s11",
+      "lang": "ko",
+      "text": "그 뒤에 명사를 써요. 이 명사는 행동을 받는 쪽이에요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s11-4",
+      "slideId": "s11",
+      "lang": "en",
+      "text": "I bought a used car.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s11-5",
+      "slideId": "s11",
+      "lang": "ko",
+      "text": "나 중고차 샀어. 유즈드 카, 누군가에게 사용된 차, 그래서 중고차예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s12-1",
+      "slideId": "s12",
+      "lang": "ko",
+      "text": "세 번째 공식이에요. 분사가 be동사 뒤에 오는 경우예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s12-2",
+      "slideId": "s12",
+      "lang": "ko",
+      "text": "주어를 쓰고,",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s12-3",
+      "slideId": "s12",
+      "lang": "ko",
+      "text": "be동사를 쓰고,",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s12-4",
+      "slideId": "s12",
+      "lang": "ko",
+      "text": "그 뒤에 분사를 써요. 이 분사가 주어의 상태를 설명해요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s12-5",
+      "slideId": "s12",
+      "lang": "en",
+      "text": "The window is broken.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s12-6",
+      "slideId": "s12",
+      "lang": "ko",
+      "text": "창문이 깨져 있어. 고르는 기준은 똑같아요. 주어가 행동을 하는 쪽이면 -ing, 받는 쪽이면 과거분사예요.",
+      "emotion": "강조"
+    },
+    {
+      "id": "s13-1",
+      "slideId": "s13",
+      "lang": "ko",
+      "text": "이제 예문으로 연습해 볼게요. 원어민 발음을 잘 들어 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s13-2",
+      "slideId": "s13",
+      "lang": "en",
+      "text": "Don't wake the sleeping baby.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s13-3",
+      "slideId": "s13",
+      "lang": "ko",
+      "text": "자고 있는 아기 깨우지 마.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s13-4",
+      "slideId": "s13",
+      "lang": "ko",
+      "text": "아기가 직접 자고 있으니까 현재분사 슬리핑이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s14-1",
+      "slideId": "s14",
+      "lang": "ko",
+      "text": "두 번째 예문이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s14-2",
+      "slideId": "s14",
+      "lang": "en",
+      "text": "Be careful with the boiling water.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s14-3",
+      "slideId": "s14",
+      "lang": "ko",
+      "text": "끓는 물 조심해.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s14-4",
+      "slideId": "s14",
+      "lang": "ko",
+      "text": "물이 지금 보글보글 끓고 있죠? 그래서 보일링이에요. 이 단어는 잠시 뒤에 또 나오니까 기억해 두세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s15-1",
+      "slideId": "s15",
+      "lang": "ko",
+      "text": "세 번째예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s15-2",
+      "slideId": "s15",
+      "lang": "en",
+      "text": "I stepped on some broken glass.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s15-3",
+      "slideId": "s15",
+      "lang": "ko",
+      "text": "깨진 유리를 밟았어.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s15-4",
+      "slideId": "s15",
+      "lang": "ko",
+      "text": "유리는 깨짐을 당한 쪽이라 과거분사 브로큰이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s16-1",
+      "slideId": "s16",
+      "lang": "ko",
+      "text": "네 번째예요. 우리가 정말 좋아하는 음식이 나와요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s16-2",
+      "slideId": "s16",
+      "lang": "en",
+      "text": "Let's order fried chicken tonight.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s16-3",
+      "slideId": "s16",
+      "lang": "ko",
+      "text": "오늘 저녁에 프라이드치킨 시키자.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s16-4",
+      "slideId": "s16",
+      "lang": "ko",
+      "text": "프라이드가 바로 과거분사예요. 닭이 스스로 튀기는 게 아니라 튀겨진 거니까요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s17-1",
+      "slideId": "s17",
+      "lang": "ko",
+      "text": "다섯 번째예요. 카페에서 바로 쓸 수 있어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s17-2",
+      "slideId": "s17",
+      "lang": "en",
+      "text": "Can I get an iced coffee, please?",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s17-3",
+      "slideId": "s17",
+      "lang": "ko",
+      "text": "아이스커피 한 잔 주시겠어요?",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s17-4",
+      "slideId": "s17",
+      "lang": "ko",
+      "text": "우리는 아이스커피라고 하지만, 영어로는 끝에 트 소리가 붙어요. 얼음으로 차갑게 만들어진 커피라서 과거분사 아이스트예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s18-1",
+      "slideId": "s18",
+      "lang": "ko",
+      "text": "여섯 번째부터는 be동사 뒤에 오는 분사예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s18-2",
+      "slideId": "s18",
+      "lang": "en",
+      "text": "The game was really exciting.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s18-3",
+      "slideId": "s18",
+      "lang": "ko",
+      "text": "경기 진짜 흥미진진했어.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s18-4",
+      "slideId": "s18",
+      "lang": "ko",
+      "text": "경기가 사람들을 신나게 만드는 쪽이죠? 감정을 일으키는 쪽에는 -ing를 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s19-1",
+      "slideId": "s19",
+      "lang": "ko",
+      "text": "일곱 번째예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s19-2",
+      "slideId": "s19",
+      "lang": "en",
+      "text": "I'm so excited about the trip.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s19-3",
+      "slideId": "s19",
+      "lang": "ko",
+      "text": "나 여행 때문에 너무 신나.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s19-4",
+      "slideId": "s19",
+      "lang": "ko",
+      "text": "이번엔 내가 신나는 감정을 느끼는 쪽이에요. 감정을 느끼는 사람에게는 과거분사를 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s20-1",
+      "slideId": "s20",
+      "lang": "ko",
+      "text": "마지막 여덟 번째예요. 이번엔 의문문이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s20-2",
+      "slideId": "s20",
+      "lang": "en",
+      "text": "Is this seat taken?",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s20-3",
+      "slideId": "s20",
+      "lang": "ko",
+      "text": "이 자리 주인 있나요?",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s20-4",
+      "slideId": "s20",
+      "lang": "ko",
+      "text": "테이크, 툭, 테이큰. 누군가 이미 차지한 자리냐고 묻는 거예요. 카페나 영화관에서 꼭 쓰는 표현이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s21-1",
+      "slideId": "s21",
+      "lang": "ko",
+      "text": "이번엔 한국 학생들이 자주 틀리는 세 가지를 볼게요. 첫 번째예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s21-2",
+      "slideId": "s21",
+      "lang": "en",
+      "text": "I'm very interesting in K-pop.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s21-3",
+      "slideId": "s21",
+      "lang": "ko",
+      "text": "어디가 틀렸을까요? 케이팝에 관심을 느끼는 건 바로 나예요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s21-4",
+      "slideId": "s21",
+      "lang": "en",
+      "text": "I'm very interested in K-pop.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s21-5",
+      "slideId": "s21",
+      "lang": "ko",
+      "text": "감정을 느끼는 사람에게는 과거분사! 오프닝에서 본 보어드와 같은 원리예요.",
+      "emotion": "강조",
+      "reveal": 3
+    },
+    {
+      "id": "s22-1",
+      "slideId": "s22",
+      "lang": "ko",
+      "text": "두 번째 실수예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s22-2",
+      "slideId": "s22",
+      "lang": "en",
+      "text": "I had a boiling egg for breakfast.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s22-3",
+      "slideId": "s22",
+      "lang": "ko",
+      "text": "보일링 에그는 지금 끓고 있는 달걀이라는 이상한 뜻이 돼요. 달걀은 삶아진 쪽이죠?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s22-4",
+      "slideId": "s22",
+      "lang": "en",
+      "text": "I had a boiled egg for breakfast.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s22-5",
+      "slideId": "s22",
+      "lang": "ko",
+      "text": "그래서 과거분사 보일드를 써요. 끓는 물은 보일링, 삶은 달걀은 보일드. 같이 기억하세요.",
+      "emotion": "강조",
+      "reveal": 3
+    },
+    {
+      "id": "s23-1",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": "세 번째 실수예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s23-2",
+      "slideId": "s23",
+      "lang": "en",
+      "text": "The police found the stole car.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s23-3",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": "스톨은 과거형이에요. 명사를 꾸밀 수 있는 건 과거형이 아니라 과거분사예요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s23-4",
+      "slideId": "s23",
+      "lang": "en",
+      "text": "The police found the stolen car.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s23-5",
+      "slideId": "s23",
+      "lang": "ko",
+      "text": "스틸, 스톨, 스톨른. 세 번째 칸의 스톨른을 써야 해요. 불규칙 동사는 과거형과 과거분사를 꼭 구분하세요.",
+      "emotion": "강조",
+      "reveal": 3
+    },
+    {
+      "id": "s24-1",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "자, 이제 퀴즈예요! 첫 번째 문제. 빈칸에 알맞은 말을 골라 보세요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s24-2",
+      "slideId": "s24",
+      "lang": "en",
+      "text": "The ___ baby is so cute.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s24-3",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "보기는 1번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-4",
+      "slideId": "s24",
+      "lang": "en",
+      "text": "smiling",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-5",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": ", 2번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-6",
+      "slideId": "s24",
+      "lang": "en",
+      "text": "smiled",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-7",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": ", 3번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-8",
+      "slideId": "s24",
+      "lang": "en",
+      "text": "smile.",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s24-9",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "5초 드릴게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s24-10",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "",
+      "emotion": "설명",
+      "waitSec": 5
+    },
+    {
+      "id": "s24-11",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "정답은 1번",
+      "emotion": "칭찬",
+      "reveal": 1,
+      "joinNext": true
+    },
+    {
+      "id": "s24-12",
+      "slideId": "s24",
+      "lang": "en",
+      "text": "smiling!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s24-13",
+      "slideId": "s24",
+      "lang": "ko",
+      "text": "아기가 직접 웃고 있으니까 현재분사예요. 잘했어요!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s25-1",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "두 번째 문제예요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s25-2",
+      "slideId": "s25",
+      "lang": "en",
+      "text": "I need to fix this ___ chair.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s25-3",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "보기는 1번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-4",
+      "slideId": "s25",
+      "lang": "en",
+      "text": "breaking",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-5",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": ", 2번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-6",
+      "slideId": "s25",
+      "lang": "en",
+      "text": "broke",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-7",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": ", 3번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-8",
+      "slideId": "s25",
+      "lang": "en",
+      "text": "broken.",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s25-9",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "5초 드릴게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s25-10",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "",
+      "emotion": "설명",
+      "waitSec": 5
+    },
+    {
+      "id": "s25-11",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "정답은 3번",
+      "emotion": "칭찬",
+      "reveal": 1,
+      "joinNext": true
+    },
+    {
+      "id": "s25-12",
+      "slideId": "s25",
+      "lang": "en",
+      "text": "broken!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s25-13",
+      "slideId": "s25",
+      "lang": "ko",
+      "text": "의자는 부서짐을 당한 쪽이라 과거분사예요. 브로크는 과거형이라 명사를 꾸밀 수 없어요.",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s26-1",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "마지막 세 번째 문제예요. 조금 어려워요.",
+      "emotion": "질문"
+    },
+    {
+      "id": "s26-2",
+      "slideId": "s26",
+      "lang": "en",
+      "text": "This book is really ___.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s26-3",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "보기는 1번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s26-4",
+      "slideId": "s26",
+      "lang": "en",
+      "text": "interested",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s26-5",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": ", 2번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s26-6",
+      "slideId": "s26",
+      "lang": "en",
+      "text": "interesting",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s26-7",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": ", 3번",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s26-8",
+      "slideId": "s26",
+      "lang": "en",
+      "text": "interest.",
+      "emotion": "설명",
+      "joinNext": true
+    },
+    {
+      "id": "s26-9",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "5초 드릴게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s26-10",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "",
+      "emotion": "설명",
+      "waitSec": 5
+    },
+    {
+      "id": "s26-11",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "정답은 2번",
+      "emotion": "칭찬",
+      "reveal": 1,
+      "joinNext": true
+    },
+    {
+      "id": "s26-12",
+      "slideId": "s26",
+      "lang": "en",
+      "text": "interesting!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s26-13",
+      "slideId": "s26",
+      "lang": "ko",
+      "text": "책은 흥미를 느끼는 쪽이 아니라 일으키는 쪽이죠? 그래서 -ing예요. 세 문제 다 맞혔나요? 정말 잘했어요!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s27-1",
+      "slideId": "s27",
+      "lang": "ko",
+      "text": "오늘 배운 내용을 정리해 볼게요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s27-2",
+      "slideId": "s27",
+      "lang": "ko",
+      "text": "분사는 동사를 형용사처럼 쓰려고 모양을 바꾼 거예요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s27-3",
+      "slideId": "s27",
+      "lang": "ko",
+      "text": "현재분사 -ing는 뭐뭐 하는. 명사가 행동을 직접 해요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s27-4",
+      "slideId": "s27",
+      "lang": "ko",
+      "text": "과거분사는 뭐뭐 된. 명사가 행동을 받거나, 이미 끝난 일이에요.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s27-5",
+      "slideId": "s27",
+      "lang": "ko",
+      "text": "감정을 일으키는 쪽은 -ing, 감정을 느끼는 사람은 과거분사예요.",
+      "emotion": "강조",
+      "reveal": 4
+    },
+    {
+      "id": "s28-1",
+      "slideId": "s28",
+      "lang": "ko",
+      "text": "이제 오늘 배운 분사를 실제 회화에서 써 볼 시간이에요. 첫 번째 패턴은 친구의 말에 반응할 때 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s28-2",
+      "slideId": "s28",
+      "lang": "en",
+      "text": "That sounds …!",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s28-3",
+      "slideId": "s28",
+      "lang": "ko",
+      "text": "뜻은, 그거 뭐뭐 하겠다. 빈칸에는 감정을 일으키는 현재분사, -ing를 넣어요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s28-4",
+      "slideId": "s28",
+      "lang": "en",
+      "text": "That sounds exciting!",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s28-5",
+      "slideId": "s28",
+      "lang": "ko",
+      "text": "그거 신나겠다!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s28-6",
+      "slideId": "s28",
+      "lang": "en",
+      "text": "That sounds interesting.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s28-7",
+      "slideId": "s28",
+      "lang": "ko",
+      "text": "그거 흥미로운데. 상대의 계획이 감정을 일으키는 쪽이라 -ing예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s29-1",
+      "slideId": "s29",
+      "lang": "ko",
+      "text": "친구가 주말 계획을 이야기하는 상황이에요. 잘 들어 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s29-2",
+      "slideId": "s29",
+      "lang": "en",
+      "text": "We're going camping this weekend.",
+      "emotion": "설명",
+      "reveal": 1,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s29-3",
+      "slideId": "s29",
+      "lang": "en",
+      "text": "That sounds exciting! Can I come?",
+      "emotion": "설명",
+      "reveal": 2,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s29-4",
+      "slideId": "s29",
+      "lang": "en",
+      "text": "Of course! We leave Saturday morning.",
+      "emotion": "설명",
+      "reveal": 3,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s29-5",
+      "slideId": "s29",
+      "lang": "en",
+      "text": "Perfect. I'll bring some snacks.",
+      "emotion": "설명",
+      "reveal": 4,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s29-6",
+      "slideId": "s29",
+      "lang": "ko",
+      "text": "친구의 계획을 듣자마자 댓 사운즈 익사이팅으로 바로 반응했죠?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s30-1",
+      "slideId": "s30",
+      "lang": "ko",
+      "text": "이제 따라 해 볼까요? 먼저 천천히 들어 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s30-2",
+      "slideId": "s30",
+      "lang": "en",
+      "text": "That sounds exciting!",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 0.85
+    },
+    {
+      "id": "s30-3",
+      "slideId": "s30",
+      "lang": "ko",
+      "text": "이번엔 자연스러운 속도예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s30-4",
+      "slideId": "s30",
+      "lang": "en",
+      "text": "That sounds exciting!",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s30-5",
+      "slideId": "s30",
+      "lang": "ko",
+      "text": "잘했어요!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s31-1",
+      "slideId": "s31",
+      "lang": "ko",
+      "text": "두 번째 패턴은 내 기분이나 상태를 말할 때 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s31-2",
+      "slideId": "s31",
+      "lang": "en",
+      "text": "I'm so ….",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s31-3",
+      "slideId": "s31",
+      "lang": "ko",
+      "text": "뜻은, 나 너무 뭐뭐 해. 내가 감정을 느끼는 쪽이니까 빈칸에는 과거분사를 넣어요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s31-4",
+      "slideId": "s31",
+      "lang": "en",
+      "text": "I'm so tired today.",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s31-5",
+      "slideId": "s31",
+      "lang": "ko",
+      "text": "나 오늘 너무 피곤해.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s31-6",
+      "slideId": "s31",
+      "lang": "en",
+      "text": "I'm so confused.",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s31-7",
+      "slideId": "s31",
+      "lang": "ko",
+      "text": "나 너무 헷갈려. 여기에 -ing를 넣으면 뜻이 달라지니까 조심하세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s32-1",
+      "slideId": "s32",
+      "lang": "ko",
+      "text": "학교에서 친구와 수학 숙제 이야기를 하고 있어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s32-2",
+      "slideId": "s32",
+      "lang": "en",
+      "text": "Did you finish the math homework?",
+      "emotion": "설명",
+      "reveal": 1,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s32-3",
+      "slideId": "s32",
+      "lang": "en",
+      "text": "Not yet. I'm so confused.",
+      "emotion": "설명",
+      "reveal": 2,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s32-4",
+      "slideId": "s32",
+      "lang": "en",
+      "text": "Me too. Number five makes no sense.",
+      "emotion": "설명",
+      "reveal": 3,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s32-5",
+      "slideId": "s32",
+      "lang": "en",
+      "text": "Let's ask the teacher tomorrow.",
+      "emotion": "설명",
+      "reveal": 4,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s32-6",
+      "slideId": "s32",
+      "lang": "ko",
+      "text": "헷갈리는 감정을 느끼는 건 나니까, 컨퓨징이 아니라 컨퓨즈드예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s33-1",
+      "slideId": "s33",
+      "lang": "ko",
+      "text": "이제 따라 해 볼까요? 먼저 천천히 들어 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s33-2",
+      "slideId": "s33",
+      "lang": "en",
+      "text": "I'm so confused.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 0.85
+    },
+    {
+      "id": "s33-3",
+      "slideId": "s33",
+      "lang": "ko",
+      "text": "이번엔 자연스러운 속도예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s33-4",
+      "slideId": "s33",
+      "lang": "en",
+      "text": "I'm so confused.",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s33-5",
+      "slideId": "s33",
+      "lang": "ko",
+      "text": "잘했어요!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s34-1",
+      "slideId": "s34",
+      "lang": "ko",
+      "text": "세 번째 패턴은 상대가 무언가를 다 끝냈는지 물을 때 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s34-2",
+      "slideId": "s34",
+      "lang": "en",
+      "text": "Are you done with …?",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s34-3",
+      "slideId": "s34",
+      "lang": "ko",
+      "text": "뜻은, 뭐뭐 다 했어? 던은 두의 과거분사예요. 끝난 상태를 나타내는 형용사처럼 쓰여요.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s34-4",
+      "slideId": "s34",
+      "lang": "en",
+      "text": "Are you done with your homework?",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s34-5",
+      "slideId": "s34",
+      "lang": "ko",
+      "text": "숙제 다 했어?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s34-6",
+      "slideId": "s34",
+      "lang": "en",
+      "text": "Are you done with the charger?",
+      "emotion": "설명",
+      "reveal": 4
+    },
+    {
+      "id": "s34-7",
+      "slideId": "s34",
+      "lang": "ko",
+      "text": "충전기 다 썼어? 이렇게 물건을 다 썼는지 물을 때도 써요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s35-1",
+      "slideId": "s35",
+      "lang": "ko",
+      "text": "카페에서 직원이 다가와 빈 접시를 치워도 되는지 묻는 상황이에요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s35-2",
+      "slideId": "s35",
+      "lang": "en",
+      "text": "Excuse me, are you done with this plate?",
+      "emotion": "설명",
+      "reveal": 1,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s35-3",
+      "slideId": "s35",
+      "lang": "en",
+      "text": "Yes, I'm done. Thank you.",
+      "emotion": "설명",
+      "reveal": 2,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s35-4",
+      "slideId": "s35",
+      "lang": "en",
+      "text": "Can I get you anything else?",
+      "emotion": "설명",
+      "reveal": 3,
+      "type": "dialogue",
+      "speaker": "A"
+    },
+    {
+      "id": "s35-5",
+      "slideId": "s35",
+      "lang": "en",
+      "text": "No, I'm good. Thanks.",
+      "emotion": "설명",
+      "reveal": 4,
+      "type": "dialogue",
+      "speaker": "B"
+    },
+    {
+      "id": "s35-6",
+      "slideId": "s35",
+      "lang": "ko",
+      "text": "대답할 때도 아임 던, 과거분사로 간단하게 말했어요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s36-1",
+      "slideId": "s36",
+      "lang": "ko",
+      "text": "이제 따라 해 볼까요? 먼저 천천히 들어 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s36-2",
+      "slideId": "s36",
+      "lang": "en",
+      "text": "Are you done with this plate?",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 0.85
+    },
+    {
+      "id": "s36-3",
+      "slideId": "s36",
+      "lang": "ko",
+      "text": "이번엔 자연스러운 속도예요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s36-4",
+      "slideId": "s36",
+      "lang": "en",
+      "text": "Are you done with this plate?",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s36-5",
+      "slideId": "s36",
+      "lang": "ko",
+      "text": "잘했어요!",
+      "emotion": "칭찬"
+    },
+    {
+      "id": "s37-1",
+      "slideId": "s37",
+      "lang": "ko",
+      "text": "오늘 배운 회화 패턴 세 개, 다시 한번 떠올려 볼까요?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s37-2",
+      "slideId": "s37",
+      "lang": "en",
+      "text": "That sounds exciting!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s37-3",
+      "slideId": "s37",
+      "lang": "en",
+      "text": "I'm so confused.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s37-4",
+      "slideId": "s37",
+      "lang": "en",
+      "text": "Are you done with this plate?",
+      "emotion": "설명"
+    },
+    {
+      "id": "s37-5",
+      "slideId": "s37",
+      "lang": "ko",
+      "text": "감정을 일으키는 쪽은 -ing, 내가 느끼는 감정은 과거분사. 오늘 배운 기준 그대로죠? 꼭 소리 내서 써 보세요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s37-6",
+      "slideId": "s37",
+      "lang": "ko",
+      "text": "다음 강의는 명사를 꾸미는 분사예요. 내 옆에 앉아 있는 친구처럼, 분사가 명사 뒤에서 꾸미는 경우를 배워 볼 거예요.",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s37-7",
+      "slideId": "s37",
+      "lang": "ko",
+      "text": "오늘도 정말 수고했어요. 구독과 좋아요 부탁드리고, 다음 강의에서 만나요!",
+      "emotion": "칭찬"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "version": 1,
+  "slug": "present-past-participles-shorts-01",
+  "title": "현재분사와 과거분사 숏폼 1 — That sounds ~!",
+  "grammarPoint": {
+    "code": "G07-05-01",
+    "title": "현재분사와 과거분사"
+  },
+  "targetMinutes": 1,
+  "createdAt": "2026-11-11T22:34:48.892Z",
+  "format": "shorts",
+  "tempo": {
+    "koSpeedScale": 1.1,
+    "enSpeed": 1,
+    "gapScale": 0.6,
+    "leadInMs": 250,
+    "tailMs": 1200,
+    "repeatPause": {
+      "factor": 1.2,
+      "extraSec": 0
+    }
+  },
+  "slides": [
+    {
+      "id": "s1",
+      "type": "hook",
+      "data": {
+        "question": "'신나겠다!' 영어로 바로 나오나요?",
+        "sub": "3초 안에 떠올려 보세요"
+      },
+      "chapter": "훅"
+    },
+    {
+      "id": "s2",
+      "type": "pattern",
+      "data": {
+        "pattern": "That sounds ~!",
+        "ko": "그거 ~하겠다!",
+        "slot": "현재분사 (-ing)"
+      },
+      "chapter": "패턴"
+    },
+    {
+      "id": "s3",
+      "type": "examples",
+      "data": {
+        "examples": [
+          {
+            "en": "That sounds exciting!",
+            "ko": "그거 신나겠다!"
+          },
+          {
+            "en": "That sounds interesting.",
+            "ko": "그거 흥미로운데!"
+          },
+          {
+            "en": "That sounds amazing!",
+            "ko": "그거 진짜 멋지다!"
+          }
+        ]
+      },
+      "chapter": "예문"
+    },
+    {
+      "id": "s4",
+      "type": "repeat",
+      "data": {
+        "sentence": "That sounds exciting!",
+        "ko": "그거 신나겠다!",
+        "stress": [
+          "exciting"
+        ],
+        "links": [
+          {
+            "text": "That sounds",
+            "hint": "댓싸운즈"
+          }
+        ]
+      },
+      "chapter": "따라하기"
+    },
+    {
+      "id": "s5",
+      "type": "cta",
+      "data": {
+        "lectureTitle": "현재분사와 과거분사",
+        "message": "더 자세한 설명은 위고업잉글리시에서!"
+      },
+      "chapter": "위고업잉글리시 안내"
+    }
+  ],
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "text": "신나겠다! 영어로 바로 나오나요?",
+      "emotion": "질문"
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "이럴 땐 이 패턴 하나면 돼요.",
+      "emotion": "설명"
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "text": "That sounds …!",
+      "emotion": "강조",
+      "reveal": 1,
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "text": "뜻은, 그거 뭐뭐 하겠다. 상대의 계획이나 제안에 반응할 때 정말 자주 써요. 빈칸에는 감정을 일으키는 현재분사, -ing를 넣어요. 계획이 나를 신나게 만드는 쪽이니까요.",
+      "emotion": "강조",
+      "reveal": 2
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "예문 세 개, 바로 갈게요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "That sounds exciting!",
+      "emotion": "설명",
+      "reveal": 1
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "그거 신나겠다!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "That sounds interesting.",
+      "emotion": "설명",
+      "reveal": 2
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "그거 흥미로운데!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "text": "That sounds amazing!",
+      "emotion": "설명",
+      "reveal": 3
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "text": "그거 진짜 멋지다!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "text": "이제 따라 해 보세요!",
+      "emotion": "설명"
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "text": "That sounds exciting!",
+      "emotion": "설명",
+      "type": "repeat",
+      "speed": 1
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "text": "신나겠다, 재밌겠다, 멋지다. 빈칸만 바꾸면 다 말할 수 있어요. 친구가 계획을 말하면 오늘 패턴으로 바로 반응해 보세요. 더 자세한 설명은 위고업잉글리시에서!",
+      "emotion": "칭찬"
+    }
+  ]
+}

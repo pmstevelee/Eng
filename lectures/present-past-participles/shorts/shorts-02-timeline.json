@@ -1,0 +1,632 @@
+{
+  "version": 1,
+  "totalMs": 55276,
+  "segments": [
+    {
+      "id": "s1-1",
+      "slideId": "s1",
+      "lang": "ko",
+      "startMs": 250,
+      "endMs": 3440,
+      "words": [
+        {
+          "text": "나",
+          "startMs": 250,
+          "endMs": 468
+        },
+        {
+          "text": "너무",
+          "startMs": 614,
+          "endMs": 832
+        },
+        {
+          "text": "헷갈려!",
+          "startMs": 977,
+          "endMs": 1995
+        },
+        {
+          "text": "영어로",
+          "startMs": 2141,
+          "endMs": 2577
+        },
+        {
+          "text": "바로",
+          "startMs": 2650,
+          "endMs": 2868
+        },
+        {
+          "text": "나오나요?",
+          "startMs": 2905,
+          "endMs": 3440
+        }
+      ]
+    },
+    {
+      "id": "s2-1",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 3920,
+      "endMs": 6210,
+      "words": [
+        {
+          "text": "내",
+          "startMs": 3920,
+          "endMs": 4138
+        },
+        {
+          "text": "기분을",
+          "startMs": 4211,
+          "endMs": 4502
+        },
+        {
+          "text": "말할",
+          "startMs": 4575,
+          "endMs": 4865
+        },
+        {
+          "text": "땐",
+          "startMs": 4938,
+          "endMs": 5302
+        },
+        {
+          "text": "이",
+          "startMs": 5375,
+          "endMs": 5447
+        },
+        {
+          "text": "패턴이에요.",
+          "startMs": 5556,
+          "endMs": 6210
+        }
+      ]
+    },
+    {
+      "id": "s2-2",
+      "slideId": "s2",
+      "lang": "en",
+      "startMs": 6510,
+      "endMs": 7580,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 6510,
+          "endMs": 6880
+        },
+        {
+          "text": "so.",
+          "startMs": 6960,
+          "endMs": 7580
+        }
+      ],
+      "type": "pattern"
+    },
+    {
+      "id": "s2-3",
+      "slideId": "s2",
+      "lang": "ko",
+      "startMs": 7880,
+      "endMs": 22490,
+      "words": [
+        {
+          "text": "뜻은,",
+          "startMs": 7880,
+          "endMs": 8670
+        },
+        {
+          "text": "나",
+          "startMs": 8743,
+          "endMs": 8961
+        },
+        {
+          "text": "너무",
+          "startMs": 9179,
+          "endMs": 9543
+        },
+        {
+          "text": "뭐뭐",
+          "startMs": 9615,
+          "endMs": 9906
+        },
+        {
+          "text": "해.",
+          "startMs": 10015,
+          "endMs": 10634
+        },
+        {
+          "text": "피곤할",
+          "startMs": 10706,
+          "endMs": 11143
+        },
+        {
+          "text": "때,",
+          "startMs": 11215,
+          "endMs": 11652
+        },
+        {
+          "text": "헷갈릴",
+          "startMs": 11761,
+          "endMs": 12161
+        },
+        {
+          "text": "때,",
+          "startMs": 12234,
+          "endMs": 12597
+        },
+        {
+          "text": "놀랐을",
+          "startMs": 12670,
+          "endMs": 13106
+        },
+        {
+          "text": "때",
+          "startMs": 13179,
+          "endMs": 13470
+        },
+        {
+          "text": "다",
+          "startMs": 13543,
+          "endMs": 13761
+        },
+        {
+          "text": "쓸",
+          "startMs": 13834,
+          "endMs": 13906
+        },
+        {
+          "text": "수",
+          "startMs": 13943,
+          "endMs": 13979
+        },
+        {
+          "text": "있어요.",
+          "startMs": 14052,
+          "endMs": 14925
+        },
+        {
+          "text": "내가",
+          "startMs": 14997,
+          "endMs": 15215
+        },
+        {
+          "text": "감정을",
+          "startMs": 15288,
+          "endMs": 15652
+        },
+        {
+          "text": "느끼는",
+          "startMs": 15797,
+          "endMs": 16015
+        },
+        {
+          "text": "쪽이니까",
+          "startMs": 16088,
+          "endMs": 16815
+        },
+        {
+          "text": "빈칸에는",
+          "startMs": 16961,
+          "endMs": 17543
+        },
+        {
+          "text": "과거분사를",
+          "startMs": 17688,
+          "endMs": 18270
+        },
+        {
+          "text": "넣어요.",
+          "startMs": 18343,
+          "endMs": 19070
+        },
+        {
+          "text": "여기에",
+          "startMs": 19215,
+          "endMs": 19579
+        },
+        {
+          "text": "아이엔지를",
+          "startMs": 19652,
+          "endMs": 20161
+        },
+        {
+          "text": "넣으면",
+          "startMs": 20234,
+          "endMs": 20743
+        },
+        {
+          "text": "뜻이",
+          "startMs": 20815,
+          "endMs": 20961
+        },
+        {
+          "text": "달라지니까",
+          "startMs": 21034,
+          "endMs": 21761
+        },
+        {
+          "text": "조심하세요.",
+          "startMs": 21834,
+          "endMs": 22490
+        }
+      ]
+    },
+    {
+      "id": "s3-1",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 22970,
+      "endMs": 24910,
+      "words": [
+        {
+          "text": "예문",
+          "startMs": 22970,
+          "endMs": 23334
+        },
+        {
+          "text": "세",
+          "startMs": 23406,
+          "endMs": 23552
+        },
+        {
+          "text": "개로",
+          "startMs": 23661,
+          "endMs": 23915
+        },
+        {
+          "text": "연습해",
+          "startMs": 24061,
+          "endMs": 24352
+        },
+        {
+          "text": "볼게요!",
+          "startMs": 24461,
+          "endMs": 24910
+        }
+      ]
+    },
+    {
+      "id": "s3-2",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 25210,
+      "endMs": 27210,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 25210,
+          "endMs": 25530
+        },
+        {
+          "text": "so",
+          "startMs": 25690,
+          "endMs": 25930
+        },
+        {
+          "text": "tired",
+          "startMs": 26090,
+          "endMs": 26570
+        },
+        {
+          "text": "today.",
+          "startMs": 26810,
+          "endMs": 27210
+        }
+      ]
+    },
+    {
+      "id": "s3-3",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 27510,
+      "endMs": 29300,
+      "words": [
+        {
+          "text": "나",
+          "startMs": 27510,
+          "endMs": 27728
+        },
+        {
+          "text": "오늘",
+          "startMs": 27946,
+          "endMs": 28237
+        },
+        {
+          "text": "너무",
+          "startMs": 28310,
+          "endMs": 28601
+        },
+        {
+          "text": "피곤해",
+          "startMs": 28674,
+          "endMs": 29300
+        }
+      ]
+    },
+    {
+      "id": "s3-4",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 29600,
+      "endMs": 31360,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 29600,
+          "endMs": 29910
+        },
+        {
+          "text": "so",
+          "startMs": 30070,
+          "endMs": 30230
+        },
+        {
+          "text": "confused.",
+          "startMs": 30310,
+          "endMs": 31360
+        }
+      ]
+    },
+    {
+      "id": "s3-5",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 31660,
+      "endMs": 33250,
+      "words": [
+        {
+          "text": "나",
+          "startMs": 31660,
+          "endMs": 31878
+        },
+        {
+          "text": "너무",
+          "startMs": 32169,
+          "endMs": 32387
+        },
+        {
+          "text": "헷갈려",
+          "startMs": 32460,
+          "endMs": 33250
+        }
+      ]
+    },
+    {
+      "id": "s3-6",
+      "slideId": "s3",
+      "lang": "en",
+      "startMs": 33550,
+      "endMs": 35250,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 33550,
+          "endMs": 33870
+        },
+        {
+          "text": "so",
+          "startMs": 33950,
+          "endMs": 34110
+        },
+        {
+          "text": "surprised!",
+          "startMs": 34270,
+          "endMs": 35250
+        }
+      ]
+    },
+    {
+      "id": "s3-7",
+      "slideId": "s3",
+      "lang": "ko",
+      "startMs": 35550,
+      "endMs": 37490,
+      "words": [
+        {
+          "text": "나",
+          "startMs": 35550,
+          "endMs": 35768
+        },
+        {
+          "text": "진짜",
+          "startMs": 35841,
+          "endMs": 36205
+        },
+        {
+          "text": "깜짝",
+          "startMs": 36386,
+          "endMs": 36641
+        },
+        {
+          "text": "놀랐어!",
+          "startMs": 36714,
+          "endMs": 37490
+        }
+      ]
+    },
+    {
+      "id": "s4-1",
+      "slideId": "s4",
+      "lang": "ko",
+      "startMs": 37970,
+      "endMs": 39270,
+      "words": [
+        {
+          "text": "이제",
+          "startMs": 37970,
+          "endMs": 38406
+        },
+        {
+          "text": "따라",
+          "startMs": 38479,
+          "endMs": 38625
+        },
+        {
+          "text": "해",
+          "startMs": 38661,
+          "endMs": 38697
+        },
+        {
+          "text": "보세요!",
+          "startMs": 38770,
+          "endMs": 39270
+        }
+      ]
+    },
+    {
+      "id": "s4-2",
+      "slideId": "s4",
+      "lang": "en",
+      "startMs": 39570,
+      "endMs": 41350,
+      "words": [
+        {
+          "text": "I'm",
+          "startMs": 39570,
+          "endMs": 39890
+        },
+        {
+          "text": "so",
+          "startMs": 40050,
+          "endMs": 40210
+        },
+        {
+          "text": "confused.",
+          "startMs": 40290,
+          "endMs": 41350
+        }
+      ],
+      "type": "repeat",
+      "speed": 1,
+      "pauseEndMs": 43486
+    },
+    {
+      "id": "s5-1",
+      "slideId": "s5",
+      "lang": "ko",
+      "startMs": 43966,
+      "endMs": 54076,
+      "words": [
+        {
+          "text": "피곤해,",
+          "startMs": 43966,
+          "endMs": 44839
+        },
+        {
+          "text": "헷갈려,",
+          "startMs": 44984,
+          "endMs": 45711
+        },
+        {
+          "text": "놀랐어.",
+          "startMs": 45784,
+          "endMs": 46730
+        },
+        {
+          "text": "빈칸만",
+          "startMs": 46875,
+          "endMs": 47239
+        },
+        {
+          "text": "바꾸면",
+          "startMs": 47311,
+          "endMs": 47530
+        },
+        {
+          "text": "돼요.",
+          "startMs": 47675,
+          "endMs": 48330
+        },
+        {
+          "text": "오늘",
+          "startMs": 48402,
+          "endMs": 48621
+        },
+        {
+          "text": "내",
+          "startMs": 48766,
+          "endMs": 48839
+        },
+        {
+          "text": "기분,",
+          "startMs": 48911,
+          "endMs": 49493
+        },
+        {
+          "text": "이",
+          "startMs": 49566,
+          "endMs": 49639
+        },
+        {
+          "text": "패턴으로",
+          "startMs": 49784,
+          "endMs": 50221
+        },
+        {
+          "text": "한번",
+          "startMs": 50366,
+          "endMs": 50584
+        },
+        {
+          "text": "말해",
+          "startMs": 50657,
+          "endMs": 50766
+        },
+        {
+          "text": "보세요.",
+          "startMs": 50802,
+          "endMs": 51602
+        },
+        {
+          "text": "더",
+          "startMs": 51748,
+          "endMs": 51821
+        },
+        {
+          "text": "자세한",
+          "startMs": 51966,
+          "endMs": 52184
+        },
+        {
+          "text": "설명은",
+          "startMs": 52330,
+          "endMs": 52839
+        },
+        {
+          "text": "위고업잉글리시에서!",
+          "startMs": 52984,
+          "endMs": 54076
+        }
+      ]
+    }
+  ],
+  "slides": [
+    {
+      "id": "s1",
+      "startMs": 0,
+      "endMs": 3680
+    },
+    {
+      "id": "s2",
+      "startMs": 3680,
+      "endMs": 22730
+    },
+    {
+      "id": "s3",
+      "startMs": 22730,
+      "endMs": 37730
+    },
+    {
+      "id": "s4",
+      "startMs": 37730,
+      "endMs": 43726
+    },
+    {
+      "id": "s5",
+      "startMs": 43726,
+      "endMs": 55276
+    }
+  ],
+  "measured": true,
+  "audioFile": "narration.wav",
+  "loudnessLufs": -16.24,
+  "provider": "elevenlabs/eleven_v4"
+}

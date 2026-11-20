@@ -1,0 +1,108 @@
+{
+  "version": 1,
+  "slug": "present-past-participles",
+  "title": "현재분사와 과거분사",
+  "cards": [
+    {
+      "type": "cover",
+      "topic": "현재분사·과거분사",
+      "hook": "boring일까, bored일까?",
+      "label": "중학 영문법"
+    },
+    {
+      "type": "question",
+      "sentence": "I'm boring.",
+      "prompt": "이거 맞을까요?",
+      "hint": "'나 심심해'라는 뜻일까요?"
+    },
+    {
+      "type": "rule",
+      "heading": "심심할 땐 bored!",
+      "lines": [
+        "I'm boring. = 나는 **지루한 사람**이야",
+        "감정을 **느끼면** p.p., **일으키면** -ing"
+      ],
+      "example": {
+        "en": "I'm bored.",
+        "ko": "나 심심해"
+      }
+    },
+    {
+      "type": "rule",
+      "heading": "현재분사 -ing",
+      "formula": [
+        "동사원형 + -ing"
+      ],
+      "lines": [
+        "**~하는** · 명사가 행동을 **직접 해요**"
+      ],
+      "example": {
+        "en": "a barking dog",
+        "ko": "짖고 있는 개"
+      }
+    },
+    {
+      "type": "rule",
+      "heading": "과거분사 p.p.",
+      "formula": [
+        "-ed / 불규칙 변화"
+      ],
+      "lines": [
+        "**~된** · 명사가 행동을 **받아요**"
+      ],
+      "example": {
+        "en": "a broken window",
+        "ko": "깨진 창문"
+      }
+    },
+    {
+      "type": "mistakes",
+      "heading": "흔한 실수 TOP 3",
+      "items": [
+        {
+          "wrong": "I'm interesting in K-pop.",
+          "right": "I'm interested in K-pop."
+        },
+        {
+          "wrong": "a boiling egg",
+          "right": "a boiled egg"
+        },
+        {
+          "wrong": "the stole car",
+          "right": "the stolen car"
+        }
+      ]
+    },
+    {
+      "type": "quiz",
+      "question": "아기가 직접 웃는다면?",
+      "sentence": "The ___ baby is so cute.",
+      "choices": [
+        "smiling",
+        "smiled",
+        "smile"
+      ]
+    },
+    {
+      "type": "answer",
+      "answer": "smiling",
+      "sentence": "The smiling baby is so cute.",
+      "explanation": "아기가 직접 웃어요 → 현재분사 smiling"
+    },
+    {
+      "type": "pattern",
+      "pattern": "That sounds ~!",
+      "slot": "현재분사 (-ing)",
+      "ko": "그거 ~하겠다!",
+      "example": {
+        "en": "That sounds exciting!",
+        "ko": "그거 신나겠다!"
+      }
+    },
+    {
+      "type": "cta",
+      "lectureTitle": "현재분사와 과거분사",
+      "message": "저장하고 복습하세요"
+    }
+  ]
+}
