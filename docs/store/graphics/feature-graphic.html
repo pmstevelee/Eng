@@ -1,0 +1,60 @@
+<!doctype html>
+<!-- Google Play 그래픽 이미지 1024×500 원본. 렌더: README 참고 (Chrome headless) -->
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<style>
+  @font-face { font-family: P; font-weight: 800; src: url(../../../public/fonts/pretendard/Pretendard-ExtraBold.woff2); }
+  @font-face { font-family: P; font-weight: 600; src: url(../../../public/fonts/pretendard/Pretendard-SemiBold.woff2); }
+  html, body { margin: 0; width: 1024px; height: 500px; overflow: hidden; }
+  body { background: #FFFFFF; font-family: P, sans-serif; color: #21242C; position: relative; }
+  .left { position: absolute; left: 72px; top: 92px; width: 520px; }
+  .brand { display: flex; align-items: center; gap: 16px; }
+  .brand img { width: 84px; height: 84px; margin-left: -10px; }
+  .brand h1 { margin: 0; font-size: 54px; font-weight: 800; letter-spacing: -1.5px; }
+  .tag { margin: 26px 0 0; font-size: 31px; font-weight: 800; color: #1865F2; letter-spacing: -0.8px; line-height: 1.35; }
+  .chips { margin-top: 34px; display: flex; gap: 10px; flex-wrap: wrap; }
+  .chip { display: inline-flex; align-items: center; gap: 8px; padding: 9px 16px; border: 1px solid #E3E5E8; border-radius: 999px; font-size: 18px; font-weight: 600; color: #3B3D45; }
+  .chip i { width: 10px; height: 10px; border-radius: 50%; display: block; }
+  .cards { position: absolute; right: 64px; top: 78px; width: 330px; }
+  .card { border: 1px solid #E3E5E8; border-radius: 16px; background: #FFFFFF; padding: 22px 26px; }
+  .card + .card { margin-top: 18px; }
+  .label { font-size: 16px; font-weight: 600; display: flex; align-items: center; gap: 8px; }
+  .label i { width: 10px; height: 10px; border-radius: 50%; display: block; }
+  .word { margin-top: 10px; font-size: 44px; font-weight: 800; letter-spacing: -1px; }
+  .mean { margin-top: 2px; font-size: 22px; font-weight: 600; color: #6B6F7A; }
+  .rule { margin-top: 12px; font-size: 24px; font-weight: 800; letter-spacing: -0.5px; line-height: 1.45; }
+  .rule em { font-style: normal; color: #1865F2; }
+  .ok { margin-top: 14px; display: flex; gap: 6px; }
+  .ok span { flex: 1; height: 8px; border-radius: 4px; background: #1FAF54; }
+  .ok span.off { background: #E3E5E8; }
+</style>
+</head>
+<body>
+  <div class="left">
+    <div class="brand">
+      <img src="../../../../wegoup_app/assets/icon-only.png" alt="">
+      <h1>위고업잉글리시</h1>
+    </div>
+    <p class="tag">영단어와 기초 문법,<br>체계적으로 공부하고 관리해요</p>
+    <div class="chips">
+      <span class="chip"><i style="background:#7854F7"></i>단어 학습</span>
+      <span class="chip"><i style="background:#1865F2"></i>기초 문법</span>
+      <span class="chip"><i style="background:#1FAF54"></i>복습</span>
+      <span class="chip"><i style="background:#FFB100"></i>단어 시험</span>
+    </div>
+  </div>
+  <div class="cards">
+    <div class="card">
+      <div class="label" style="color:#7854F7"><i style="background:#7854F7"></i>오늘 복습할 단어</div>
+      <div class="word">borrow</div>
+      <div class="mean">빌리다</div>
+    </div>
+    <div class="card">
+      <div class="label" style="color:#1865F2"><i style="background:#1865F2"></i>기초 문법 · 현재진행형</div>
+      <div class="rule">She <em>is reading</em> a book.</div>
+      <div class="ok"><span></span><span></span><span></span><span class="off"></span></div>
+    </div>
+  </div>
+</body>
+</html>

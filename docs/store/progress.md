@@ -46,9 +46,20 @@
 - 2026-11-28 배포 완료(main 93c3c09, 미push 커밋 8개 포함). 운영에서 안내 페이지·앱 감지 스크립트·viewport-fit 확인
 - 남은 확인: 실제 로그인 상태로 앱에서 결제 메뉴가 사라지는지 (시뮬레이터에서 로그인 필요)
 
+## 2026-11-29 — 푸시 알림 연결 (2부 프롬프트 D, 코드만)
+- 방식: iOS·Android 모두 FCM (iOS는 Firebase Messaging SDK로 APNs→FCM 토큰). 서버는 라이브러리 없이 FCM HTTP v1 (`src/lib/push/fcm.ts`)
+- 앱(wegoup_app): AppDelegate Firebase 연결, firebase-ios-sdk(FirebaseMessaging) Swift Package, App.entitlements(aps-environment), Background Modes, Android POST_NOTIFICATIONS, UA에 `WegoupPush/1`
+- ivy: 권한 요청·토큰 등록·딥링크 브리지, 로그아웃 시 토큰 삭제, 테스트·단어 시험·문법 과제 배포 알림, 오늘의 미션 리마인더(cron `/api/cron/push-reminders`, 학원 설정 on/off)
+- 남은 일: Firebase 프로젝트·google-services.json·GoogleService-Info.plist·APNs 키 업로드·서비스 계정 환경변수(`docs/push-notifications.md` "처음 한 번 준비") → ivy 배포 → 실기기 테스트
+
 ## 다음 할 일
 - D&B 확인 메일(help@wegoupenglish.com) 확인 → 번호 받으면 company-info.md 에 기록
 - 번호 발급 후: 새 Google 계정(회사용)으로 Play Console 조직 계정 가입 (3부 3단계, US$25)
 - 발급 거절 시: 개인 계정 "이선용" 사용으로 전환
 - 기다리는 동안: 앱 개발(2부 프롬프트 D 푸시부터 — A·B·C 완료, C는 배포 후 앱에서 확인 필요)
 - Apple 멤버십 주소(캐나다) 변경 필요 여부 확인
+
+## 2026-11-29 — 스토어 제출 자료 (2부 프롬프트 E, 일부)
+- 작성: `listing.md`(포지셔닝 "단어·기초 문법을 체계적으로 공부하고 관리하는 앱", 이름·부제·설명·키워드·카테고리), `privacy-answers.md`(Apple App Privacy·Google 데이터 보안), `ratings-and-audience.md`(연령 등급·타깃층·광고 없음), `review-notes.md`(영문 심사 메모·앱 액세스), `privacy-page-review.md`(/privacy 반영 필요 사항), `graphics/google-feature-graphic-1024x500.png`
+- 스크린샷은 데모 학원·계정이 없어 촬영 전 → `screenshots/README.md`
+- 남은 일: 데모 학원·계정 3개 생성 → 스크린샷 촬영 / /privacy 수정(푸시 토큰·FCM·계정 삭제 안내·오타) / 만 14세 미만 동의·Google 타깃층 결정 / 학생 AI 크레딧 기능 앱 노출 여부 결정
