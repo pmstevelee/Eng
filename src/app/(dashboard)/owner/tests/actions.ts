@@ -7,6 +7,7 @@ import { getUsedLevelTestQuestions } from '@/lib/questions/usage-tracker'
 import { logActivity } from '@/lib/activity-log'
 import { ACTIVITY_ACTIONS } from '@/lib/constants/activity-actions'
 import { getCurrentUser } from '@/lib/auth'
+import { notifyStudentsOfAssignment } from '@/lib/push/send'
 
 async function getAuthedOwner() {
   const user = await getCurrentUser()
@@ -100,7 +101,7 @@ export async function createAndDeployTest(
 
   try {
     const students = await prisma.student.findMany({
-      where: { id: { in: studentIds }, status: 'ACTIVE' },
+      where: { id: { in: studentIds }, status: 'ACTIVE', user: { academyId: user.academyId } },
       select: { id: true, userId: true },
     })
 
@@ -161,6 +162,13 @@ export async function createAndDeployTest(
       action: ACTIVITY_ACTIONS.TEST_DEPLOY,
       metadata: { testId: test.id, type: input.type, studentCount: students.length },
     })
+    await notifyStudentsOfAssignment({
+      academyId: user.academyId!,
+      studentIds: students.map((s) => s.id),
+      title: '새 테스트가 배포되었어요',
+      body: `"${testTitle}" 테스트에 응시해 주세요.`,
+      link: '/student/tests',
+    })
     return { id: test.id }
   } catch (e) {
     console.error(e)
@@ -188,10 +196,11 @@ export async function deployExistingTest(
 
   try {
     const students = await prisma.student.findMany({
-      where: { id: { in: studentIds }, status: 'ACTIVE' },
+      where: { id: { in: studentIds }, status: 'ACTIVE', user: { academyId: user.academyId } },
       select: { id: true, userId: true },
     })
 
+    const newlyAssigned: string[] = []
     await prisma.$transaction(async (tx) => {
       await tx.test.update({ where: { id: testId }, data: { status: 'PUBLISHED' } })
 
@@ -200,6 +209,7 @@ export async function deployExistingTest(
           where: { testId, studentId: student.id },
         })
         if (!existing) {
+          newlyAssigned.push(student.id)
           await tx.testSession.create({
             data: {
               testId,
@@ -229,6 +239,13 @@ export async function deployExistingTest(
       academyId: user.academyId,
       action: ACTIVITY_ACTIONS.TEST_DEPLOY,
       metadata: { testId, studentCount: students.length },
+    })
+    await notifyStudentsOfAssignment({
+      academyId: user.academyId!,
+      studentIds: newlyAssigned,
+      title: '새 테스트가 배포되었어요',
+      body: `"${test.title}" 테스트에 응시해 주세요.`,
+      link: '/student/tests',
     })
     return {}
   } catch (e) {

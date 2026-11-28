@@ -11,6 +11,7 @@ import { ExamCategory } from '@/generated/prisma'
 import { getCurrentUser } from '@/lib/auth'
 import { logActivity } from '@/lib/activity-log'
 import { ACTIVITY_ACTIONS } from '@/lib/constants/activity-actions'
+import { getActiveStudentIdsOfClasses, notifyStudentsOfAssignment } from '@/lib/push/send'
 
 async function getAuthedTeacher() {
   const user = await getCurrentUser()
@@ -87,6 +88,15 @@ export async function createWordTestAssignment(input: CreateWordTestInput): Prom
     academyId: teacher.academyId,
     action: ACTIVITY_ACTIONS.WORD_TEST_ASSIGN,
     metadata: { assignmentId: assignment.id, setId, mode },
+  })
+
+  const classStudentIds = await getActiveStudentIdsOfClasses(classIds ?? [])
+  await notifyStudentsOfAssignment({
+    academyId: teacher.academyId!,
+    studentIds: Array.from(new Set([...(studentIds ?? []), ...classStudentIds])),
+    title: '새 단어 시험이 배포되었어요',
+    body: `"${title}" 단어 시험에 응시해 주세요.`,
+    link: `/student/words/test/${assignment.id}`,
   })
 
   revalidatePath(`/teacher/words/sets/${setId}`)

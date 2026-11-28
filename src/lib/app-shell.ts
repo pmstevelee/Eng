@@ -8,6 +8,16 @@
 
 export const APP_SHELL_UA_MARKER = 'WegoupApp/'
 
+/**
+ * 푸시를 지원하는 앱 빌드 표시 — Firebase 설정(google-services.json / GoogleService-Info.plist)이 들어간 빌드만 붙인다.
+ * 이 표시가 없는 예전 빌드에서 register()를 부르면 Android가 Firebase 미초기화로 죽을 수 있어 웹이 푸시를 건드리지 않는다.
+ */
+export const APP_PUSH_UA_MARKER = 'WegoupPush/'
+
+export function supportsAppPush(userAgent: string | null | undefined): boolean {
+  return isAppShellUserAgent(userAgent) && !!userAgent && userAgent.includes(APP_PUSH_UA_MARKER)
+}
+
 export type AppShellPlatform = 'ios' | 'android'
 
 export function isAppShellUserAgent(userAgent: string | null | undefined): boolean {

@@ -1,11 +1,15 @@
 'use server'
 
+import { cookies } from 'next/headers'
 import { prisma } from '@/lib/prisma/client'
 import { getCurrentUser } from '@/lib/auth'
 import { getRequestAppShellPlatform } from '@/lib/app-shell-server'
 import type { PushPlatform } from '@/generated/prisma'
 
 const MAX_TOKEN_LENGTH = 4096
+
+/** 이 기기의 푸시 토큰 — 로그아웃(signOut) 때 서버가 토큰을 지울 수 있게 httpOnly 쿠키로 보관 */
+const PUSH_TOKEN_COOKIE = 'wegoup-push-token'
 
 function toPushPlatform(platform: 'ios' | 'android'): PushPlatform {
   return platform === 'ios' ? 'IOS' : 'ANDROID'
@@ -35,6 +39,14 @@ export async function registerPushToken(token: string): Promise<{ error?: string
   } catch {
     return { error: '알림 등록 중 오류가 발생했습니다.' }
   }
+  const cookieStore = await cookies()
+  cookieStore.set(PUSH_TOKEN_COOKIE, trimmed, {
+    httpOnly: true,
+    secure: process.env.NODE_ENV === 'production',
+    sameSite: 'lax',
+    path: '/',
+    maxAge: 60 * 60 * 24 * 365,
+  })
   return {}
 }
 
@@ -51,5 +63,23 @@ export async function unregisterPushToken(token: string): Promise<{ error?: stri
   } catch {
     return { error: '알림 해제 중 오류가 발생했습니다.' }
   }
+  const cookieStore = await cookies()
+  cookieStore.delete(PUSH_TOKEN_COOKIE)
   return {}
+}
+
+/**
+ * 로그아웃 시 이 기기의 푸시 토큰을 지운다 (signOut에서 호출, 쿠키 기준).
+ * 세션이 끊긴 뒤라도 기기 토큰 자체를 지우는 것이라 소유자 확인 없이 삭제한다 — 이 기기는 더 이상 알림을 받지 않음.
+ */
+export async function clearPushTokenOnSignOut(): Promise<void> {
+  try {
+    const cookieStore = await cookies()
+    const token = cookieStore.get(PUSH_TOKEN_COOKIE)?.value
+    if (!token) return
+    cookieStore.delete(PUSH_TOKEN_COOKIE)
+    await prisma.devicePushToken.deleteMany({ where: { token } })
+  } catch (err) {
+    console.error('[push] 로그아웃 토큰 정리 실패:', err)
+  }
 }

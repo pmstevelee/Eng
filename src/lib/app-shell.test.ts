@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
 import {
+  supportsAppPush,
   getAppShellPlatform,
   isAppBlockedPaymentPath,
   isAppShellUserAgent,
@@ -49,5 +50,14 @@ describe('isAppBlockedPaymentPath', () => {
     expect(isAppBlockedPaymentPath('/owner/creditsX')).toBe(false)
     expect(isAppBlockedPaymentPath('/student/settings')).toBe(false)
     expect(isAppBlockedPaymentPath('/admin/credits')).toBe(false)
+  })
+})
+
+describe('supportsAppPush', () => {
+  it('WegoupPush 표시가 있는 앱 빌드만 푸시를 쓴다', () => {
+    expect(supportsAppPush(`${IOS_UA} WegoupPush/1`)).toBe(true)
+    expect(getAppShellPlatform(`${ANDROID_UA} WegoupPush/1`)).toBe('android')
+    expect(supportsAppPush(IOS_UA)).toBe(false)
+    expect(supportsAppPush(`${SAFARI_UA} WegoupPush/1`)).toBe(false)
   })
 })

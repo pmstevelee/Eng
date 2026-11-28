@@ -5,6 +5,7 @@ import { getCurrentUser } from '@/lib/auth'
 import { prisma } from '@/lib/prisma/client'
 import { logActivity } from '@/lib/activity-log'
 import { ACTIVITY_ACTIONS } from '@/lib/constants/activity-actions'
+import { notifyStudentsOfAssignment } from '@/lib/push/send'
 
 export async function saveTeacherComment(input: {
   studentId: string
@@ -328,6 +329,14 @@ export async function deployLevelTestToStudent(input: {
       status: 'NOT_STARTED',
       isPlacement: true,
     },
+  })
+
+  await notifyStudentsOfAssignment({
+    academyId: user.academyId,
+    studentIds: [input.studentId],
+    title: '레벨 테스트가 배포되었어요',
+    body: '선생님이 레벨 테스트를 보냈어요. 시간을 내서 응시해 주세요.',
+    link: `/student/tests/${session.id}`,
   })
 
   revalidatePath(`/teacher/students/${input.studentId}`)

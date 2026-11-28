@@ -199,4 +199,5 @@
 - **앱 안에는 결제·구독·크레딧 구매 UI를 두지 않는다**(Apple 3.1.1 / Google Play 결제 정책): 경로 `APP_BLOCKED_PAYMENT_PREFIXES` → 미들웨어가 `/app-payment-notice`로 rewrite, 해당 경로 링크는 globals.css가 숨김. 새 결제 경로·버튼을 만들면 목록에 추가하거나 `app-hide` 클래스를 붙일 것. 안내 문구에 외부 결제 링크·웹 주소 링크 금지
 - safe-area: `--app-safe-top/bottom`(앱에서만 값이 생김). 화면 높이를 100dvh로 잡는 고정 레이아웃은 이 변수를 빼서 계산
 - 푸시 토큰 `device_push_tokens`(`DevicePushToken`, 사용자 삭제 시 Cascade), 등록/해제 `src/lib/push/token-actions.ts`
+- 푸시는 iOS·Android 모두 **FCM**(iOS는 앱 AppDelegate가 APNs→FCM 토큰 변환). 발송 `src/lib/push/send.ts` `sendPushToUsers()`(라이브러리 없이 `fcm.ts`, 만료 토큰 자동 삭제, `PUSH_MODE=live`일 때만 실제 발송). 학생 배정 알림은 `notifyStudentsOfAssignment()`, 학원 설정 `settingsJson.push`(`src/lib/push/settings.ts`, 알림톡 설정과 별개). 앱 연결 `AppPushBridge`(UA `WegoupPush/` 있는 빌드만), 로그아웃 시 쿠키로 토큰 삭제. 상세·실기기 테스트 `docs/push-notifications.md`
 - 이 SSD는 exFAT라 `node_modules/.bin`이 비어 있다 → `node node_modules/<pkg>/...`로 실행 (dev 서버는 launch.json "Next.js Dev Server (node)")

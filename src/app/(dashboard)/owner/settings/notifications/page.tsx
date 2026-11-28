@@ -3,6 +3,8 @@ import { unstable_cache } from 'next/cache'
 import { getCurrentUser } from '@/lib/auth'
 import { prisma } from '@/lib/prisma/client'
 import { NotificationsClient } from './_components/notifications-client'
+import { PushSettingsClient } from './_components/push-settings-client'
+import { readPushSettings } from '@/lib/push/settings'
 
 const DEFAULT_SETTINGS = {
   newTeacherJoin: true,
@@ -62,6 +64,7 @@ export default async function NotificationsSettingsPage() {
         <p className="text-sm text-gray-500 mt-1">학원 운영과 관련된 알림을 관리합니다.</p>
       </div>
       <NotificationsClient initialSettings={settings} />
+      <PushSettingsClient initialSettings={readPushSettings(academy?.settingsJson)} />
     </div>
   )
 }

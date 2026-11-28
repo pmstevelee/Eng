@@ -14,6 +14,7 @@ import {
 import { ACTIVE_PROFILE_COOKIE, setSessionProfileCookies } from '@/lib/account/multi-academy'
 import { logActivity } from '@/lib/activity-log'
 import { ACTIVITY_ACTIONS } from '@/lib/constants/activity-actions'
+import { clearPushTokenOnSignOut } from '@/lib/push/token-actions'
 import type { Role } from '@/types'
 
 const ROLE_REDIRECT: Record<Role, string> = {
@@ -176,6 +177,8 @@ export async function findId(
 }
 
 export async function signOut(): Promise<void> {
+  // 앱: 이 기기의 푸시 토큰 해제 (로그아웃한 기기로 알림이 가지 않게)
+  await clearPushTokenOnSignOut()
   // scope: 'local'을 사용해 Supabase Auth 서버 호출(~300-500ms)을 생략한다.
   // 어차피 쿠키 삭제로 클라이언트는 즉시 무효화되며, 토큰은 1시간 후 자연 만료된다.
   try {

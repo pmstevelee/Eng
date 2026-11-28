@@ -11,6 +11,7 @@ import { logActivity } from '@/lib/activity-log'
 import { ACTIVITY_ACTIONS, type ActivityAction } from '@/lib/constants/activity-actions'
 import { LEVEL_TO_CEFR } from '@/lib/constants/levels'
 import { dbDate } from '@/lib/attendance/time'
+import { getActiveStudentIdsOfClasses, notifyStudentsOfAssignment } from '@/lib/push/send'
 import { chargeAiCredits, getCreditPricing, getWallet, walletAcademyIdOf } from '@/lib/credits/wallet'
 import { AI_MODEL } from '@/lib/openai/models'
 import { generateGrammarQuestions } from '@/lib/openai/grammar-questions'
@@ -88,7 +89,7 @@ async function appendToClass(params: {
   dates: (pointCount: number) => { startKey: string | null; dueKey: string | null }[]
 }): Promise<{ added: number; skippedDuplicate: number; skippedHidden: number }> {
   const { scope, cls, pointIds } = params
-  return prisma.$transaction(async (tx) => {
+  const result = await prisma.$transaction(async (tx) => {
     await tx.$queryRawUnsafe('SELECT id FROM classes WHERE id = $1 FOR UPDATE', cls.id)
     const [existing, visible] = await Promise.all([
       tx.grammarAssignment.findMany({ where: { classId: cls.id }, select: { grammarPointId: true, sortOrder: true } }),
@@ -119,6 +120,16 @@ async function appendToClass(params: {
     }
     return { added: plan.toAdd.length, skippedDuplicate: plan.skippedDuplicate, skippedHidden: plan.skippedHidden }
   }, TX_OPTIONS)
+  if (result.added > 0) {
+    await notifyStudentsOfAssignment({
+      academyId: cls.academyId,
+      studentIds: await getActiveStudentIdsOfClasses([cls.id]),
+      title: '새 문법 과제가 배정되었어요',
+      body: `문법 단원 ${result.added}개가 추가되었어요. 지금 확인해 보세요.`,
+      link: '/student/grammar',
+    })
+  }
+  return result
 }
 
 /** ① 코스 불러오기 — 템플릿 포인트를 반 배정으로 복사 (템플릿을 나중에 고쳐도 배정은 그대로) */
@@ -356,6 +367,15 @@ export async function assignGrammarToStudent(
       }
       return { added: plan.toAdd.length, skippedDuplicate: plan.skippedDuplicate, skippedHidden: plan.skippedHidden }
     }, TX_OPTIONS)
+    if (res.added > 0) {
+      await notifyStudentsOfAssignment({
+        academyId: student.academyId,
+        studentIds: [student.id],
+        title: '새 문법 과제가 배정되었어요',
+        body: `문법 단원 ${res.added}개가 추가되었어요. 지금 확인해 보세요.`,
+        link: '/student/grammar',
+      })
+    }
     await logManage(scope, student.academyId, ACTIVITY_ACTIONS.GRAMMAR_ASSIGNMENT_CHANGE, {
       op: 'assign-student',
       studentId: student.id,

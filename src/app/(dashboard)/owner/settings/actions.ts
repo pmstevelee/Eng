@@ -14,6 +14,7 @@ import { GRAMMAR_QUESTIONS_RANGE } from '@/lib/words/settings'
 import { getOwnerAcademyIds } from '@/lib/branch'
 import { MASTERY_REVIEW_STREAK_RANGE, PASS_SCORE_RANGE } from '@/lib/grammar/constants'
 import { isValidPassScore, PASS_SCORE_STEP } from '@/lib/grammar/assignment-plan'
+import { isMissionReminderHour, type AcademyPushSettings } from '@/lib/push/settings'
 
 export async function withdrawAcademy(
   formData: FormData,
@@ -180,6 +181,48 @@ export async function updateNotificationSettings(settings: {
     },
   })
 
+  revalidatePath('/owner/settings/notifications')
+  return { success: true }
+}
+
+/** 앱 푸시 설정 (학생 앱) — settingsJson.push. 학부모 알림톡 설정과는 별개 */
+export async function updatePushSettings(
+  settings: AcademyPushSettings,
+): Promise<{ error?: string; success?: boolean }> {
+  const user = await getCurrentUser()
+  if (!user || user.role !== 'ACADEMY_OWNER' || !user.academyId) return { error: '권한이 없습니다.' }
+  if (
+    typeof settings?.testAssigned !== 'boolean' ||
+    typeof settings?.dailyMissionReminder !== 'boolean' ||
+    !isMissionReminderHour(settings?.dailyMissionHour)
+  ) {
+    return { error: '잘못된 설정 값입니다.' }
+  }
+
+  const academy = await prisma.academy.findUnique({
+    where: { id: user.academyId },
+    select: { settingsJson: true },
+  })
+  const currentSettings =
+    academy?.settingsJson && typeof academy.settingsJson === 'object' && !Array.isArray(academy.settingsJson)
+      ? (academy.settingsJson as Record<string, unknown>)
+      : {}
+
+  await prisma.academy.update({
+    where: { id: user.academyId },
+    data: {
+      settingsJson: {
+        ...currentSettings,
+        push: {
+          testAssigned: settings.testAssigned,
+          dailyMissionReminder: settings.dailyMissionReminder,
+          dailyMissionHour: settings.dailyMissionHour,
+        },
+      },
+    },
+  })
+
+  revalidateTag(`academy-${user.academyId}`)
   revalidatePath('/owner/settings/notifications')
   return { success: true }
 }

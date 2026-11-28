@@ -6,6 +6,7 @@ import { getConsultationBadgeCount } from '@/lib/consultation/follow-up-actions'
 import { Sidebar } from './sidebar'
 import { Header } from './header'
 import { NAV_ITEMS } from './nav-items'
+import { AppPushBridge } from '@/components/shared/app-push-bridge'
 import type { Role } from '@/types'
 import type { BranchOption } from './branch-switcher'
 import type { AcademyOption } from './academy-switcher'
@@ -109,6 +110,7 @@ export function DashboardLayout({
 
   return (
     <div className="flex h-[calc(100dvh-var(--app-safe-top)-var(--app-safe-bottom))] overflow-hidden bg-gray-50">
+      <AppPushBridge userId={userId} />
       <Sidebar
         navItems={navItems}
         badges={navBadges}
