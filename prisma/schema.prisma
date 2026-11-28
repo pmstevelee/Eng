@@ -428,6 +428,7 @@ model User {
   writtenComments          TeacherComment[]          @relation("CommentAuthor")
   generatedReports         Report[]                  @relation("ReportGenerator")
   notifications            Notification[]
+  devicePushTokens         DevicePushToken[]
   announcements            Announcement[]            @relation("AnnouncementAuthor")
   levelAssessments         LevelAssessment[]         @relation("AssessmentOverrider")
   questionReports          QuestionReport[]          @relation("ReportedBy")
@@ -791,6 +792,27 @@ model Notification {
   @@index([academyId])
   @@index([createdAt])
   @@map("notifications")
+}
+
+/// 모바일 앱(iOS/Android) 푸시 토큰 — 앱 로그인 시 등록, 로그아웃 시 해제.
+/// 사용자(학원별 프로필) 삭제 시 함께 삭제된다(onDelete: Cascade).
+model DevicePushToken {
+  id         String       @id @default(uuid())
+  userId     String       @map("user_id")
+  token      String       @unique
+  platform   PushPlatform
+  lastUsedAt DateTime     @default(now()) @map("last_used_at")
+  createdAt  DateTime     @default(now()) @map("created_at")
+
+  user User @relation(fields: [userId], references: [id], onDelete: Cascade)
+
+  @@index([userId])
+  @@map("device_push_tokens")
+}
+
+enum PushPlatform {
+  IOS
+  ANDROID
 }
 
 /// 19. 공지사항

@@ -1,6 +1,11 @@
 import { NextResponse, type NextRequest } from 'next/server'
 import { updateSession } from '@/lib/supabase/middleware'
 import type { Role } from '@/types'
+import {
+  APP_PAYMENT_NOTICE_PATH,
+  isAppBlockedPaymentPath,
+  isAppShellUserAgent,
+} from '@/lib/app-shell'
 
 const ROLE_REDIRECT: Record<Role, string> = {
   SUPER_ADMIN: '/admin',
@@ -103,6 +108,20 @@ export async function middleware(request: NextRequest) {
         return logAndReturn(NextResponse.redirect(new URL(allowedPrefix, request.url)))
       }
     }
+  }
+
+  // 모바일 앱(WebView)에서는 결제·구독·크레딧 구매 화면을 열지 않는다 (Apple 3.1.1 / Google Play 결제 정책)
+  // URL은 그대로 두고 안내 페이지를 보여준다. 갱신된 Supabase 세션 쿠키는 그대로 옮긴다.
+  if (
+    isAppShellUserAgent(request.headers.get('user-agent')) &&
+    isAppBlockedPaymentPath(pathname)
+  ) {
+    const noticeUrl = request.nextUrl.clone()
+    noticeUrl.pathname = APP_PAYMENT_NOTICE_PATH
+    noticeUrl.search = ''
+    const rewrite = NextResponse.rewrite(noticeUrl)
+    supabaseResponse.cookies.getAll().forEach((cookie) => rewrite.cookies.set(cookie))
+    return logAndReturn(rewrite)
   }
 
   return logAndReturn(supabaseResponse)

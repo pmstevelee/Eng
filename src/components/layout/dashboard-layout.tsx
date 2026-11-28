@@ -108,7 +108,7 @@ export function DashboardLayout({
   const handleOpenMobile = useCallback(() => setIsMobileOpen(true), [])
 
   return (
-    <div className="flex h-[100dvh] overflow-hidden bg-gray-50">
+    <div className="flex h-[calc(100dvh-var(--app-safe-top)-var(--app-safe-bottom))] overflow-hidden bg-gray-50">
       <Sidebar
         navItems={navItems}
         badges={navBadges}

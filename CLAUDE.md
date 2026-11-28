@@ -192,3 +192,11 @@
 - 네이버 블로그(`npm run blog`/`blog:publish`): `lectures/{slug}/blog/` (keywords.md · blog-post.md · blog-meta.json · publish-log.md · images/ · screenshots/). 원고 형식·검사 `src/lib/lecture-pipeline/blog.ts`, AI `scripts/lecture/ai-blog.ts`(유튜브 설명·카드뉴스 캡션 한국어 문장 재사용 금지)
   - 등록은 ego lite(`ego-browser nodejs`, 작업 공간은 실행마다 "naver blog {slug} {시각}")로 **임시저장(저장 버튼)까지만**. 태그·카테고리는 상단 "발행" 버튼이 여는 설정 창에서만 입력 가능 → 창만 열고 Esc로 닫는다. 창 안 최종 발행(`confirm_btn`)은 절대 누르지 않는다(2026-11-02 사용자 승인 범위). 요소를 못 찾으면 추측 클릭 없이 멈춤
   - 네이버 아이디·비밀번호는 코드·.env에 넣지 않는다 (사용자가 ego lite에서 직접 로그인)
+
+## 모바일 앱 (iOS/Android, Capacitor)
+- 앱 프로젝트는 별도 레포 `/Volumes/SANDISK SSD/Downloads/wegoup_app` (원격 URL login.wegoupenglish.com을 여는 WebView). 스토어 진행 기록 `docs/store/progress.md`, 계획 `docs/mobile-app-release-plan.md`
+- 앱 감지: User-Agent의 `WegoupApp/` — `src/lib/app-shell.ts`(공용), 서버 `isAppShell()`(`app-shell-server.ts`), 클라이언트 `useIsAppShell()`, CSS `html[data-app-shell]`(루트 레이아웃 인라인 스크립트)
+- **앱 안에는 결제·구독·크레딧 구매 UI를 두지 않는다**(Apple 3.1.1 / Google Play 결제 정책): 경로 `APP_BLOCKED_PAYMENT_PREFIXES` → 미들웨어가 `/app-payment-notice`로 rewrite, 해당 경로 링크는 globals.css가 숨김. 새 결제 경로·버튼을 만들면 목록에 추가하거나 `app-hide` 클래스를 붙일 것. 안내 문구에 외부 결제 링크·웹 주소 링크 금지
+- safe-area: `--app-safe-top/bottom`(앱에서만 값이 생김). 화면 높이를 100dvh로 잡는 고정 레이아웃은 이 변수를 빼서 계산
+- 푸시 토큰 `device_push_tokens`(`DevicePushToken`, 사용자 삭제 시 Cascade), 등록/해제 `src/lib/push/token-actions.ts`
+- 이 SSD는 exFAT라 `node_modules/.bin`이 비어 있다 → `node node_modules/<pkg>/...`로 실행 (dev 서버는 launch.json "Next.js Dev Server (node)")

@@ -128,3 +128,37 @@
 main {
   -webkit-overflow-scrolling: touch;
 }
+
+/* ── 모바일 앱(WebView) 전용 ─────────────────────────────────────────────
+   <html data-app-shell> 은 루트 레이아웃 인라인 스크립트가 User-Agent(WegoupApp/)를 보고 붙인다.
+   1) 결제·구독·크레딧 구매 링크 숨김 (Apple 3.1.1 / Google Play 결제 정책)
+      — src/lib/app-shell.ts 의 APP_BLOCKED_PAYMENT_PREFIXES 와 같은 목록. 직접 URL 접근은 미들웨어가 막는다
+   2) safe-area: 상단 노치·상태 표시줄, 하단 홈 바 영역만큼 여백
+      — Android는 Capacitor SystemBars(insetsHandling: css)가 --safe-area-inset-* 를 넣어 준다 */
+:root {
+  --app-safe-top: 0px;
+  --app-safe-bottom: 0px;
+}
+
+html[data-app-shell] {
+  --app-safe-top: var(--safe-area-inset-top, env(safe-area-inset-top, 0px));
+  --app-safe-bottom: var(--safe-area-inset-bottom, env(safe-area-inset-bottom, 0px));
+}
+
+html[data-app-shell] body {
+  padding-top: var(--app-safe-top);
+  padding-bottom: var(--app-safe-bottom);
+}
+
+html[data-app-shell] .app-safe-fixed {
+  padding-top: var(--app-safe-top);
+  padding-bottom: var(--app-safe-bottom);
+}
+
+html[data-app-shell] a[href^="/owner/billing"],
+html[data-app-shell] a[href^="/owner/credits"],
+html[data-app-shell] a[href^="/owner/settings/subscription"],
+html[data-app-shell] a[href^="/student/credits"],
+html[data-app-shell] .app-hide {
+  display: none !important;
+}
