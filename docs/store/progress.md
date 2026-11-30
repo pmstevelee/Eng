@@ -58,3 +58,71 @@
 - 발급 거절 시: 개인 계정 "이선용" 사용으로 전환
 - 기다리는 동안: 앱 개발(2부 프롬프트 D 푸시부터 — A·B·C 완료, C는 배포 후 앱에서 확인 필요)
 - Apple 멤버십 주소(캐나다) 변경 필요 여부 확인
+
+## 2026-11-29 — 스토어 제출 자료 (2부 프롬프트 E, 일부)
+- 작성: `listing.md`(포지셔닝 "단어·기초 문법을 체계적으로 공부하고 관리하는 앱", 이름·부제·설명·키워드·카테고리), `privacy-answers.md`(Apple App Privacy·Google 데이터 보안), `ratings-and-audience.md`(연령 등급·타깃층·광고 없음), `review-notes.md`(영문 심사 메모·앱 액세스), `privacy-page-review.md`(/privacy 반영 필요 사항), `graphics/google-feature-graphic-1024x500.png`
+- 스크린샷은 데모 학원·계정이 없어 촬영 전 → `screenshots/README.md`
+- 남은 일: 데모 학원·계정 3개 생성 → 스크린샷 촬영 / /privacy 수정(푸시 토큰·FCM·계정 삭제 안내·오타) / 만 14세 미만 동의·Google 타깃층 결정 / 학생 AI 크레딧 기능 앱 노출 여부 결정
+
+## 2026-11-29 — 릴리스 빌드 준비 (2부 프롬프트 F)
+- 앱 레포: Android 릴리스 서명 설정(`android/keystore.properties` + 비밀번호는 터미널 입력), `npm run android:release`(→ `release/*.aab`), iOS Info.plist `ITSAppUsesNonExemptEncryption=false`
+- 단계·사용자 작업 표시: `release-build-guide.md`
+- 막힌 것: Firebase 설정 파일 2개 없음(Android 빌드 스크립트가 멈춤), App Store Connect 앱 레코드 미생성, Play 조직 계정 미생성(내부 테스트 트랙은 계정 후), 내장 디스크 여유 3.9GB
+- Firebase 준비 (같은 날): 프로젝트 `wegoup-english`(개인 Google 계정, Spark, Analytics·Gemini·개발자 프로그램 끔), Android·iOS 앱 등록(com.wegoupenglish.app), `google-services.json`·`GoogleService-Info.plist` 앱 레포에 배치(커밋 제외), plist Xcode Resources 등록. Android debug·iOS 시뮬레이터 빌드로 확인
+- 남은 일(사용자): APNs .p8 발급·Firebase 업로드, 서비스 계정 키 → Vercel 환경변수·PUSH_MODE=live, 내장 디스크 5GB 이상 확보 후 Archive
+- 주의: Firebase SPM 때문에 `npm run run:ios`(DerivedData가 exFAT SSD의 ios/DerivedData)는 '._' 파일로 실패 → Xcode에서 실행(기본 DerivedData = 내장 디스크)
+
+## 2026-11-30 — APNs 키 발급·Firebase 업로드
+- Apple Developer(팀 D44CVLNFAH) Keys에서 **"WegoUp APNs Key"** 생성 — Key ID `2DK2D525WJ`, APNs만, Environment **Sandbox & Production**, Team Scoped (All Topics). 환경·범위는 이후 변경 불가
+- .p8 파일은 한 번만 받을 수 있음 → `~/Documents/wegoup-keys/AuthKey_2DK2D525WJ.p8`(레포 밖, 권한 600)에 저장. **별도 백업 필요**(사용자)
+- Firebase `wegoup-english` → 클라우드 메시징 → iOS 앱(com.wegoupenglish.app)에 **개발·프로덕션 APNs 인증 키 둘 다 업로드** (같은 키, 팀 ID 자동 감지)
+- FCM 발신자 ID 23597076359 (FCM API V1 사용 설정됨)
+- 다음 할 일: Firebase 서비스 계정 키 → Vercel 환경변수 + `PUSH_MODE=live` (`docs/push-notifications.md` "처음 한 번 준비") → ivy 배포 → 실기기 테스트(시뮬레이터는 원격 푸시 제한 있음) / App Store Connect 앱 레코드 생성
+
+## 2026-11-30 — Firebase 서비스 계정 키·Vercel 환경변수 (푸시 서버 연결)
+- Firebase `wegoup-english` → 서비스 계정 `firebase-adminsdk-fbsvc@wegoup-english.iam.gserviceaccount.com`에 새 비공개 키 생성 (key id `97858e56c2…`)
+  - ego lite 다운로드 대기가 시간 초과 → 파일은 ego lite 임시 이름으로 남아 사용자가 옮김. 다음에 키 파일을 받을 때는 ego lite 다운로드 폴더를 먼저 확인할 것
+  - 파일: `~/Documents/wegoup-keys/wegoup-english-firebase-adminsdk-97858e56c2.json`(레포 밖, 권한 600). `58b8f4f1-…`는 .p8 복사본(지워도 됨)
+- 로컬 `.env.local`: `FIREBASE_SERVICE_ACCOUNT_PATH`만 추가 (`PUSH_MODE` 없음 → 로컬은 발송 없이 로그)
+- Vercel `ivy` Production 환경변수(사용자 입력): `FIREBASE_PROJECT_ID`, `FIREBASE_CLIENT_EMAIL`, `FIREBASE_PRIVATE_KEY`, `PUSH_MODE=live` → 사용자가 9a670c6 재배포, Ready 확인
+- 확인: 키로 OAuth 토큰 발급 200, FCM v1 `validate_only`(가짜 토큰) → 400 INVALID_ARGUMENT = 인증·API 정상, 실제 발송 없음
+- 다음 할 일: 실기기 테스트(`docs/push-notifications.md` "실기기 테스트" — iPhone은 Xcode로 설치, 학생 로그인 → 교사로 테스트 배포) / 학원장 설정에서 푸시 항목 저장 / App Store Connect 앱 레코드 생성
+
+## 2026-11-30 — App ID 등록, ASC 앱 레코드는 계약 때문에 멈춤
+- Apple Developer Identifiers에 App ID 등록: Description "WegoUp English", **com.wegoupenglish.app (Explicit)**, Capabilities = Push Notifications (+ Apple 기본값 In-App Purchase, 끌 수 없음)
+- App Store Connect "신규 앱" → **"계약 업데이트: 유료 응용 프로그램 계약에 업데이트가 필요합니다"** 창이 떠서 멈춤 (앱 목록 배너: Account Holder가 비즈니스 메뉴에서 Paid Applications Schedule(DPLA Schedule 2) 최신판 검토·수락 필요, 그 전에는 새 앱 제출·기존 앱 업데이트 불가)
+- 사용자가 ASC 비즈니스에서 유료 앱 계약 새 버전 동의 → 상태 "사용자 정보 대기 중"(은행 계좌·세금 양식 미입력, 무료 앱 계약은 활성화됨). 이 상태로 신규 앱 생성 가능했음
+- **App Store Connect 앱 생성 완료**: 위고업잉글리시 / iOS / 한국어 / com.wegoupenglish.app / SKU `wegoupenglish-ios` / 전체 액세스 → **Apple ID(앱 ID) 6840806035**, "iOS 1.0 제출 준비 중"
+- 참고: ASC 계약 주소가 캐나다(Bedford, NS)로 되어 있음. 은행·세금(미국 세금 설문지, 캐나다 GST/HST 506)은 유료 판매·정산 때만 필요
+- 다음 할 일: 앱 정보 입력(부제·설명·키워드·지원 URL·개인정보처리방침 URL — listing.md), 앱 개인정보(privacy-answers.md), 연령 등급(새 질문 포함), 스크린샷(데모 계정 필요), 내장 디스크 확보 후 Archive → TestFlight 업로드
+
+## 2026-11-30 — ASC 앱 정보 입력 (앱 ID 6840806035)
+- 앱 정보: 부제 "영단어·기초 문법 체계적 학습 관리", 기본 카테고리 교육(보조 없음) — 저장 후 새로고침으로 확인
+- iOS 1.0 버전: 설명(listing.md 전체 설명 952자), 키워드 81자, 지원·마케팅 URL https://wegoupenglish.com, 저작권 "© 2026 YnG Creative" — 저장 확인
+- 개인정보 처리방침 URL https://wegoupenglish.com/privacy 저장 (privacy-page-review.md의 /privacy 수정은 아직 → 심사 제출 전 반영)
+- 손대지 않은 것: 콘텐츠 권한(제3자 콘텐츠 여부 — 사용자 판단), 프로모션 텍스트, 앱 개인정보 설문("시작하기" + 게시), 연령 등급, 앱 심사 정보(데모 계정·연락처·메모), 스크린샷, 빌드, 출시 방식
+- 다음 할 일: 앱 개인정보 설문(privacy-answers.md) → 연령 등급(ratings-and-audience.md) → 데모 계정·스크린샷 → 빌드 업로드
+
+## 2026-11-30 — ASC 앱 개인정보 설문 게시
+- privacy-answers.md 그대로 입력: 데이터 수집 예, 유형 8개(이름·이메일·전화번호·기타 사용자 콘텐츠·사용자 ID·기기 ID·제품 상호 작용·기타 데이터 유형), 모두 목적 "앱 기능"만 / 사용자 신원에 연결됨 / 추적 안 함
+- 사용자 승인 후 **게시** → "선용 이 님이 게시함", 제품 페이지 미리보기 "사용자에게 연결된 데이터: 연락처 정보·식별자·기타 데이터·사용 데이터·사용자 콘텐츠"
+- 기능이 바뀌면(분석·크래시 SDK 추가, AI 파일 저장 등) 설문 편집 후 다시 게시
+- 다음 할 일: 연령 등급(ratings-and-audience.md, 새 질문 포함) / 콘텐츠 권한 / 데모 계정·스크린샷·심사 정보 / /privacy 페이지 수정
+
+## 2026-11-30 — ASC 연령 등급
+- 7단계 설문 모두 "아니요/없음" (ratings-and-audience.md): 앱 내 제어·나이 확인·제한 없는 웹·UGC·소셜 미디어·메시지·**위치 공유**·광고 없음, **데이팅·관계 아니요**, 의료·건강·성적·폭력·도박·경연·루트박스 없음
+- 계산 등급 **4+**, 재정의 "해당 없음"(어린이용 아님), 연령 적합성 URL 비움 → 저장 확인. 172개 국가 4+ (대한민국 "전체", 브라질 00+ 등 지역 표기)
+- 남은 확인: 학생 랭킹 화면이 다른 학생 이름을 보여 주는지(UGC 판단엔 영향 없음)
+- 다음 할 일: 콘텐츠 권한(사용자 판단) / 데모 계정·스크린샷·앱 심사 정보 / /privacy 수정 / 빌드 업로드
+
+## 2026-11-30 — ASC 콘텐츠 권한
+- 사용자 판단(타사 저작물 없음) → "아니요, 이 앱은 타사 콘텐츠를 포함, 표시 또는 이용하지 않습니다" 저장 확인. 사용권 계약은 Apple 표준 EULA 유지
+- 다음 할 일: 데모 학원·계정 3개 → 스크린샷·앱 심사 정보(review-notes.md) / /privacy 수정(privacy-page-review.md) / 내장 디스크 확보 후 Archive → TestFlight
+
+## 2026-11-30 — 앱(WebView)에서 결제 UI 점검 (학원장 계정, UA `WegoupApp/1.0.0 (ios)`로 운영 화면 확인)
+- 통과: 앱 인식(data-app-shell) 정상. 대시보드·설정·교사·학생·출결 설정·분석에 충전/구독/업그레이드 버튼·링크 안 보임(CSS 숨김). /owner/credits·/owner/settings/subscription·/owner/billing(·plans·checkout) 직접 접근 → "앱에서는 이용할 수 없는 화면이에요" 안내
+- **문제(심사 거절 위험 높음)**: 학원장 가입 `/register/owner`가 앱에서 열림 → 4단계 "요금제 선택"에 월 가격·"14일 무료 체험 시작" 표시. review-notes.md의 "no prices or subscriptions in the app"와 어긋남 → 앱에서 학원장 가입 숨김/차단 필요
+- 낮은 위험: 안내 페이지 문구 "컴퓨터의 웹 브라우저에서 이용해 주세요"(외부 구매 유도로 읽힐 수 있음), 버튼 없는 크레딧·구독 문구(대시보드 "크레딧이 없습니다", 출결 설정 "건당 15크레딧", 알림 설정 "구독 만료 임박 알림")
+- 같은 날 수정(코드, 미배포·미커밋): `/register/owner`를 `APP_BLOCKED_PAYMENT_PREFIXES`에 추가(앱에서 열면 안내 페이지) + globals.css 링크 숨김 + 가입 유형 선택에서 앱은 "학원관계자 → 선생님"만 표시. 안내 페이지 문구 "이 기능은 앱에서 제공하지 않아요."로 변경(웹 이용 유도 문구 제거, 아이콘 Globe→Info). review-notes.md 영문 메모에 학원장 가입 앱 미제공 문장 추가
+  - 확인: tsc 통과, 로컬 curl 앱 UA `/register/owner` → 안내 / 웹 UA → 가입 화면, 가입 유형 화면 앱 모드에서 원장 링크 숨김·웹 모드 그대로
+  - 남은 일: 배포 후 운영에서 같은 확인. 버튼 없는 크레딧·구독 문구(대시보드·출결 설정·알림 설정)는 그대로 둠

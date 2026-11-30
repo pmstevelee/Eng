@@ -32,6 +32,7 @@ export function getAppShellPlatform(userAgent: string | null | undefined): AppSh
 
 /**
  * 앱에서 열면 안 되는 결제·구독·크레딧 구매 경로 (Apple 3.1.1 / Google Play 결제 정책).
+ * 학원장 가입(`/register/owner`)도 포함 — 마지막 단계가 요금제(월 가격)·무료 체험 선택이라 앱 밖 구독 판매가 된다.
  * 앱 안 결제 UI를 모두 숨기고, 직접 URL로 들어오면 미들웨어가 안내 페이지를 보여준다.
  * globals.css 의 `html[data-app-shell] a[href^=...]` 목록과 함께 고칠 것.
  */
@@ -40,6 +41,7 @@ export const APP_BLOCKED_PAYMENT_PREFIXES = [
   '/owner/credits',
   '/owner/settings/subscription',
   '/student/credits',
+  '/register/owner',
 ] as const
 
 export function isAppBlockedPaymentPath(pathname: string): boolean {

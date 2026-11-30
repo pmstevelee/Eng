@@ -159,6 +159,7 @@ html[data-app-shell] a[href^="/owner/billing"],
 html[data-app-shell] a[href^="/owner/credits"],
 html[data-app-shell] a[href^="/owner/settings/subscription"],
 html[data-app-shell] a[href^="/student/credits"],
+html[data-app-shell] a[href^="/register/owner"],
 html[data-app-shell] .app-hide {
   display: none !important;
 }
