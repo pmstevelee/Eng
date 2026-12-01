@@ -1,0 +1,630 @@
+{
+  "code": "G03-01-01",
+  "summary": "현재시제는 지금 이 순간보다 '늘, 원래 그런 일'을 말할 때 써요. 습관·반복, 변하지 않는 사실, 지금의 상태, 시간표처럼 정해진 일정(미래여도)에 써요. 주어가 3인칭 단수면 동사에 -s/-es를 붙이고, 부정문·의문문은 don't/doesn't, Do/Does + 동사원형으로 만들어요. 지금 하는 중인 일은 현재진행형으로 말해요.",
+  "rules": [
+    {
+      "text": "현재시제는 지금 이 순간 하는 일보다 늘 그렇거나 원래 그런 일을 말할 때 써요. 지금 하고 있는 중인 일은 현재진행형(be동사 + 동사-ing)으로 말해요.",
+      "formula": "I play the piano. (평소에 친다) / I'm playing the piano. (지금 치는 중)"
+    },
+    {
+      "text": "쓰임 ① 습관·반복: 매일, 자주 되풀이하는 일. always, usually, often, sometimes, never 같은 빈도부사나 every day, on Sundays와 자주 같이 써요.",
+      "formula": "I walk to school every day."
+    },
+    {
+      "text": "빈도부사는 일반동사 바로 앞, be동사 뒤에 와요.",
+      "formula": "I usually get up at seven. / She is always busy."
+    },
+    {
+      "text": "쓰임 ② 변하지 않는 사실: 언제 말해도 맞는 일반적인 사실, 과학적 사실, 자연 현상.",
+      "formula": "The sun rises in the east."
+    },
+    {
+      "text": "쓰임 ③ 지금의 상태: 사는 곳, 좋아하는 것, 아는 것 등. like, know, want처럼 마음·생각을 나타내는 동사는 지금 그렇더라도 보통 진행형으로 쓰지 않아요.",
+      "formula": "I know the answer. (○) / I'm knowing the answer. (×)"
+    },
+    {
+      "text": "쓰임 ④ 정해진 일정: 버스·기차 시간표, 영화·수업 시작 시간처럼 이미 정해진 일정은 미래의 일이어도 현재시제로 말할 수 있어요. 내가 마음먹은 계획은 보통 미래 표현으로 말해요.",
+      "formula": "The bus leaves at 7:30 tomorrow."
+    },
+    {
+      "text": "주어가 I, you, we, they 또는 복수(여러 사람·여러 개)면 동사원형을 그대로 써요.",
+      "formula": "They play soccer on Sundays."
+    },
+    {
+      "text": "주어가 3인칭 단수(he, she, it, 나와 너를 뺀 한 사람·한 개)면 동사 끝에 -s를 붙여요. 셀 수 없는 명사(water 등)도 3인칭 단수로 받아요.",
+      "formula": "She likes music. / Water boils at 100°C."
+    },
+    {
+      "text": "-s 붙이는 법: o, s, x, sh, ch로 끝나면 -es, 자음 + y는 y를 i로 바꾸고 -es, 모음 + y는 -s만. have는 has로 바뀌어요.",
+      "formula": "goes, watches / studies / plays / has"
+    },
+    {
+      "text": "부정문은 주어 + don't/doesn't + 동사원형. 3인칭 단수 주어면 doesn't를 쓰고, -s는 does가 가져가서 뒤 동사에는 붙이지 않아요.",
+      "formula": "He doesn't like math."
+    },
+    {
+      "text": "의문문은 Do/Does + 주어 + 동사원형 ~? 대답은 Yes, 주어 + do/does. / No, 주어 + don't/doesn't.",
+      "formula": "Does she live near here? — Yes, she does. / No, she doesn't."
+    },
+    {
+      "text": "현재시제 일반동사 문장에는 be동사를 같이 쓰지 않아요. 동사는 하나면 충분해요.",
+      "formula": "I go to school by bus. (○) / I am go to school by bus. (×)"
+    }
+  ],
+  "examples": [
+    {
+      "en": "I usually get up at seven.",
+      "ko": "나는 보통 7시에 일어나. (습관, 빈도부사는 일반동사 앞)",
+      "highlight": "usually get up"
+    },
+    {
+      "en": "My dad drinks coffee every morning.",
+      "ko": "우리 아빠는 매일 아침 커피를 마셔. (3인칭 단수 → drinks)",
+      "highlight": "drinks"
+    },
+    {
+      "en": "Water boils at 100 degrees Celsius.",
+      "ko": "물은 섭씨 100도에서 끓어. (과학적 사실)",
+      "highlight": "boils"
+    },
+    {
+      "en": "A week has seven days.",
+      "ko": "일주일은 7일이야. (변하지 않는 사실, have → has)",
+      "highlight": "has"
+    },
+    {
+      "en": "My aunt lives in Busan.",
+      "ko": "우리 이모는 부산에 살아. (지금의 상태)",
+      "highlight": "lives"
+    },
+    {
+      "en": "I don't know his phone number.",
+      "ko": "나 그 사람 전화번호 몰라. (부정문 don't + 동사원형)",
+      "highlight": "don't know"
+    },
+    {
+      "en": "Does your brother play any sports?",
+      "ko": "너희 형은 운동 해? (Does + 주어 + 동사원형)",
+      "highlight": "Does"
+    },
+    {
+      "en": "The movie starts at seven tonight.",
+      "ko": "영화는 오늘 밤 7시에 시작해. (정해진 일정)",
+      "highlight": "starts"
+    },
+    {
+      "en": "She studies English every day.",
+      "ko": "그녀는 매일 영어를 공부해. (자음 + y → -ies)",
+      "highlight": "studies"
+    },
+    {
+      "en": "How often do you work out?",
+      "ko": "운동 얼마나 자주 해? (습관을 묻는 말)",
+      "highlight": "How often do you"
+    }
+  ],
+  "commonErrors": [
+    {
+      "wrong": "I am go to school by bus.",
+      "correct": "I go to school by bus.",
+      "reason": "현재시제 일반동사 문장에는 be동사를 같이 쓰지 않아요."
+    },
+    {
+      "wrong": "She watch TV every night.",
+      "correct": "She watches TV every night.",
+      "reason": "3인칭 단수 주어면 동사에 -s/-es를 붙여요. ch로 끝나서 -es예요."
+    },
+    {
+      "wrong": "He doesn't likes spicy food.",
+      "correct": "He doesn't like spicy food.",
+      "reason": "-s는 does가 이미 가져가서 doesn't 뒤에는 동사원형을 써요."
+    },
+    {
+      "wrong": "Does she lives near here?",
+      "correct": "Does she live near here?",
+      "reason": "Does로 묻는 의문문의 동사도 동사원형이에요."
+    },
+    {
+      "wrong": "I'm knowing the answer.",
+      "correct": "I know the answer.",
+      "reason": "know처럼 생각을 나타내는 동사는 보통 진행형으로 쓰지 않아요."
+    },
+    {
+      "wrong": "(친구: 지금 뭐 해?) I do my homework.",
+      "correct": "I'm doing my homework.",
+      "reason": "지금 하고 있는 중인 일은 현재시제가 아니라 현재진행형으로 말해요."
+    },
+    {
+      "wrong": "She studys hard.",
+      "correct": "She studies hard.",
+      "reason": "자음 + y로 끝나면 y를 i로 바꾸고 -es를 붙여요."
+    }
+  ],
+  "lecture": {
+    "title": "현재시제의 쓰임: 습관·사실부터 일정까지 완벽 정리!",
+    "youtube": "https://youtu.be/20u17qDjjuA",
+    "durationSec": 906
+  },
+  "sourceScript": {
+    "title": "현재시제의 쓰임 — 강의 기준 원고",
+    "content": "[강의 범위]\n현재시제(단순 현재)를 언제 쓰는지(4가지 쓰임)와 긍정문·부정문·의문문 만드는 법을 익히는 단원이다. 대상은 중학생~고등학생, 성인 초급. 현재진행형은 현재시제와의 차이를 보여 주는 정도로만 다루고, 현재완료, will·be going to 등 미래 표현의 자세한 비교, 시간·조건 부사절의 현재시제(When he comes, ...)는 다루지 않는다. 강의 영상: 현재시제의 쓰임: 습관·사실부터 일정까지 완벽 정리! (YouTube 20u17qDjjuA, 15분 6초).\n\n[도입]\n친구가 \"지금 뭐 해?\"라고 물을 때 I do my homework.라고 하면 원어민에게 어색하다. 지금 하고 있는 중인 일은 I'm doing my homework.(현재진행형)로 말한다.\n\n[1. 핵심 개념]\n- 현재시제는 '지금 이 순간'보다 늘 그렇거나 원래 그런 일을 말한다. I play the piano.는 지금 치고 있다는 뜻이 아니라 평소에 친다(칠 줄 안다)는 뜻.\n- 지금 하고 있는 중인 일은 현재진행형(be동사 + 동사-ing).\n\n[2. 네 가지 쓰임]\n① 습관·반복: I walk to school every day. 빈도부사 always(항상) > usually(보통) > often(자주) > sometimes(가끔) > never(전혀 안 함), every day, on Sundays와 잘 어울린다. 빈도부사는 일반동사 앞, be동사 뒤.\n② 변하지 않는 사실·과학적 사실·자연 현상: The sun rises in the east. Water boils at 100 degrees Celsius. A week has seven days.\n③ 지금의 상태: live, like, know, want, have. like, know, want처럼 마음·생각을 나타내는 동사는 지금 그렇더라도 보통 진행형으로 쓰지 않는다. I know the answer.\n④ 정해진 일정(시간표): 버스·기차, 영화·수업 시작 시간은 미래의 일이어도 현재시제로 말할 수 있다. The bus leaves at 7:30 tomorrow. 이때 will leave도 틀리지 않는다. 내가 마음먹은 계획은 보통 다른 미래 표현으로 말한다(미래시제 단원).\n\n[3. 문장 만들기]\n- I/you/we/they/복수 주어 + 동사원형: They play soccer on Sundays.\n- 3인칭 단수(he, she, it, 나와 너를 뺀 한 사람·한 개, 셀 수 없는 명사) + 동사-s.\n  · 기본 -s: plays, likes\n  · o, s, x, sh, ch로 끝나면 -es: goes, watches\n  · 자음 + y → y를 i로 바꾸고 -es: study → studies. 모음 + y는 -s만: play → plays\n  · have → has\n- 부정문: 주어 + don't/doesn't + 동사원형. -s 표시는 does에 이미 들어 있으므로 뒤 동사에는 붙이지 않는다. He doesn't like math.\n- 의문문: Do/Does + 주어 + 동사원형 ~? Does she live near here? — Yes, she does. / No, she doesn't.\n- 의문사 의문문: What time does the movie start? Where does your aunt live?\n\n[4. 흔한 실수]\n- I am go to school by bus. → I go to school by bus. (현재시제 일반동사 문장에 be동사를 같이 쓰지 않는다)\n- She watch TV every night. → She watches TV every night. (3인칭 단수 -es)\n- He doesn't likes spicy food. → He doesn't like spicy food. (doesn't 뒤 동사원형)\n\n[5. 일상회화 패턴]\n- Do you want to ~? ~할래? (want는 지금의 상태라 현재시제) Do you want to grab lunch? / Do you want to come with us?\n- How often do you ~? 얼마나 자주 ~해? (습관을 묻는 말) How often do you work out? — Almost every day.\n- What time does ~ start? ~ 몇 시에 시작해? (정해진 일정) What time does the movie start? — It starts at 7:30.\n\n[다음 단원]\n- 과거시제 규칙 변화(-ed)."
+  },
+  "questions": [
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "My mom ____ at a hospital.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "work",
+          "works",
+          "is work",
+          "working"
+        ],
+        "correct_answer": "B",
+        "explanation": "주어 my mom은 3인칭 단수라서 동사에 -s를 붙여 works를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Does he ____ coffee?",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "drinks",
+          "drinking",
+          "drink",
+          "to drink"
+        ],
+        "correct_answer": "C",
+        "explanation": "Does가 맨 앞에 있으면 뒤의 동사는 동사원형이에요. -s는 does가 이미 가져갔어요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The train ____ at 10:30 tomorrow morning.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "leave",
+          "left",
+          "leaving",
+          "leaves"
+        ],
+        "correct_answer": "D",
+        "explanation": "기차 시간표는 정해진 일정이라 내일 일이어도 현재시제를 쓸 수 있어요. 주어 the train은 3인칭 단수라 leaves예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "They ____ soccer on Sundays.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "play",
+          "plays",
+          "are play",
+          "playing"
+        ],
+        "correct_answer": "A",
+        "explanation": "주어 they는 복수라서 동사원형 play를 그대로 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "다음 중 현재시제로 말하지 않는 것은?",
+        "question_text_ko": "현재시제를 쓰는 경우가 아닌 것을 고르세요.",
+        "options": [
+          "매일 하는 습관",
+          "변하지 않는 과학적 사실",
+          "지금 이 순간 하고 있는 중인 일",
+          "정해진 버스 시간표"
+        ],
+        "correct_answer": "C",
+        "explanation": "지금 하고 있는 중인 일은 현재진행형(be동사 + 동사-ing)으로 말해요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "친구가 \"지금 뭐 해?\"라고 물었어요. 가장 자연스러운 대답은?",
+        "question_text_ko": "알맞은 대답을 고르세요.",
+        "options": [
+          "I do my homework.",
+          "I'm doing my homework.",
+          "I does my homework.",
+          "I doing my homework."
+        ],
+        "correct_answer": "B",
+        "explanation": "지금 하고 있는 중인 일은 현재진행형으로 말해요. I do my homework.는 평소 습관처럼 들려요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "She ____ English every day.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "study",
+          "studies",
+          "studys",
+          "is study"
+        ],
+        "correct_answer": "B",
+        "explanation": "자음 + y로 끝나는 동사는 y를 i로 바꾸고 -es를 붙여요. study → studies"
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "He ____ TV every night.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "watches",
+          "watchs",
+          "watch",
+          "is watch"
+        ],
+        "correct_answer": "A",
+        "explanation": "ch로 끝나는 동사는 -es를 붙여요. watch → watches"
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "A week ____ seven days.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "have",
+          "has",
+          "haves",
+          "is have"
+        ],
+        "correct_answer": "B",
+        "explanation": "주어가 a week 하나라서 3인칭 단수예요. have는 has로 모양이 바뀌어요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I ____ the answer.",
+        "question_text_ko": "'나는 답을 알아.'가 되도록 빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "am knowing",
+          "know",
+          "knows",
+          "am know"
+        ],
+        "correct_answer": "B",
+        "explanation": "know(알다)처럼 생각을 나타내는 동사는 지금 그렇더라도 보통 진행형으로 쓰지 않아요. 주어가 I라서 know예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "____ your brother play any sports?",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "Do",
+          "Is",
+          "Are",
+          "Does"
+        ],
+        "correct_answer": "D",
+        "explanation": "주어 your brother는 3인칭 단수라서 의문문 맨 앞에 Does를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "I ____ his phone number.",
+        "question_text_ko": "'나는 그의 전화번호를 몰라.'가 되도록 빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "don't know",
+          "doesn't know",
+          "am not know",
+          "don't knows"
+        ],
+        "correct_answer": "A",
+        "explanation": "주어가 I인 일반동사 부정문은 don't + 동사원형이에요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "He ____ spicy food.",
+        "question_text_ko": "'그는 매운 음식을 좋아하지 않아.'가 되도록 빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "doesn't likes",
+          "don't like",
+          "doesn't like",
+          "isn't like"
+        ],
+        "correct_answer": "C",
+        "explanation": "3인칭 단수 주어의 부정문은 doesn't + 동사원형이에요. -s는 does가 가져가서 like에 또 붙이지 않아요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Water ____ at 100 degrees Celsius.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "boils",
+          "boil",
+          "is boil",
+          "boiling"
+        ],
+        "correct_answer": "A",
+        "explanation": "물이 끓는 온도는 변하지 않는 과학적 사실이라 현재시제예요. water는 3인칭 단수로 받아서 boils예요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "빈도부사의 위치가 바른 문장은?",
+        "question_text_ko": "빈도부사의 위치가 바른 문장을 고르세요.",
+        "options": [
+          "I get usually up at seven.",
+          "I get up at usually seven.",
+          "I usually get up at seven.",
+          "Usually get I up at seven."
+        ],
+        "correct_answer": "C",
+        "explanation": "usually 같은 빈도부사는 일반동사 바로 앞에 와요. be동사가 있는 문장이면 be동사 뒤에 와요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "다음 중 틀린 문장은?",
+        "question_text_ko": "틀린 문장을 고르세요.",
+        "options": [
+          "I am go to school by bus.",
+          "I go to school by bus.",
+          "She goes to school by bus.",
+          "We go to school by bus."
+        ],
+        "correct_answer": "A",
+        "explanation": "현재시제 일반동사 문장에는 be동사를 같이 쓰지 않아요. I go to school by bus.가 맞아요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Where ____ your aunt live?",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "do",
+          "is",
+          "does",
+          "are"
+        ],
+        "correct_answer": "C",
+        "explanation": "주어 your aunt는 3인칭 단수라서 의문사 뒤에 does를 쓰고, 동사는 원형 live를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "My parents ____ in Busan.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "lives",
+          "living",
+          "is live",
+          "live"
+        ],
+        "correct_answer": "D",
+        "explanation": "주어 my parents는 복수라서 동사원형 live를 써요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "The movie ____ at seven tonight.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "starts",
+          "start",
+          "starting",
+          "is start"
+        ],
+        "correct_answer": "A",
+        "explanation": "영화 시작 시간은 정해진 일정이라 오늘 밤 일이어도 현재시제를 써요. the movie는 3인칭 단수라 starts예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "\"Do you want to grab lunch?\"의 뜻으로 알맞은 것은?",
+        "question_text_ko": "문장의 뜻을 고르세요.",
+        "options": [
+          "점심 먹고 왔어?",
+          "점심 먹으러 갈래?",
+          "점심 먹고 있어?",
+          "점심 언제 먹었어?"
+        ],
+        "correct_answer": "B",
+        "explanation": "Do you want to ~?는 '~할래?'라고 같이 하자고 할 때 써요. grab lunch는 '점심을 간단히 먹다'예요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "____ do you work out?",
+        "question_text_ko": "'운동 얼마나 자주 해?'가 되도록 빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "How long",
+          "How much",
+          "What time",
+          "How often"
+        ],
+        "correct_answer": "D",
+        "explanation": "얼마나 자주 하는지(습관)를 물을 때는 How often do you ~?를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "What time ____ the movie start?",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "does",
+          "do",
+          "is",
+          "are"
+        ],
+        "correct_answer": "A",
+        "explanation": "주어 the movie는 3인칭 단수라서 의문사 뒤에 does를 쓰고, 동사는 원형 start를 써요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "A: Does she live near here?  B: No, she ____.",
+        "question_text_ko": "대답의 빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "don't",
+          "isn't",
+          "not",
+          "doesn't"
+        ],
+        "correct_answer": "D",
+        "explanation": "Does로 물으면 does로 대답해요. 부정이면 No, she doesn't."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "My cat ____ fish.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "likes",
+          "like",
+          "liking",
+          "is like"
+        ],
+        "correct_answer": "A",
+        "explanation": "주어 my cat은 하나라서 3인칭 단수예요. like에 -s를 붙여 likes예요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "3인칭 단수 현재형이 틀린 것은?",
+        "question_text_ko": "동사 모양이 틀린 것을 고르세요.",
+        "options": [
+          "plays",
+          "goes",
+          "has",
+          "studys"
+        ],
+        "correct_answer": "D",
+        "explanation": "자음 + y로 끝나는 study는 y를 i로 바꾸고 -es를 붙여 studies예요. play처럼 모음 + y는 -s만 붙여요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "multiple_choice",
+        "question_text": "Tom and I ____ the same bus every morning.",
+        "question_text_ko": "빈칸에 알맞은 말을 고르세요.",
+        "options": [
+          "takes",
+          "is take",
+          "take",
+          "taking"
+        ],
+        "correct_answer": "C",
+        "explanation": "Tom and I는 두 사람이라 복수 주어예요. 그래서 동사원형 take를 써요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "She ____ to the gym every day. (go)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "goes",
+        "explanation": "o로 끝나는 동사는 -es를 붙여요. go → goes"
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "My brother ____ two cats. (have)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "has",
+        "explanation": "3인칭 단수 주어일 때 have는 has로 바뀌어요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "The baby ____ a lot at night. (cry)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "cries",
+        "explanation": "자음 + y로 끝나는 동사는 y를 i로 바꾸고 -es를 붙여요. cry → cries"
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "The sun ____ in the east. (rise)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "rises",
+        "explanation": "해가 동쪽에서 뜨는 것은 변하지 않는 사실이라 현재시제예요. 3인칭 단수라 rises예요."
+      }
+    },
+    {
+      "difficulty": 3,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "Does your dad ____ cars? (fix)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "fix",
+        "explanation": "Does가 앞에 있으면 동사는 원형이에요. -es를 붙이지 않아요."
+      }
+    },
+    {
+      "difficulty": 2,
+      "content": {
+        "type": "fill_blank",
+        "question_text": "Ms. Kim ____ English at our school. (teach)",
+        "question_text_ko": "괄호 안 동사를 알맞은 형태로 바꿔 빈칸에 쓰세요.",
+        "correct_answer": "teaches",
+        "explanation": "ch로 끝나는 동사는 -es를 붙여요. teach → teaches"
+      }
+    }
+  ]
+}
