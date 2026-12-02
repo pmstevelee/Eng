@@ -150,6 +150,25 @@ html[data-app-shell] body {
   padding-bottom: var(--app-safe-bottom);
 }
 
+/* 3) 모달(입력 레이어) 위 스크롤·터치 정리
+      대시보드는 고정 높이 + <main> 스크롤 구조이고, 대부분의 모달(fixed inset-0 + 반투명 검정 배경)은 <main> 안에 그려진다.
+      iOS WebView 에서는 모달을 드래그한 손가락이 뒤쪽 <main> 스크롤이나 WebView 자체(바운스)로 넘어가
+      모달 안 내용이 움직이지 않고 화면이 멈춘 것처럼 보인다.
+      → WebView 바운스 끄기, 모달이 떠 있는 동안 <main> 스크롤 잠금, 모달 안 스크롤이 바깥으로 번지지 않게 */
+html[data-app-shell],
+html[data-app-shell] body {
+  overscroll-behavior: none;
+}
+
+html[data-app-shell] body:has(.fixed.inset-0[class*="bg-black"]) main {
+  overflow: hidden;
+}
+
+html[data-app-shell] .fixed.inset-0[class*="bg-black"],
+html[data-app-shell] .fixed.inset-0[class*="bg-black"] .overflow-y-auto {
+  overscroll-behavior: contain;
+}
+
 html[data-app-shell] .app-safe-fixed {
   padding-top: var(--app-safe-top);
   padding-bottom: var(--app-safe-bottom);

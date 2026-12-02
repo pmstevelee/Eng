@@ -1,9 +1,12 @@
 'use client'
 
-import { useEffect } from 'react'
+import { useEffect, useSyncExternalStore } from 'react'
+import { createPortal } from 'react-dom'
 import type { LucideIcon } from 'lucide-react'
 import { X } from 'lucide-react'
 import { cn } from '@/lib/utils'
+
+const noopSubscribe = () => () => {}
 
 type ModalShellProps = {
   title: string
@@ -13,8 +16,18 @@ type ModalShellProps = {
   size?: 'md' | 'lg' | 'xl'
 }
 
-/** 상담관리 다이얼로그 공통 틀 (기존 학생 추가 다이얼로그와 동일한 스타일) */
+/**
+ * 상담관리 다이얼로그 공통 틀 (기존 학생 추가 다이얼로그와 동일한 스타일)
+ *
+ * 모바일 앱(WebView)에서 멈춤 방지:
+ * - <body> 바로 아래로 포털 → 뒤쪽 <main> 스크롤 영역과 터치가 엉키지 않음
+ * - 높이는 vh 대신 dvh − safe-area (iOS 주소창·홈 바 높이 차이로 하단 버튼이 화면 밖으로 밀리지 않게)
+ * - 내용 영역만 스크롤, 스크롤이 바깥으로 번지지 않음(overscroll-contain)
+ */
 export function ModalShell({ title, icon: Icon, onClose, children, size = 'md' }: ModalShellProps) {
+  // 하이드레이션 중에는 false(서버와 같게 제자리), 버튼을 눌러 여는 경우는 처음부터 true → 바로 포털
+  const canPortal = useSyncExternalStore(noopSubscribe, () => true, () => false)
+
   useEffect(() => {
     const onKey = (e: KeyboardEvent) => {
       if (e.key === 'Escape') onClose()
@@ -23,9 +36,9 @@ export function ModalShell({ title, icon: Icon, onClose, children, size = 'md' }
     return () => document.removeEventListener('keydown', onKey)
   }, [onClose])
 
-  return (
+  const modal = (
     <div
-      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/50"
+      className="fixed inset-0 z-50 flex items-end sm:items-center justify-center bg-black/50 overscroll-contain pt-[var(--app-safe-top)]"
       onClick={(e) => {
         if (e.target === e.currentTarget) onClose()
       }}
@@ -35,7 +48,7 @@ export function ModalShell({ title, icon: Icon, onClose, children, size = 'md' }
         aria-modal="true"
         aria-label={title}
         className={cn(
-          'bg-white rounded-t-2xl sm:rounded-2xl w-full sm:mx-4 max-h-[92vh] flex flex-col border border-gray-200',
+          'bg-white rounded-t-2xl sm:rounded-2xl w-full sm:mx-4 max-h-[calc(100dvh-var(--app-safe-top)-0.75rem)] sm:max-h-[92dvh] flex flex-col border border-gray-200 pb-[var(--app-safe-bottom)] sm:pb-0',
           size === 'md' ? 'sm:max-w-md' : size === 'lg' ? 'sm:max-w-2xl' : 'sm:max-w-5xl',
         )}
       >
@@ -53,10 +66,12 @@ export function ModalShell({ title, icon: Icon, onClose, children, size = 'md' }
             <X size={18} />
           </button>
         </div>
-        <div className="overflow-y-auto">{children}</div>
+        <div className="flex-1 min-h-0 overflow-y-auto overscroll-contain">{children}</div>
       </div>
     </div>
   )
+
+  return canPortal ? createPortal(modal, document.body) : modal
 }
 
 export const inputClass =
