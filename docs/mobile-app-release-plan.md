@@ -310,3 +310,115 @@ ego lite로 App Store Connect 해결 센터와 Play Console 받은편지함·정
 - 거절/경고가 있으면 사유 원문(가이드라인 번호)을 요약하고, 코드로 고칠 것과 답변으로 해결할 것을 나눠 제안해
 - 심사팀 답변 메시지는 초안만 보여주고, 보내기는 내 승인 후
 ```
+
+---
+
+## 4부. 남은 작업 프롬프트 (2026-11-30 작성)
+
+Play Console 조직 계정(D-U-N-S 대기)이 없어도 지금 할 수 있는 것들. 남은 목록 전체는 `docs/store/progress.md` "출시까지 남은 작업 정리".
+결정된 것: Google 타깃층은 **초등학생 제외(A안)** — `docs/store/ratings-and-audience.md`.
+
+| 순서 | 프롬프트 | 먼저 끝나야 하는 것 | 사용자 몫 |
+|---|---|---|---|
+| 1 | G. /privacy 수정 | — | 만 14세 미만 처리 방식 선택 |
+| 2 | H. 운영 확인·앱 아이콘 | — | 1024px 원본 로고 파일 경로 |
+| 3 | I. Android 업로드 키·AAB | — | keytool·빌드 비밀번호 입력 |
+| 4 | J. 데모 학원·계정 | G 이후 권장 | 로그인·비밀번호 입력 |
+| 5 | K. 스크린샷 | J | 시뮬레이터·에뮬레이터 로그인 |
+| 6 | L. iOS Archive → TestFlight | H(아이콘) | Xcode 로그인·업로드 클릭 |
+| 7 | M. 푸시 실기기 테스트 | J, L | 아이폰·안드로이드폰 설치 |
+| 8 | N. ASC 심사 정보 입력(제출 직전까지) | G, J, K, L | 데모 비밀번호, 제출 승인 |
+
+G·H·I는 서로 독립이라 각각 새 세션에서 동시에 돌려도 된다(G와 H는 같은 ivy 레포를 건드리므로 커밋 순서만 주의). Play Console 등록(앱 만들기~프로덕션 준비)은 조직 계정이 생긴 뒤 3부 7단계 프롬프트로 진행.
+
+### 프롬프트 G — /privacy 개인정보처리방침 앱 대응 수정
+
+```
+docs/store/privacy-page-review.md 의 "반영 필요" 항목대로 src/app/(landing)/privacy/page.tsx 를 고쳐줘.
+- 1~3번(푸시 토큰·기기 정보 수집, 알림 발송 목적, 보유 기간), 수탁사·국외 이전 표(Google FCM, Apple APNs, 누락된 PortOne·토스페이먼츠·알림톡 대행사), 5번 기존 오류·오타
+- 알림톡 대행사 실제 업체명은 코드·.env.example 에서 찾아보고, 확실하지 않으면 추측하지 말고 물어봐
+- 4번 만 14세 미만: Google 타깃층은 초등학생 제외로 결정했지만 중1(만 13세)은 남는다. 처리 방식(① 학생 가입에 생년월일+보호자 동의 단계 추가 ② 학원장 약관에 "학원이 보호자 동의를 받음" 조항 ③ 처리방침 문구만 보강) 선택지를 장단점과 함께 먼저 보여주고 내 결정을 받은 뒤 진행해. ①이면 가입 화면 변경 범위도 먼저 보여줘
+- 시행일과 변경 이력(이전 버전 보기 방식이 있으면 그대로) 갱신
+- 수정 후 docs/store/privacy-answers.md(Apple·Google 설문 답)와 내용이 어긋나는 곳이 없는지 대조표로 보여줘
+- CLAUDE.md 랜딩페이지 규칙대로 ~/Downloads/wegoup_website 에도 같은 변경을 반영하고 그 레포에 push (ivy 커밋·push는 내 승인 후)
+- 완료 후 docs/store/privacy-page-review.md 에 반영 결과, progress.md 에 기록
+```
+
+### 프롬프트 H — 운영 배포 확인과 앱 아이콘 교체
+
+```
+1) fa3403a(앱에서 학원장 가입 차단) 운영 확인: https://login.wegoupenglish.com 에 앱 User-Agent(`WegoupApp/1.0.0 (ios)`)로 /register/owner, /owner/billing 이 "앱에서는 이용할 수 없는 화면이에요" 안내로 바뀌는지, 웹 UA로는 원래 화면인지 curl 로 확인. 가입 유형 선택 화면에서 앱 모드일 때 원장 링크가 숨겨지는지도
+2) 앱 아이콘 교체 (/Volumes/SANDISK SSD/Downloads/wegoup_app): 1024×1024 원본 로고는 [경로를 여기에 적기]. 투명 배경이 있으면 Apple용은 흰 배경으로 채워(알파 금지)
+   - iOS AppIcon 1024, Android 적응형 아이콘(전경/배경)과 레거시 mipmap 전 해상도, Play 스토어용 512×512 PNG(32-bit, 1MB 이하) → ivy/docs/store/graphics/google-icon-512.png
+   - 새 라이브러리(@capacitor/assets 등)가 필요하면 설치 전에 물어봐. exFAT라 node_modules/.bin 이 비어 있으니 node 로 직접 실행
+   - Android 에뮬레이터 debug 빌드로 홈 화면 아이콘 확인(iOS 시뮬레이터와 동시 실행 금지 — RAM 8GB)
+3) 결과를 docs/store/progress.md 에 기록, release-build-guide.md 의 "앱 아이콘" 행 갱신. 앱 레포 커밋은 내 승인 후
+```
+
+### 프롬프트 I — Android 업로드 키스토어와 릴리스 AAB
+
+```
+docs/store/release-build-guide.md 5~6단계대로 위고업잉글리시 Android 릴리스 AAB를 만들자 (Play Console 계정은 아직 없음 — 업로드는 나중).
+- 업로드 키스토어는 내가 터미널에서 직접 만든다: 실행할 keytool 명령(내장 디스크 ~/keystores/wegoup-upload.jks)을 보여주고 내가 했다고 할 때까지 기다려. 다른 앱(MEMI 등) 키스토어 재사용 금지
+- android/keystore.properties 작성(비밀번호 없이, .gitignore 확인)
+- versionCode 1 / versionName "1.0" 확인 → npm run android:release 는 비밀번호 입력이 필요하니 내가 터미널에서 실행하도록 명령만 알려줘
+- 끝나면 release/wegoup-1.0-1.aab 존재, 서명(jarsigner -verify), 업로드 인증서 SHA-256 을 확인해서 progress.md 에 기록 (비밀번호·키 파일은 기록 금지)
+- 키스토어 백업 방법(SSD 아닌 곳 + 별도 매체/비밀번호 관리자)을 알려주고 progress.md 의 백업 항목에 추가
+```
+
+### 프롬프트 J — 심사용 데모 학원·계정 만들기
+
+```
+docs/store/review-notes.md "제출 전 준비"대로 심사용 데모 학원과 계정 3개를 운영(login.wegoupenglish.com)에 만들자. ego-browser 스킬로 ego lite에서 진행.
+- 학원 "WegoUp Demo Academy", 학원장·교사·학생 각 1명. 아이디(이메일)는 help@wegoupenglish.com 별칭(+demo-owner 등)을 제안하고 내 승인 후 사용. 비밀번호 입력과 로그인은 내가 직접
+- 학원장 가입은 웹(일반 UA)에서. 관리자(SUPER_ADMIN)에서 구독을 넉넉히(1년 이상) 잡아 만료로 막히지 않게 — 결제·입금 처리 화면은 누르기 전에 확인받기
+- 반 1개, 학생 배정, 단어 세트·단어 시험 1개, 문법 과제 1개(필요하면 레벨 테스트 1개) 배포. 학생으로 단어 몇 개를 학습·오답을 만들어 "오늘 복습할 단어"와 오답 노트에 내용이 있게
+- 실제 학원·학생 데이터는 절대 건드리지 않는다. 데모 학원 안에서만 작업
+- 앱 UA로 세 계정 로그인 후 결제·구독·가격이 보이지 않는지 확인
+- review-notes.md 의 [아이디] 자리에 아이디 기입(비밀번호는 쓰지 않음), progress.md 기록
+```
+
+### 프롬프트 K — 스토어 스크린샷 촬영
+
+```
+docs/store/screenshots/README.md 계획대로 스크린샷을 찍어줘 (데모 계정 — 로그인은 내가 한다).
+- 순서: iOS 6.9"(iPhone 17 Pro Max 시뮬레이터) → iPad 13" → Android(Pixel_9a, 촬영 중에만 wm size 1080x1920). 시뮬레이터와 에뮬레이터 동시 실행 금지
+- 상태 표시줄 9:41 정리, 결제·크레딧·가격·실명 화면 금지, 초등학생 대상으로 보이는 화면·문구 피하기(Google 타깃층 초등 제외 결정)
+- 촬영 후 크기 검사 결과 표, 사진을 나에게 보내 확인받기. 문구 얹은 버전은 원본 확인 후 내가 원하면
+- progress.md 기록
+```
+
+### 프롬프트 L — iOS Archive → TestFlight 내부 테스트
+
+```
+docs/store/release-build-guide.md 1·3·4단계대로 iOS 1.0 (1) 빌드를 TestFlight에 올리자 (ASC 앱 ID 6840806035 이미 있음, 내장 디스크 여유 확인 먼저 — 5GB 이상).
+- npx cap sync ios 후 Xcode 열기. Apple ID 로그인·Team 선택·Archive·Distribute·Upload 클릭은 내가 한다 — 각 단계에서 무엇을 누를지 알려주고 기다려
+- Firebase SPM 때문에 DerivedData 는 기본(내장 디스크) 경로 사용 — exFAT SSD 경로면 '._' 파일로 실패
+- 업로드 처리 완료 후 ego lite로 ASC TestFlight 탭에서 빌드 상태 확인, 내부 테스트 그룹 만들기·테스터 추가는 내가 알려준 사람만, 그룹에 빌드 추가 전 확인받기
+- progress.md 기록
+```
+
+### 프롬프트 M — 푸시 알림 실기기 테스트
+
+```
+docs/push-notifications.md "실기기 테스트"대로 푸시를 확인하자 (데모 계정 사용).
+- iPhone: TestFlight 빌드(또는 Xcode 직접 설치)로 학생 로그인 → 알림 허용 → 교사 계정(웹)으로 데모 반에 테스트 배포 → 알림 수신·탭 시 해당 화면 이동 확인
+- Android: 실기기가 있으면 debug 빌드 설치 후 같은 확인. 없으면 에뮬레이터(Google Play 이미지)로
+- device_push_tokens 에 토큰이 생기고 로그아웃 시 지워지는지 DB 확인(데모 학생만 조회)
+- 학원장 설정(데모 학원)에서 푸시 항목 저장 확인
+- 실패하면 Vercel 로그·FCM 응답으로 원인을 찾고, 결과를 docs/push-notifications.md 와 progress.md 에 기록
+```
+
+### 프롬프트 N — App Store Connect 심사 정보 입력 (제출 직전까지)
+
+```
+[공통 규칙] +
+ego lite로 App Store Connect 앱(ID 6840806035) iOS 1.0 버전의 남은 항목을 채워줘.
+- 앱 심사 정보: 로그인 필요, 데모 아이디(review-notes.md), 비밀번호는 내가 입력, 연락처(company-info.md), 영문 메모(review-notes.md Apple Notes)
+- 스크린샷: docs/store/screenshots/ios-6.9, ipad-13 업로드(파일 선택은 내가 지정한 경로)
+- 빌드: TestFlight에 올라간 1.0 (1) 선택, 수출 규정 답 확인
+- 프로모션 텍스트(listing.md에 있으면), 출시 방식(수동 출시 권장 — 확인받기)
+- /privacy 수정(프롬프트 G)이 배포됐는지 먼저 확인. 안 됐으면 멈춤
+- "심사에 추가"/"심사를 위해 제출"은 누르지 말고 멈춘 뒤, 남은 경고 목록을 보여줘
+- progress.md 기록
+```

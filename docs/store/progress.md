@@ -126,3 +126,68 @@
 - 같은 날 수정(코드, 미배포·미커밋): `/register/owner`를 `APP_BLOCKED_PAYMENT_PREFIXES`에 추가(앱에서 열면 안내 페이지) + globals.css 링크 숨김 + 가입 유형 선택에서 앱은 "학원관계자 → 선생님"만 표시. 안내 페이지 문구 "이 기능은 앱에서 제공하지 않아요."로 변경(웹 이용 유도 문구 제거, 아이콘 Globe→Info). review-notes.md 영문 메모에 학원장 가입 앱 미제공 문장 추가
   - 확인: tsc 통과, 로컬 curl 앱 UA `/register/owner` → 안내 / 웹 UA → 가입 화면, 가입 유형 화면 앱 모드에서 원장 링크 숨김·웹 모드 그대로
   - 남은 일: 배포 후 운영에서 같은 확인. 버튼 없는 크레딧·구독 문구(대시보드·출결 설정·알림 설정)는 그대로 둠
+
+## 2026-11-30 — 출시까지 남은 작업 정리 (Play Console 등록 요청은 선행 조건 미충족으로 보류)
+- Play Console 앱 만들기·앱 콘텐츠·스토어 등록정보·내부 테스트·프로덕션 준비(요청 1~5단계)는 **시작하지 않음**: 조직 계정 없음(D-U-N-S 대기), AAB 없음(키스토어 미생성)
+- 확인한 상태: main = origin/main(fa3403a 학원장 가입 앱 차단 push됨, 운영 확인은 아직), 내장 디스크 여유 20GB(Archive 가능), 업로드 키스토어·`android/keystore.properties` 없음, 스크린샷 폴더 3개 모두 비어 있음
+
+### 막혀 있는 것 (외부 대기)
+- [ ] D&B 메일 → D-U-N-S 번호 → company-info.md 기록 → 새 Google 계정으로 Play Console **조직 계정** 가입(US$25)·본인/조직 인증. 거절 시 개인 계정 "이선용"으로 전환(개인 계정은 비공개 테스트 12명·14일 필요할 수 있음)
+
+### 사용자 결정
+- [x] Google 타깃층 연령대 → **A안: 초등학생 제외**(13~15·16~17·18+), 2026-11-30 사용자 결정. 만 14세 미만(중1) 법정대리인 동의는 별도로 남음
+- [ ] 만 14세 미만 가입 시 법정대리인 동의 절차 도입 여부(현재 학생 가입에 없음)
+- [ ] 학생 AI 크레딧 기능 앱 노출 여부 / 버튼 없는 크레딧·구독 문구 유지 여부
+
+### 코드·문서 (Claude가 할 수 있음)
+- [ ] /privacy 수정(privacy-page-review.md: 푸시 토큰·FCM/APNs 수탁·국외 이전·탈퇴 안내·오타) → wegoup_website 동기화·push
+- [ ] fa3403a 운영 배포 확인(앱 UA로 `/register/owner` → 안내 페이지)
+- [ ] 1024px 원본 로고로 앱 아이콘 교체(현재 512px 확대본) + Play 아이콘 512×512 PNG
+
+### 공통 준비 (사용자 + Claude)
+- [ ] 심사용 데모 학원·학원장/교사/학생 계정, 반·배포 데이터(review-notes.md "제출 전 준비"), 구독 기간 넉넉히
+- [ ] 스크린샷 촬영: iOS 6.9"(1320×2868)·iPad 13"(2064×2752)·Android(1080×1920) — screenshots/README.md
+- [ ] review-notes.md 데모 아이디 채우기(비밀번호는 제출 화면에서 직접)
+- [ ] 푸시 실기기 테스트(docs/push-notifications.md), 학원장 설정에서 푸시 항목 저장
+
+### iOS
+- [ ] Xcode 서명(팀 D44CVLNFAH) → Archive → App Store Connect 업로드 → TestFlight 내부 테스트
+- [ ] ASC 앱 심사 정보(데모 계정·연락처·메모), 스크린샷, 빌드 선택, 출시 방식 → 심사 제출(사용자 승인)
+
+### Android (조직 계정 생성 후)
+- [ ] 업로드 키스토어 생성(👤 `keytool`, 내장 디스크 + 백업) + `keystore.properties` → `npm run android:release` → `release/wegoup-1.0-1.aab`
+- [ ] Play Console: 앱 만들기 → 앱 콘텐츠(개인정보처리방침·앱 액세스·광고·콘텐츠 등급·타깃층·데이터 보안·정부/금융/건강 아님) → 스토어 등록정보(listing.md, 아이콘, graphics/google-feature-graphic-1024x500.png, 스크린샷, 교육, 연락처)
+- [ ] 내부 테스트: AAB 업로드·Play App Signing·테스터 목록 → 앱 서명 키 SHA-256을 Firebase에 등록
+- [ ] 프로덕션 버전 만들기·검토까지 → "검토를 위해 전송"은 사용자 승인
+
+### 출시 후·기한
+- [ ] 개인 계정 "이선용" 판매자 상태 선언 2027-02까지(기존 앱 유지용)
+- [ ] .p8·서비스 계정 키·업로드 키스토어 별도 백업
+- [ ] Apple 멤버십·ASC 계약 주소(캐나다) 변경 여부
+
+## 2026-12-02 — 스토어 등록 가능 여부 점검
+- App Store: 계정·ASC 앱 레코드(6840806035)·앱 정보·개인정보 설문·연령 등급·콘텐츠 권한 완료. **심사 제출은 불가** — 빌드 없음(Archive·TestFlight 전), 스크린샷 0장, 심사 정보(데모 계정 [아이디] 비어 있음), /privacy 미수정(푸시·FCM 언급 0건), 아이콘 512 확대본
+- Google Play: **등록 불가** — 위고업용 개발자 계정 없음(D-U-N-S 여전히 신청 중), 키스토어·AAB 없음
+- 운영 확인: fa3403a 반영됨 — 앱 UA `/register/owner` → 안내 페이지, 웹 UA → 가입 화면 그대로
+- 실기기 테스트 한 번도 안 함: 푸시는 서버 인증(validate_only)까지만 확인, 실제 기기 수신·알림 탭 이동·로그아웃 토큰 삭제 미확인 → 제출 전 TestFlight 빌드로 iPhone 실기기 테스트 필수
+
+## 2026-12-02 — iOS 1.0 (1) Archive → App Store Connect 업로드
+- 앱 레포: `ios/App/App.xcodeproj` Debug·Release에 `DEVELOPMENT_TEAM = D44CVLNFAH` 추가(미커밋), `cap sync ios`
+- Xcode 계정 로그인(사용자). 첫 Archive는 "팀에 등록된 기기 없음"으로 실패 → iPhone 15 Pro(iOS 27.0.1, UDID 00008130-001871C93A78001C) 연결·개발자 모드 켬 → 기기 빌드(`-allowProvisioningDeviceRegistration`)로 팀에 등록, 개발 프로파일 생성
+- 첫 업로드는 디스크 부족(165MB)으로 아이콘이 빠져 검증 실패. 원인: iPhone 연결 시 Xcode가 받은 `iOS DeviceSupport/iPhone16,1 27.0.1` **10GB**. 사용자 승인 후 그 폴더·DerivedData(wegoup-release, App-…, ModuleCache) 삭제 → 여유 9.5GB
+  - **다음부터: iPhone 연결 후 DeviceSupport가 10GB 생기니 빌드 전 디스크 확인. Archive는 최소 10GB 여유**
+- 재Archive(`~/Library/Developer/Xcode/Archives/wegoup/wegoup-1.0-1.xcarchive`, CLI `xcodebuild archive` + `-exportArchive` destination upload, 자동 서명) → **업로드 성공**, ASC 처리 중. 배포 인증서는 클라우드 관리(키체인에 없음)
+- 경고: iOS 26.2 SDK 빌드 — **2027년 4월부터 Xcode 27(iOS 27 SDK) 필수**. 그 전에 Xcode 업데이트(디스크 여유 필요)
+- 다음 할 일: 처리 완료 후 TestFlight 내부 테스트 그룹·테스터 추가 → iPhone에 TestFlight로 설치 → 실기기 테스트(푸시 등). 다시 올릴 때는 빌드 번호 2
+- TestFlight(ego lite 작업 공간 18): 빌드 1.0 (1) 처리 완료(바이너리 "검증됨", 90일 후 만료). 인타이틀먼트 `aps-environment: production` 확인
+- 내부 그룹 **"내부팀"** 생성(자동 배포 활성화 — 이후 업로드되는 빌드 자동 배포, 나중에 변경 불가), 테스터 = 계정 소유자 본인 1명만. 그룹이 빌드 1에 연결됨
+- 참고: 빌드 메타데이터 "현지화: 영어"(Info.plist CFBundleDevelopmentRegion) — 스토어 표시 언어와는 별개, 필요하면 다음 빌드에서 ko로
+- 다음 할 일: iPhone에 TestFlight 앱 설치 → 초대 메일 수락 → 설치 → 실기기 테스트(데모 계정 필요 — 프롬프트 J 먼저 또는 기존 테스트 계정)
+
+## 2026-12-03 — iOS TestFlight 푸시 실기기 테스트
+- 원인 1: 운영 DB에 `20261128000000_add_device_push_tokens` 미적용 → 토큰 저장 실패. Vercel 빌드 명령(vercel.json)에는 `prisma migrate deploy`가 없으므로 마이그레이션은 수동 적용 필요 → `migrate deploy`로 적용 완료
+- 재로그인 후 iOS FCM 토큰 등록 확인 (학생 계정)
+- Firebase 콘솔 APNs 인증 키: 개발·프로덕션 모두 등록 (키 2DK2D525WJ, 팀 D44CVLNFAH) — 정상
+- FCM 직접 발송(앱 홈 화면 상태) → 수신 성공 ✅
+- 남은 확인: 교사 배포 알림 수신(홈 화면·앱 종료 상태), 알림 탭 시 이동, 앱 열린 상태 배너, 미션 리마인더, 로그아웃 후 차단
+- 원인 2: 단어 시험 배정 5개 경로 중 교사 "시험 출제" 1곳만 푸시 호출 → 학원장 단어 시험 출제·세트+시험 만들기·일차별 자동 생성, 교사 세트+시험 만들기·일차별 자동 생성에 `notifyStudentsOfWordTests()` 추가 (여러 개면 1번만 발송, `/student/words`로 이동)

@@ -5,6 +5,7 @@ import { z } from 'zod'
 import { prisma } from '@/lib/prisma/client'
 import type { WordTestMode } from '@/generated/prisma'
 import { getCurrentUser } from '@/lib/auth'
+import { notifyStudentsOfWordTests } from '@/lib/push/send'
 
 async function getAuthedOwner() {
   const user = await getCurrentUser()
@@ -102,6 +103,13 @@ export async function createOwnerWordTestAssignment(
           ? { create: studentIds.map((studentId) => ({ studentId })) }
           : undefined,
     },
+  })
+
+  await notifyStudentsOfWordTests({
+    academyId: owner.academyId!,
+    studentIds,
+    classIds,
+    tests: [{ id: assignment.id, title }],
   })
 
   revalidatePath(`/owner/words/sets/${setId}`)

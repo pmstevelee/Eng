@@ -9,6 +9,7 @@ import { mapOxfordCefrToWegoupLevel } from '@/lib/words/cefr-mapping'
 import type { WordTestMode } from '@/generated/prisma'
 import { ExamCategory } from '@/generated/prisma'
 import { getCurrentUser } from '@/lib/auth'
+import { notifyStudentsOfWordTests } from '@/lib/push/send'
 
 async function getAuthedOwner() {
   const user = await getCurrentUser()
@@ -240,6 +241,15 @@ export async function createOwnerWordSet(
     return { set, assignmentId }
   })
 
+  if (assignmentId && testAssignment) {
+    await notifyStudentsOfWordTests({
+      academyId: owner.academyId!,
+      studentIds: testAssignment.studentIds,
+      classIds: testAssignment.classIds,
+      tests: [{ id: assignmentId, title: `${testAssignment.title} ${dateSuffix}` }],
+    })
+  }
+
   revalidatePath('/owner/words')
   if (assignmentId) {
     redirect(`/owner/words/sets/${set.id}/test/${assignmentId}/results`)
@@ -415,6 +425,7 @@ export async function autoCreateOwnerDailySets(
     dbOps.push(prisma.wordSetAssignment.createMany({ data: setAssignmentsData, skipDuplicates: true }))
   }
 
+  let wordTests: Array<{ id: string; title: string }> = []
   if (testAssignment) {
     const assignmentsData = chunks.map((chunk, d) => ({
       id: randomUUID(),
@@ -442,9 +453,19 @@ export async function autoCreateOwnerDailySets(
       )
       dbOps.push(prisma.wordTestClassAssignment.createMany({ data: classAssignmentsData }))
     }
+    wordTests = assignmentsData.map((a) => ({ id: a.id, title: a.title }))
   }
 
   await prisma.$transaction(dbOps)
+
+  if (testAssignment && wordTests.length > 0) {
+    await notifyStudentsOfWordTests({
+      academyId: owner.academyId!,
+      studentIds: testAssignment.studentIds,
+      classIds: testAssignment.classIds,
+      tests: wordTests,
+    })
+  }
 
   revalidatePath('/owner/words')
   redirect('/owner/words?tab=sets')

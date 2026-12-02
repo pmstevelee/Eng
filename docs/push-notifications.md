@@ -16,7 +16,7 @@
 | 종류 | 언제 | 대상 | 탭하면 | 학원 설정 |
 |---|---|---|---|---|
 | 테스트 배포 | 교사·학원장 테스트 배포/학생 추가, 교사 레벨 테스트 배포 | 새로 배정된 학생 | `/student/tests` (레벨 테스트는 해당 세션) | `push.testAssigned` (기본 켬) |
-| 단어 시험 배포 | 교사 단어 시험 출제 (반·개인) | 배정 학생 | `/student/words/test/{id}` | 〃 |
+| 단어 시험 배포 | 교사·학원장 단어 시험 출제, 세트 만들기·일차별 자동 생성에서 함께 출제 (반·개인, `notifyStudentsOfWordTests`) | 배정 학생 | `/student/words/test/{id}` (여러 개면 `/student/words`) | 〃 |
 | 문법 과제 | 반·개인 문법 포인트 배정 | 배정 학생 | `/student/grammar` | 〃 |
 | 오늘의 미션 리마인더 | 매시 정각 cron, 학원이 고른 시각(16~21시 KST) | 앱 토큰 있는 재원 학생 중 오늘 미션 미완료 | `/student/daily-mission` | `push.dailyMissionReminder` (기본 끔), `push.dailyMissionHour` |
 
@@ -29,6 +29,7 @@
 - 또는 로컬에서 `FIREBASE_SERVICE_ACCOUNT_PATH` (JSON 파일 경로, 레포 밖)
 
 ## 처음 한 번 준비 (사용자 / 3부 ego lite)
+> 2026-11-29: 1·2 완료 — Firebase 프로젝트 `wegoup-english`(Analytics·Gemini 끔), 두 설정 파일을 앱 레포에 넣고 plist는 pbxproj Resources에 등록. 3·4는 사용자(비밀 키) — `docs/store/release-build-guide.md` "푸시 마무리"
 1. Firebase 프로젝트 생성 → Android 앱 추가(패키지 `com.wegoupenglish.app`) → `google-services.json` 을 `wegoup_app/android/app/` 에 둔다
 2. iOS 앱 추가(번들 ID `com.wegoupenglish.app`) → `GoogleService-Info.plist` 를 Xcode에서 `App/App` 그룹으로 끌어다 놓기 (Copy items 체크, Target "App" 체크). 파일만 폴더에 넣으면 번들에 안 들어간다
 3. Apple Developer → Keys → APNs 키(.p8) 발급 → Firebase 콘솔 > 프로젝트 설정 > 클라우드 메시징 > Apple 앱 구성에 업로드 (Key ID, 팀 ID `D44CVLNFAH`). 키 하나로 개발·운영 모두 된다

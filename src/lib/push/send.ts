@@ -156,6 +156,36 @@ export async function notifyStudentsOfAssignment(input: {
   }
 }
 
+/**
+ * 단어 시험 배정 알림 (학원장·교사 공용). 학생 직접 배정 + 반 배정 학생을 합쳐 한 번만 보낸다.
+ * 시험이 1개면 그 시험 화면으로, 여러 개(일차별 자동 생성)면 단어 학습 목록으로 이동.
+ */
+export async function notifyStudentsOfWordTests(input: {
+  academyId: string
+  studentIds?: string[]
+  classIds?: string[]
+  tests: Array<{ id: string; title: string }>
+}): Promise<PushSendSummary | null> {
+  if (input.tests.length === 0) return null
+  try {
+    const classStudentIds = await getActiveStudentIdsOfClasses(input.classIds ?? [])
+    const studentIds = Array.from(new Set([...(input.studentIds ?? []), ...classStudentIds]))
+    const single = input.tests.length === 1 ? input.tests[0] : null
+    return await notifyStudentsOfAssignment({
+      academyId: input.academyId,
+      studentIds,
+      title: '새 단어 시험이 배포되었어요',
+      body: single
+        ? `"${single.title}" 단어 시험에 응시해 주세요.`
+        : `단어 시험 ${input.tests.length}개가 배정되었어요. 지금 확인해 보세요.`,
+      link: single ? `/student/words/test/${single.id}` : '/student/words',
+    })
+  } catch (err) {
+    console.error('[push] 단어 시험 알림 실패:', err)
+    return null
+  }
+}
+
 /** 반(class) 단위 배정 → 그 반의 재원 학생 id */
 export async function getActiveStudentIdsOfClasses(classIds: string[]): Promise<string[]> {
   if (classIds.length === 0) return []

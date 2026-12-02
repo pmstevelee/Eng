@@ -11,7 +11,7 @@ import { ExamCategory } from '@/generated/prisma'
 import { getCurrentUser } from '@/lib/auth'
 import { logActivity } from '@/lib/activity-log'
 import { ACTIVITY_ACTIONS } from '@/lib/constants/activity-actions'
-import { getActiveStudentIdsOfClasses, notifyStudentsOfAssignment } from '@/lib/push/send'
+import { getActiveStudentIdsOfClasses, notifyStudentsOfAssignment, notifyStudentsOfWordTests } from '@/lib/push/send'
 
 async function getAuthedTeacher() {
   const user = await getCurrentUser()
@@ -495,6 +495,15 @@ export async function createTeacherWordSet(
       : []),
   ])
 
+  if (assignmentId && testAssignment) {
+    await notifyStudentsOfWordTests({
+      academyId: teacher.academyId!,
+      studentIds: testAssignment.studentIds,
+      classIds: testAssignment.classIds,
+      tests: [{ id: assignmentId, title: `${testAssignment.title} ${dateSuffix}` }],
+    })
+  }
+
   revalidatePath('/teacher/words')
   if (assignmentId) {
     redirect(`/teacher/words/sets/${set.id}/test/${assignmentId}/results`)
@@ -622,6 +631,7 @@ export async function autoCreateDailySets(
     dbOps.push(prisma.wordSetAssignment.createMany({ data: setAssignmentsData, skipDuplicates: true }))
   }
 
+  let wordTests: Array<{ id: string; title: string }> = []
   if (testAssignment) {
     const assignmentsData = chunks.map((chunk, d) => ({
       id: randomUUID(),
@@ -649,9 +659,19 @@ export async function autoCreateDailySets(
       )
       dbOps.push(prisma.wordTestClassAssignment.createMany({ data: classAssignmentsData }))
     }
+    wordTests = assignmentsData.map((a) => ({ id: a.id, title: a.title }))
   }
 
   await prisma.$transaction(dbOps)
+
+  if (testAssignment && wordTests.length > 0) {
+    await notifyStudentsOfWordTests({
+      academyId: teacher.academyId!,
+      studentIds: testAssignment.studentIds,
+      classIds: testAssignment.classIds,
+      tests: wordTests,
+    })
+  }
 
   await logActivity({
     userId: teacher.id,
