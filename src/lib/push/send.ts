@@ -70,13 +70,18 @@ export async function sendPushToUsers(userIds: string[], message: PushMessage): 
   const ids = Array.from(new Set(userIds.filter(Boolean)))
   if (ids.length === 0) return summary
 
+  const startedAt = Date.now()
+  const tag = `${message.kind ?? 'push'} "${clip(message.title, 30)}"`
   try {
     const tokens = await prisma.devicePushToken.findMany({
       where: { userId: { in: ids } },
       select: { id: true, token: true },
     })
     summary.tokens = tokens.length
-    if (tokens.length === 0) return summary
+    if (tokens.length === 0) {
+      console.info(`[push] ${tag} 건너뜀 — 대상 ${ids.length}명 중 앱 기기 등록 없음`)
+      return summary
+    }
 
     const link = safeLink(message.link)
     const payload = {
@@ -113,6 +118,9 @@ export async function sendPushToUsers(userIds: string[], message: PushMessage): 
         : null,
     ])
     summary.removed = invalidIds.length
+    console.info(
+      `[push] ${tag} 발송 완료 — 대상 ${ids.length}명, 기기 ${tokens.length}개: 성공 ${summary.sent}, 실패 ${summary.failed}, 만료 삭제 ${summary.removed} (${Date.now() - startedAt}ms)`,
+    )
   } catch (err) {
     console.error('[push] 발송 중 오류:', err)
   }
@@ -136,7 +144,10 @@ export async function notifyStudentsOfAssignment(input: {
       where: { id: input.academyId },
       select: { settingsJson: true },
     })
-    if (!academy || !readPushSettings(academy.settingsJson).testAssigned) return null
+    if (!academy || !readPushSettings(academy.settingsJson).testAssigned) {
+      console.info(`[push] 배포 알림 건너뜀 — 학원 설정에서 배포 알림 꺼짐 ("${clip(input.title, 30)}")`)
+      return null
+    }
 
     const students = await prisma.student.findMany({
       where: {
